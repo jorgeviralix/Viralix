@@ -2,17 +2,17 @@
 titulo: Llevan 17 años buscando su cuerpo
 titulo_seo: Marta del Castillo: llevan 17 años buscando su cuerpo
 titulo_corto: Marta del Castillo: 17 años buscando su cuerpo
-descripcion: Marta del Castillo desapareció el 24 de enero de 2009 en Sevilla. Fue asesinada por su exnovio Miguel Carcaño. Su cuerpo nunca fue encontrado. El caso completo.
-entradilla: Marta del Castillo tenía 17 años cuando desapareció en Sevilla el 24 de enero de 2009. Su asesino fue condenado. Pero su cuerpo nunca fue encontrado. Y eso lo cambia todo.
-antetitulo: Caso sin resolver · España
+descripcion: Marta del Castillo desapareció en Sevilla en 2009. Miguel Carcaño fue condenado por asesinarla, pero el cuerpo no ha aparecido. Qué se sabe del caso.
+entradilla: Marta del Castillo tenía 17 años cuando desapareció en Sevilla el 24 de enero de 2009. Hay un condenado por su asesinato. Su cuerpo no ha aparecido.
+antetitulo: Caso sin cuerpo · Sevilla 2009
 etiquetas: Cuerpo no encontrado
 categoria: es
 anio: 2009
 lugar: Sevilla
 publicado: 2026-05-01
-actualizado: 2026-06-14
+actualizado: 2026-12-22
 publicado_iso: 2026-05-01T10:00:00+02:00
-actualizado_iso: 2026-06-14T10:00:00+02:00
+actualizado_iso: 2026-12-22T10:00:00+01:00
 palabras_clave: Marta del Castillo, caso Marta del Castillo, Miguel Carcaño, desaparición Marta Castillo Sevilla, crimen Marta del Castillo 2009, dónde está Marta del Castillo
 alt_portada: Marta del Castillo: 17 años buscando su cuerpo
 relacionados: alcasser, wanninkhof, katana, puerto-hurraco
@@ -20,50 +20,39 @@ formato: html
 legado: si
 ---
 <aside class="ficha"><p class="ficha__title">Ficha del caso</p>
-<dl><dt>Víctima</dt><dd>Marta del Castillo Carrasco</dd><dt>Edad</dt><dd>17 años</dd><dt>Fecha</dt><dd>24 enero 2009</dd><dt>Lugar</dt><dd>Sevilla, España</dd><dt>Asesino</dt><dd>Miguel Carcaño — 26 años condena</dd><dt>Cuerpo</dt><dd>Nunca encontrado</dd><dt>Estado</dt><dd>Abierto en la memoria</dd></dl></aside>
-<p class="lead">Han pasado 17 años. Los padres de Marta del Castillo siguen sin saber dónde está el cuerpo de su hija. El hombre que la mató ha dado cuatro versiones distintas sobre dónde lo tiró. Dos de ellas llevaron a los buzos del Guadalquivir a buscar durante semanas. No encontraron nada. Esta es la historia completa de uno de los crímenes más perturbadores de la España reciente.</p>
+<dl><dt>Víctima</dt><dd>Marta del Castillo</dd><dt>Edad</dt><dd>17 años</dd><dt>Fecha</dt><dd>24 de enero de 2009</dd><dt>Lugar</dt><dd>Sevilla</dd><dt>Condenado</dt><dd>Miguel Carcaño, 21 años y 3 meses de prisión</dd><dt>Cuerpo</dt><dd>No ha aparecido</dd></dl></aside>
+<p class="lead">Han pasado 17 años. Los padres de Marta del Castillo siguen sin saber dónde está el cuerpo de su hija. El hombre condenado por matarla ha contado hasta siete versiones distintas de lo que ocurrió. Se la ha buscado en el río, en un vertedero, en una zanja y en una finca. No ha aparecido.</p>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
-<aside class="nota nota--ok"><span class="nota__title">✓ Fuentes verificadas</span><p>Sentencia de la Audiencia Provincial de Sevilla, archivo de El País, ABC Sevilla, La Sexta y declaraciones públicas de la familia del Castillo (2009-2026).</p>
-</aside>
-<p>Capítulo 01</p>
+<aside class="nota nota--ok"><span class="nota__title">Fuentes consultadas</span><p><a href="https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Documentos-de-Interes/Caso-Marta--La-Audiencia-condena-a-Carcano-por-asesinato-a-20-anos-de-prision" target="_blank" rel="noopener noreferrer">Poder Judicial (sentencia de la Audiencia de Sevilla)</a>, <a href="https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Andalucia--Ceuta-y-Melilla/Oficina-de-Comunicacion/Documentos-de-Interes/Nota-de-prensa--caso--Marta-del-Castillo---cuestiones-resenables-de-la-sentencia-dictada-en-casacion-por-la-Sala-de-lo-Penal-del-Tribunal-Supremo" target="_blank" rel="noopener noreferrer">Poder Judicial (sentencia del Tribunal Supremo)</a>, <a href="https://www.publico.es/espana/cronologia-del-caso-marta-del.html" target="_blank" rel="noopener noreferrer">Público</a> y <a href="https://www.vozpopuli.com/espana/marta-del-castillo-enigmas.html" target="_blank" rel="noopener noreferrer">Vozpópuli</a>. Última revisión: 22 de diciembre de 2026.</p></aside>
 <h2>Quién era Marta</h2>
-<p>Marta del Castillo Carrasco tenía 17 años y vivía en Sevilla con su familia. Era una chica normal de instituto, con sus amigos, sus redes sociales incipientes — era 2009, el mundo digital empezaba a entrar en las vidas de los adolescentes — y una relación sentimental reciente con Miguel Carcaño, un chico de 19 años con quien había cortado hacía poco.</p>
-<p>La noche del 24 de enero de 2009, Marta salió de su casa para quedar con Carcaño. Era sábado. Dijo a su familia que volvería pronto. No volvió. Al día siguiente, sus padres denunciaron la desaparición. Lo que vino después sacudió a España durante meses.</p>
-<p>Capítulo 02</p>
-<h2>La noche del crimen</h2>
-<p>Según la reconstrucción judicial, Marta fue al piso de Miguel Carcaño en el barrio sevillano de Bellavista. Allí también estaba el hermano de Carcaño, Samuel Benítez. Lo que ocurrió exactamente en ese piso esa noche nunca ha quedado del todo claro, porque las versiones de los implicados cambiaron repetidamente.</p>
-<p>Lo que sí quedó probado en juicio fue que Marta fue agredida sexualmente y asesinada esa noche en el piso. Su cuerpo fue sacado del apartamento y deshecho. Miguel Carcaño dio cuatro versiones distintas sobre qué hizo con él.</p>
-<blockquote><p>"Tiré el cuerpo al Guadalquivir desde el puente del Alamillo."</p>
-<cite>Miguel Carcaño — Primera versión sobre el paradero del cuerpo</cite></blockquote>
-<ol class="cronologia"><li><span class="fecha">24 ENE 2009</span><span class="hecho"><strong class="hecho__titulo">Marta sale de casa</strong> Va al piso de su exnovio Miguel Carcaño en Bellavista, Sevilla. Es la última vez que la ven con vida.</span></li><li><span class="fecha">25 ENE 2009</span><span class="hecho"><strong class="hecho__titulo">Denuncia de desaparición</strong> Los padres denuncian que Marta no ha vuelto a casa. Comienza la búsqueda.</span></li><li><span class="fecha">FEB 2009</span><span class="hecho"><strong class="hecho__titulo">Detención de Carcaño</strong> Miguel Carcaño y su hermano Samuel Benítez son detenidos. Carcaño confiesa haber matado a Marta pero da versiones contradictorias sobre el cuerpo.</span></li><li><span class="fecha">2009 — 2012</span><span class="hecho"><strong class="hecho__titulo">Búsquedas en el Guadalquivir</strong> Buzos y equipos de rescate rastrean el río durante semanas en varias ocasiones. No encuentran nada.</span></li><li><span class="fecha">2013</span><span class="hecho"><strong class="hecho__titulo">Condena</strong> Miguel Carcaño es condenado a 26 años de prisión por asesinato con agresión sexual. Samuel Benítez recibe una pena menor.</span></li><li><span class="fecha">2026</span><span class="hecho"><strong class="hecho__titulo">El cuerpo sigue sin aparecer</strong> 17 años después, los padres de Marta siguen sin poder enterrar a su hija. Carcaño cumple condena y no ha dado una versión definitiva creíble.</span></li></ol>
+<p>Marta del Castillo tenía 17 años y vivía en Sevilla con su familia. Era 2009 y las redes sociales empezaban a entrar en la vida de los adolescentes. Había tenido una relación con Miguel Carcaño, que ya había terminado.</p>
+<p>La tarde del sábado 24 de enero de 2009, Marta salió de casa y se vio con él. No volvió. Su familia denunció la desaparición y la búsqueda se convirtió en una de las más seguidas de la historia reciente de España.</p>
+<h2>Lo que la justicia dio por probado</h2>
+<p>Según la sentencia de la Audiencia Provincial de Sevilla, Carcaño fue aquel día con Marta al piso de la calle León XIII donde vivía su hermano. Cuando estaban solos, empezaron a discutir. Él la mató allí. El tribunal lo condenó por asesinato y lo absolvió del delito de violación.</p>
+<p>Carcaño fue detenido a mediados de febrero de 2009, tres semanas después de la desaparición. En su primera confesión dijo que la había golpeado con un cenicero y que el cuerpo había acabado en el río Guadalquivir.</p>
+<ol class="cronologia"><li><span class="fecha">24 ENE 2009</span><span class="hecho"><strong class="hecho__titulo">Marta desaparece</strong> Sale de casa y se encuentra con Miguel Carcaño. No regresa.</span></li><li><span class="fecha">FEB 2009</span><span class="hecho"><strong class="hecho__titulo">Detención y primera confesión</strong> Carcaño es detenido y dice que el cuerpo está en el Guadalquivir. El río se rastrea sin resultado.</span></li><li><span class="fecha">2009</span><span class="hecho"><strong class="hecho__titulo">Cambia la versión</strong> Habla después de un contenedor. La búsqueda en un vertedero tampoco encuentra nada.</span></li><li><span class="fecha">ENE 2012</span><span class="hecho"><strong class="hecho__titulo">Sentencia</strong> La Audiencia de Sevilla condena a Carcaño a 20 años por asesinato y absuelve a los otros tres acusados.</span></li><li><span class="fecha">2013</span><span class="hecho"><strong class="hecho__titulo">El Supremo</strong> Eleva la pena de Carcaño a 21 años y 3 meses.</span></li><li><span class="fecha">2026</span><span class="hecho"><strong class="hecho__titulo">Sin cuerpo</strong> La familia sigue pidiendo que se busque a Marta.</span></li></ol>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
-<p>Capítulo 03</p>
-<h2>Cuatro versiones. Ninguna verdad.</h2>
-<p>Lo que convierte el caso de Marta del Castillo en especialmente perturbador no es solo el crimen en sí, sino la crueldad añadida de las versiones contradictorias de Carcaño sobre el paradero del cuerpo. A lo largo de los años, dio al menos cuatro versiones distintas.</p>
-<aside class="nota"><span class="nota__title">Las cuatro versiones de Carcaño</span><ul><li>Lo tiré al Guadalquivir desde el puente del Alamillo — buzos rastrearon el río durante semanas sin resultado.</li><li>Lo dejé en un vertedero en la carretera de Málaga — la zona fue excavada. Nada.</li><li>Está enterrado en el parque del Guadaíra — nueva búsqueda. Nada.</li><li>En 2017, cambió de nuevo su versión señalando otro punto del río. Otra búsqueda. Nada.</li></ul>
-</aside>
-<p>Cada nueva versión de Carcaño generó una nueva operación de búsqueda, nuevas esperanzas para la familia, y una nueva decepción. Los investigadores que estudiaron el caso concluyeron que Carcaño sabía perfectamente dónde estaba el cuerpo y estaba usando esa información como forma de poder y de tortura psicológica hacia la familia.</p>
-<aside class="nota nota--alerta"><span class="nota__title">⚠ Lo que dice la familia</span><p>Los padres de Marta, Antonio del Castillo y Eva Casanueva, han declarado en múltiples ocasiones que sin el cuerpo de su hija no pueden cerrar el duelo. "Necesitamos enterrarla", han dicho. Llevan 17 años esperando esa posibilidad.</p>
-</aside>
-<p>Capítulo 04</p>
+<h2>Siete versiones y ningún cuerpo</h2>
+<p>Lo que distingue este caso no es solo el crimen. Es lo que vino después. Carcaño ha ido cambiando el relato: el modo en que murió Marta, quién estaba presente y dónde quedó el cuerpo. La prensa ha llegado a contar siete versiones.</p>
+<aside class="nota"><span class="nota__title">Dónde se ha buscado a Marta</span><ul><li>En el río Guadalquivir, tras la primera confesión.</li><li>En un vertedero, cuando dijo que la habían dejado en un contenedor.</li><li>En una zanja de Camas.</li><li>En la finca Majaloba, en La Rinconada, con georradar, después de que él señalara la zona.</li></ul></aside>
+<p>En una de sus últimas versiones, Carcaño acusó a su hermano. La justicia no ha dado por probada esa acusación: el hermano fue juzgado y absuelto.</p>
 <h2>El juicio y la condena</h2>
-<p>Miguel Carcaño fue juzgado y condenado en 2013 a 26 años de prisión por asesinato con agresión sexual. Su hermano Samuel Benítez, que estaba en el piso esa noche y ayudó a ocultar lo ocurrido, recibió una condena menor. Otros dos jóvenes que tuvieron conocimiento de los hechos y no los denunciaron también fueron condenados por encubrimiento.</p>
-<p>La condena de 26 años fue considerada insuficiente por gran parte de la opinión pública española. La ausencia del cuerpo complicó la acusación: sin restos, no se pudo determinar con precisión el modo exacto de la muerte, lo que limitó la tipificación del delito.</p>
+<p>En enero de 2012, la Audiencia Provincial de Sevilla condenó a Miguel Carcaño a 20 años de prisión por asesinato. El Tribunal Supremo revisó el caso y añadió un año y tres meses.</p>
+<p>Junto a él fueron juzgados tres adultos acusados de ayudar a ocultar el crimen: su hermano, la novia de este y un amigo, Samuel Benítez. <strong>Los tres fueron absueltos.</strong> El Supremo ordenó dictar una nueva sentencia sobre Benítez, la Audiencia volvió a absolverlo y el propio Supremo confirmó después esa absolución.</p>
+<p>Un menor de edad, conocido como «el Cuco», fue juzgado aparte, en la jurisdicción de menores. Lo absolvieron del asesinato y de la violación y lo condenaron por encubrimiento.</p>
 <blockquote><p>"Mi hija no se merece estar tirada en cualquier sitio. Se merece descansar en paz."</p>
 <cite>Antonio del Castillo, padre de Marta — 2019</cite></blockquote>
-<p class="separador">el estado actual</p>
-<p>Capítulo 05</p>
-<h2>2026: ¿Dónde está Marta?</h2>
-<p>Miguel Carcaño lleva más de una década en prisión. Ha cambiado su versión sobre el paradero del cuerpo en múltiples ocasiones. Ninguna ha llevado a encontrar los restos de Marta. Los investigadores creen que podría haber sido incinerado o deshecho de forma que hace prácticamente imposible su localización.</p>
-<p>Sus padres, Antonio y Eva, se convirtieron en activistas por los derechos de las víctimas y por reformas en el sistema judicial español. Su lucha pública durante años contribuyó a cambios legislativos en materia de protección de víctimas. Pero lo que más quieren — encontrar a Marta — sigue sin ocurrir.</p>
-<p>El caso Marta del Castillo es, en este sentido, uno de los más crueles de la crónica negra española: hay condena, hay culpable, hay juicio. Pero no hay cierre. Y sin cuerpo, el dolor de una familia no puede terminar nunca.</p>
+<h2>2026: ¿dónde está Marta?</h2>
+<p>Sus padres, Antonio del Castillo y Eva Casanueva, no han dejado de pedir que se la busque. En 2015, el padre confirmó que había llegado a ofrecer dinero a Carcaño a cambio de que dijera dónde está el cuerpo. En marzo de 2026 volvió a reclamar una nueva búsqueda.</p>
+<p>Hay una condena firme y un culpable. Falta lo que la familia pide desde el primer día.</p>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
 <h2>Un crimen que no termina</h2>
-<p>España ha tenido muchos crímenes que han marcado generaciones. Pero el de Marta del Castillo tiene algo que lo distingue de todos los demás: la crueldad no terminó con la muerte. Continuó durante 17 años, cada vez que Carcaño daba una nueva versión falsa, cada vez que los buzos bajaban al río y volvían con las manos vacías, cada vez que sus padres salían a pedir justicia sabiendo que la justicia más básica — saber dónde está tu hija — les seguía siendo negada.</p>
-<p><strong>El asesino está en la cárcel. Pero Marta del Castillo sigue desaparecida. Y eso, en 2026, sigue siendo una herida abierta en la conciencia de España.</strong></p>
+<p>Cada versión nueva ha obligado a empezar otra vez: una zona que rastrear, unos días de espera y otra decepción. Así durante 17 años.</p>
+<p><strong>El condenado cumple su pena. Marta del Castillo sigue desaparecida.</strong></p>
+<aside class="nota"><span class="nota__title">Nota de corrección (22 de diciembre de 2026)</span><p>Una versión anterior de este artículo contenía errores graves. Presentaba a Samuel Benítez como hermano de Miguel Carcaño y como condenado: es un amigo y fue <strong>absuelto</strong>. También decía que la condena fue de 26 años e incluía una agresión sexual, y situaba el crimen en Bellavista. Todo ello era falso y se ha corregido.</p></aside>
 <aside class="libro" aria-label="Libro recomendado"><p class="libro__kicker">📚 LIBRO RECOMENDADO</p>
 <p class="libro__titulo">Crímenes Mediáticos — Los 50 asesinatos más famosos de España</p>
 <p class="libro__sub">De Alcàsser a Diana Quer: los casos que marcaron la historia criminal de España</p>
