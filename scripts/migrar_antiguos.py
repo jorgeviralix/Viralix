@@ -1,5 +1,5 @@
 """Herramienta de un solo uso (noviembre de 2026): convirtió los 23 artículos hechos a mano en fuentes para la plantilla compartida.
-Lee los HTML originales del commit a8806b9 y comprueba palabra por palabra que no se pierde texto editorial.
+Lee los HTML originales del commit aaf8160 y comprueba palabra por palabra que no se pierde texto editorial.
 Salida: contenido/articulos/<slug>.md (front matter + cuerpo HTML limpio, formato: html)."""
 import re, glob, json, html, os, sys, collections
 from bs4 import BeautifulSoup, Tag, NavigableString, Comment

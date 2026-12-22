@@ -316,7 +316,6 @@ figcaption .credit { display: block; margin-top: 2px; font-size: 12px; opacity: 
 }
 
 /* ---------- Audio (audio-reader.js) adaptado al tema ---------- */
-.prose .audio-btn { font-family: var(--font-body) !important; background: var(--surface) !important; color: var(--text) !important; border: 1px solid var(--border-strong) !important; border-radius: 999px !important; margin: 0 0 8px !important; }
 
 /* ---------- Impresión ---------- */
 @media print {
