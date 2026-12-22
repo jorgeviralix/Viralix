@@ -32,8 +32,6 @@ legado: si
 <h2>La noche del 1 de agosto de 1980</h2>
 <p>Era pleno verano y Madrid estaba medio vacío. La noche del 1 de agosto de 1980, alguien entró en el chalet de Somosaguas. No forzó la puerta, lo que indicaba que tenía llave o que alguien le abrió desde dentro. Subió al dormitorio del matrimonio y disparó dos veces: un tiro en la cabeza al Marqués, otro a la Marquesa. Ambos murieron en el acto.</p>
 <p>El servicio doméstico, que vivía en la planta baja, declaró no haber oído nada. Los cuerpos fueron descubiertos a la mañana siguiente. La escena del crimen mostraba una ejecución calculada: sin robo, sin signos de lucha, sin testigos. Alguien había entrado a matar y se había ido.</p>
-<blockquote><p>"Esto no fue un robo. Fue una ejecución. Alguien entró sabiendo exactamente lo que iba a hacer y dónde estaban las víctimas."</p>
-<cite>Investigador del caso — declaraciones a El País, 1980</cite></blockquote>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
 <h2>Rafael Escobedo: el yerno perfecto como sospechoso</h2>

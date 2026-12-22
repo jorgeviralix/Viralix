@@ -53,8 +53,6 @@ legado: si
 <h2>La víctima olvidada: Mónica</h2>
 <p>En el debate público que siguió al caso —videojuegos, menores, justicia, psiquiatría— una figura quedó frecuentemente en segundo plano: Mónica, la hermana de 9 años con parálisis cerebral. Era completamente dependiente de sus cuidadores y no podía haberse defendido bajo ninguna circunstancia.</p>
 <p>El crimen de Mónica añadió al caso una dimensión que los psicólogos analizaron extensamente. José no mató solo por rabia hacia sus padres. Eliminó a toda la familia. Para los peritos, esto fue un indicador clave de la disociación severa que padecía: en su mente, los tres formaban una unidad que había que erradicar.</p>
-<blockquote><p>"Este caso nos hizo ver que el problema no era la espada ni el videojuego. Era un chico que llevaba años pidiendo ayuda a gritos y nadie escuchó."</p>
-<cite>Psicólogo clínico — Declaraciones a El País, 2001</cite></blockquote>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
 <h2>Dónde está hoy José Rabadán</h2>

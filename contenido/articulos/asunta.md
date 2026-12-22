@@ -41,8 +41,6 @@ legado: si
 <p>El 21 de septiembre de 2013, Rosario Porto llamó a la policía para denunciar la desaparición de Asunta. Dijo que la niña había salido de casa y no había vuelto. Pocas horas después, el cuerpo de Asunta fue encontrado en una cuneta de la carretera de Santiago a Teo, a pocos kilómetros de la casa familiar.</p>
 <p>La autopsia determinó que Asunta había sido estrangulada. En su organismo se encontraron niveles altísimos de lorazepam — la misma sustancia que había estado recibiendo durante meses. La habían sedado antes de matarla para que no pudiera resistirse.</p>
 <p>Las sospechas se centraron de inmediato en los padres. Rosario Porto y Alfonso Basterra fueron detenidos en las horas siguientes. La investigación destapó una historia que nadie en Santiago podía creer: los padres adoptivos de una niña brillante llevaban meses drogándola y finalmente la habían asesinado.</p>
-<blockquote><p>"Era la niña más lista de la clase. Siempre atenta, siempre educada. No entendemos cómo pudo pasar esto."</p>
-<cite>Profesora de Asunta — declaraciones durante la investigación</cite></blockquote>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
 <h2>El juicio: ¿por qué?</h2>
