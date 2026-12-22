@@ -52,7 +52,7 @@ ARTS: list = []
 
 ANTIGUOS = [
     ("alcasser", "Caso Alcàsser: 30 años de preguntas sin respuesta", "es", "Valencia · 1992"),
-    ("wanninkhof", "Caso Wanninkhof: condenaron a una inocente", "es", "Marbella · 1999"),
+    ("wanninkhof", "Caso Wanninkhof: condenaron a una inocente", "es", "Mijas · 1999"),
     ("marta-castillo", "Marta del Castillo: 17 años buscando su cuerpo", "es", "Sevilla · 2009"),
     ("diana-quer", "Caso Diana Quer: 500 días buscándola", "es", "Galicia · 2016"),
     ("asunta", "El caso Asunta", "es", "Santiago · 2013"),
@@ -64,7 +64,7 @@ ANTIGUOS = [
     ("el-lute", "El Lute: escapó dos veces y se convirtió en leyenda", "es", "España · 1965"),
     ("crimen-cuenca", "El crimen de Cuenca: el error judicial", "es", "Cuenca · 1910"),
     ("marta-calvo", "Caso Marta Calvo", "es", "Valencia · 2019"),
-    ("wanninkhof-bis", "Wanninkhof: el asesino que mató de nuevo", "es", "Marbella · 2003"),
+    ("wanninkhof-bis", "Wanninkhof: el asesino que mató de nuevo", "es", "Coín · 2003"),
     ("aguilar", "Las niñas de Aguilar", "es", "Palencia · 1992"),
     ("arropiero", "El Arropiero", "es", "España · 1964-1971"),
     ("breton", "Caso Bretón", "es", "Córdoba · 2011"),
@@ -898,7 +898,7 @@ def sitemap(arts, paginas):
         urls.append((f"{SITE}/articulo-{a['slug']}.html", a["actualizado"], "monthly", "0.9",
                      (f"{SITE}/images/articulos/{a['slug']}-portada.jpg", a["titulo_corto"])))
     for s, t, c, _ in ANTIGUOS:
-        lm = "2026-11-04" if s == "eclipse-2026" else "2026-09-22" if s in ("aguilar", "arropiero", "breton", "envenenadora") else "2026-06-14"
+        lm = "2026-12-22" if s in ("crimen-cuenca", "wanninkhof", "wanninkhof-bis") else "2026-11-04" if s == "eclipse-2026" else "2026-09-22" if s in ("aguilar", "arropiero", "breton", "envenenadora") else "2026-06-14"
         urls.append((f"{SITE}/articulo-{s}.html", lm, "monthly", "0.8", (f"{SITE}/images/optimizadas/img-{s}-1200.jpg", t)))
     x = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
