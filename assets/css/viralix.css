@@ -307,8 +307,8 @@ figcaption .credit { display: block; margin-top: 2px; font-size: 12px; opacity: 
 .to-top svg { width: 18px; height: 18px; }
 
 /* ---------- Animaciones sutiles ---------- */
-.fx-fade { transition: opacity .7s ease, transform .7s ease; }
-.fx-fade.fx-pending { opacity: 0; transform: translateY(16px); }
+.fx-fade { transition: opacity .35s ease, transform .35s ease; }
+.fx-fade.fx-pending { opacity: 0; transform: translateY(10px); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
@@ -369,6 +369,8 @@ html[data-theme="light"] .libro__kicker { color: var(--accent); }
 .prose .libro__btn, .libro .libro__btn { background: var(--accent-fill); color: #fff; text-decoration: none; }
 .btn:not(.btn--ghost), .skip-link, .to-top, .author-box__avatar, .libro__btn { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
 .btn:not(.btn--ghost):hover, .libro__btn:hover, .to-top:hover { background: var(--accent-fill-hover); border-color: var(--accent-fill-hover); filter: none; }
+
+.prose .ficha__title, .ficha__title { color: var(--text); }
 
 /* Cursor nativo: puntero en todo lo clicable */
 a[href], button:not(:disabled), summary, select, label[for], [role="button"], [onclick], input[type="submit"], input[type="checkbox"], input[type="radio"] { cursor: pointer; }

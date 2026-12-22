@@ -735,6 +735,10 @@ def render_paginas():
         jsonld = [{"@context": "https://schema.org", "@type": meta.get("schema", "WebPage"), "name": meta["titulo_seo"],
                    "description": meta["descripcion"], "url": url, "inLanguage": "es-ES", "isPartOf": {"@type": "WebSite", "name": "VIRALIX", "url": SITE + "/"},
                    "publisher": ORG}]
+        if "noindex" not in robots and archivo not in ("aviso-legal.html", "privacidad.html"):
+            jsonld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITE + "/"},
+                {"@type": "ListItem", "position": 2, "name": meta["miga"], "item": url}]})
         actualizado = f'<p class="updated">Última actualización: <time datetime="{meta["actualizado"]}">{fecha_larga(meta["actualizado"])}</time></p>' if meta.get("actualizado") else ""
         page = f"""{head(title, meta['descripcion'], url, 'website', img, 'VIRALIX — true crime y misterios', '', jsonld, robots)}
 <body class="page-institucional">
@@ -950,7 +954,7 @@ def portada(arts):
       </div>
     </article>''' for a in grupo)
         secciones.append(f'''  <div id="{ancla}" class="section-header reveal" style="margin-top:80px">
-    <div><div class="section-label">{label}</div><div class="section-title">{tit}</div></div>
+    <div><div class="section-label">{label}</div><h2 class="section-title">{tit}</h2></div>
   </div>
   <div class="vx-grid">
 {cards}

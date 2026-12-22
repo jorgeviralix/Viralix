@@ -101,7 +101,7 @@ nav.scrolled { background: rgba(5,6,10,0.95); backdrop-filter: blur(20px); borde
 section { padding: 100px 48px; position: relative; }
 .section-header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 60px; border-bottom: 1px solid var(--border); padding-bottom: 24px; }
 .section-label { font-size: 10px; letter-spacing: 4px; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
-.section-title { font-family: var(--font-display); font-size: clamp(40px, 6vw, 72px); letter-spacing: 2px; line-height: 0.9; color: var(--white); }
+.section-title { margin: 0; font-weight: 400; font-family: var(--font-display); font-size: clamp(40px, 6vw, 72px); letter-spacing: 2px; line-height: 0.9; color: var(--white); }
 .section-link { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); text-decoration: none; display: flex; align-items: center; gap: 8px; transition: color .2s; }
 .section-link:hover { color: var(--accent); }
 .section-link::after { content: '→'; }
@@ -575,7 +575,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
 <!-- FEATURED -->
 <section id="articulos">
   <div class="section-header reveal">
-    <div><div class="section-label">Lo más leído</div><div class="section-title">DESTACADOS</div></div>
+    <div><div class="section-label">Lo más leído</div><h2 class="section-title">DESTACADOS</h2></div>
   </div>
   <div class="featured reveal">
     <div class="featured-main" onclick="location.href='articulo-alcasser.html'" style="cursor:pointer">
@@ -608,7 +608,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
 <!-- ARTICLES GRID -->
 <section style="padding-top:0">
 <div id="true-crime" class="section-header reveal" style="margin-top:60px">
-    <div><div class="section-label">Casos documentados en España</div><div class="section-title">TRUE CRIME</div></div>
+    <div><div class="section-label">Casos documentados en España</div><h2 class="section-title">TRUE CRIME</h2></div>
   </div>
   <div class="articles-grid">
     <div class="article-card clickable reveal" onclick="location.href='articulo-alcasser.html'">
@@ -795,7 +795,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
 
   <!-- VX:NUEVOS:INICIO (generado por scripts/construir.py) -->
   <div id="true-crime-nuevos" class="section-header reveal" style="margin-top:80px">
-    <div><div class="section-label">Nuevos expedientes</div><div class="section-title">MÁS CASOS DE <span>ESPAÑA</span></div></div>
+    <div><div class="section-label">Nuevos expedientes</div><h2 class="section-title">MÁS CASOS DE <span>ESPAÑA</span></h2></div>
   </div>
   <div class="vx-grid">
     <article class="vx-card cat-es reveal">
@@ -917,7 +917,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
     </article>
   </div>
   <div id="latinoamerica" class="section-header reveal" style="margin-top:80px">
-    <div><div class="section-label">Crónica negra de América Latina</div><div class="section-title">CASOS DE <span>LATINOAMÉRICA</span></div></div>
+    <div><div class="section-label">Crónica negra de América Latina</div><h2 class="section-title">CASOS DE <span>LATINOAMÉRICA</span></h2></div>
   </div>
   <div class="vx-grid">
     <article class="vx-card cat-latam reveal">
@@ -958,7 +958,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
     </article>
   </div>
   <div id="internacional" class="section-header reveal" style="margin-top:80px">
-    <div><div class="section-label">Grandes casos del mundo</div><div class="section-title">CASOS <span>INTERNACIONALES</span></div></div>
+    <div><div class="section-label">Grandes casos del mundo</div><h2 class="section-title">CASOS <span>INTERNACIONALES</span></h2></div>
   </div>
   <div class="vx-grid">
     <article class="vx-card cat-intl reveal">
@@ -1026,7 +1026,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
     </article>
   </div>
   <div id="misterios" class="section-header reveal" style="margin-top:80px">
-    <div><div class="section-label">Enigmas con base histórica</div><div class="section-title"><span>MISTERIOS</span></div></div>
+    <div><div class="section-label">Enigmas con base histórica</div><h2 class="section-title"><span>MISTERIOS</span></h2></div>
   </div>
   <div class="vx-grid">
     <article class="vx-card cat-mist reveal">
@@ -1085,7 +1085,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
     </article>
   </div>
   <div id="criminologia" class="section-header reveal" style="margin-top:80px">
-    <div><div class="section-label">La mente criminal</div><div class="section-title"><span>CRIMINOLOGÍA</span></div></div>
+    <div><div class="section-label">La mente criminal</div><h2 class="section-title"><span>CRIMINOLOGÍA</span></h2></div>
   </div>
   <div class="vx-grid">
     <article class="vx-card cat-crim reveal">
@@ -1111,7 +1111,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
 
   <!-- CIENCIA Y MISTERIOS -->
   <div id="ciencia" class="section-header reveal" style="margin-top:80px">
-    <div><div class="section-label">Ciencia, naturaleza y misterios</div><div class="section-title">MÁS ALLÁ DEL CRIMEN</div></div>
+    <div><div class="section-label">Ciencia, naturaleza y misterios</div><h2 class="section-title">MÁS ALLÁ DEL CRIMEN</h2></div>
   </div>
   <div class="articles-grid">
     <div class="article-card clickable reveal" onclick="location.href='articulo-eclipse-2026.html'">
@@ -1171,7 +1171,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
 <!-- CASO DEL MES -->
 <section class="caso-mes reveal">
   <div class="section-header" style="margin-bottom:40px">
-    <div><div class="section-label">Destacado</div><div class="section-title">CASO DEL MES</div></div>
+    <div><div class="section-label">Destacado</div><h2 class="section-title">CASO DEL MES</h2></div>
   </div>
   <div class="caso-mes-inner">
     <div class="caso-mes-img" style="background-image:url('images/articulos/galindos-portada.webp')" role="img" aria-label="Ilustración con el mapa de la provincia de Sevilla y la localidad de Paradas"></div>
@@ -1187,7 +1187,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
 <!-- MAPA INTERACTIVO -->
 <section id="mapa" style="padding:80px 48px;background:var(--deep);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
   <div class="section-header reveal">
-    <div><div class="section-label">Explora por ubicación</div><div class="section-title">MAPA DEL<br>CRIMEN</div></div>
+    <div><div class="section-label">Explora por ubicación</div><h2 class="section-title">MAPA DEL<br>CRIMEN</h2></div>
     <span style="font-size:11px;color:var(--muted);letter-spacing:1px">Haz clic en un punto para leer el caso</span>
   </div>
   <div class="mapa-container reveal" style="max-width:900px;margin:0 auto;position:relative;">
@@ -1351,7 +1351,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
 <!-- CATEGORIES -->
 <section id="categorias" style="background:var(--deep);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
   <div class="section-header reveal">
-    <div><div class="section-label">Explora por tema</div><div class="section-title">CATEGORÍAS</div></div>
+    <div><div class="section-label">Explora por tema</div><h2 class="section-title">CATEGORÍAS</h2></div>
   </div>
   <div class="categories-grid reveal">
     <!-- VX:CATS:INICIO -->
@@ -1370,7 +1370,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
 <section class="quiz-section" id="quiz">
   <div class="quiz-inner">
     <div class="section-header reveal" style="margin-bottom:40px;border:none;padding:0">
-      <div><div class="section-label">Pon a prueba tu conocimiento</div><div class="section-title">¿CUÁNTO SABES DE<br>TRUE CRIME?</div></div>
+      <div><div class="section-label">Pon a prueba tu conocimiento</div><h2 class="section-title">¿CUÁNTO SABES DE<br>TRUE CRIME?</h2></div>
     </div>
     <div class="quiz-card reveal" id="quizCard">
       <div class="quiz-score" id="quizScore">Pregunta 1 de 5</div>
@@ -1414,7 +1414,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
 <section class="contacto-section" id="contacto">
   <div class="contacto-inner">
     <div class="section-header reveal" style="margin-bottom:0">
-      <div><div class="section-label">Habla con nosotros</div><div class="section-title">CONTACTO</div></div>
+      <div><div class="section-label">Habla con nosotros</div><h2 class="section-title">CONTACTO</h2></div>
     </div>
     <div class="contacto-grid reveal">
       <div class="contacto-texto">
