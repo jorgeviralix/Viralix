@@ -1,6 +1,7 @@
 ---
 titulo: Hantavirus en España: qué es, cómo se contagia y todo sobre el brote del crucero Hondius
 titulo_seo: Hantavirus en España: qué es, cómo se contagia y todo sobre el brote del Hondius
+titulo_busqueda: Hantavirus en España: qué es, contagio y el brote del Hondius
 titulo_corto: Hantavirus: el brote del crucero Hondius
 descripcion: Qué es el hantavirus, cómo se contagia, síntomas y todo sobre el brote del crucero MV Hondius que afecta a España y Europa en 2026. Datos verificados.
 etiquetas: Salud | Actualidad

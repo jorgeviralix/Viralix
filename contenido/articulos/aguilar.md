@@ -1,6 +1,7 @@
 ---
 titulo: Las Niñas de Aguilar
 titulo_seo: Las Niñas de Aguilar: desaparecieron haciendo autostop y nadie las encontró
+titulo_busqueda: Las Niñas de Aguilar: desaparecieron en 1992 haciendo autostop
 titulo_corto: Las niñas de Aguilar
 descripcion: Virginia y Manuela desaparecieron el 23 de abril de 1992 haciendo autostop en Aguilar de Campoo (Palencia). Más de 30 años después, nadie sabe qué les pasó.
 entradilla: Salieron a un cumpleaños. Nunca volvieron.

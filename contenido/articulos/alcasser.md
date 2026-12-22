@@ -1,6 +1,7 @@
 ---
 titulo: El Caso Alcàsser: treinta años de preguntas sin respuesta
 titulo_seo: El Caso Alcàsser: Miriam, Toñi y Desirée, 30 años de preguntas sin respuesta
+titulo_busqueda: Caso Alcàsser: Miriam, Toñi y Desirée, 30 años de preguntas
 titulo_corto: Caso Alcàsser: 30 años de preguntas sin respuesta
 descripcion: Caso Alcàsser: quiénes eran Miriam, Toñi y Desirée, qué pasó la noche del 13 de noviembre de 1992, qué se sabe de Antonio Anglés y qué sigue sin respuesta.
 antetitulo: Miriam · Toñi · Desirée

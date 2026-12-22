@@ -1,6 +1,7 @@
 ---
 titulo: Caso Bretón
 titulo_seo: Caso Bretón: la desaparición de Ruth y José y la condena de su padre
+titulo_busqueda: Caso Bretón: Ruth y José y la condena de su padre
 titulo_corto: Caso Bretón
 descripcion: Caso Bretón: la desaparición de Ruth y José en Córdoba en 2011, la investigación que desmontó la versión de su padre y la condena por violencia vicaria.
 entradilla: Ruth y José: la mentira de un padre y la investigación que la desmontó

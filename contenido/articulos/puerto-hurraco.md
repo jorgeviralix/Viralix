@@ -1,6 +1,7 @@
 ---
 titulo: Prepararon 202 cartuchos. Se despidieron diciendo que iban a cazar tórtolas.
 titulo_seo: La matanza de Puerto Hurraco: la venganza entre dos familias de Badajoz
+titulo_busqueda: La matanza de Puerto Hurraco: la venganza entre dos familias
 titulo_corto: La matanza de Puerto Hurraco
 descripcion: La matanza de Puerto Hurraco (Badajoz, 1990): la enemistad entre dos familias que acabó en tragedia, la investigación y lo que reveló de la España rural.
 entradilla: Dos hermanos. Una calle. Una noche de agosto. Nueve muertos. La matanza de Puerto Hurraco fue el último gran crimen de la España rural del siglo XX.

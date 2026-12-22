@@ -1,6 +1,7 @@
 ---
 titulo: Asunta Basterra: el caso que sentó en el banquillo a sus padres adoptivos.
 titulo_seo: El caso Asunta: el crimen de Santiago que juzgó a sus padres adoptivos
+titulo_busqueda: Caso Asunta: el crimen que juzgó a sus padres adoptivos
 titulo_corto: El caso Asunta
 descripcion: Caso Asunta: qué le ocurrió a Asunta Basterra en Santiago de Compostela en 2013, cómo se investigó a sus padres adoptivos y por qué conmocionó a España.
 entradilla: Asunta Basterra Porto tenía 12 años. Era una niña brillante, adoptada en China, querida por sus profesores. Sus propios padres llevaban meses drogándola con lorazepam. Una noche de septiembre la estrangularon.

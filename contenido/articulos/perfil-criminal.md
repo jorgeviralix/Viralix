@@ -1,6 +1,7 @@
 ---
 titulo: La perfilación criminal: qué hay de ciencia y qué de mito en los «cazadores de mentes»
 titulo_seo: Perfilación criminal: ciencia, mito y límites del perfil del asesino
+titulo_busqueda: Perfilación criminal: ciencia, mito y límites del perfil
 titulo_corto: La perfilación criminal
 titulo_portada: Perfilación criminal: ciencia y mito
 descripcion: Las series han convertido al «profiler» en un adivino que lee la mente del asesino. Cómo nació la perfilación criminal, cómo funciona y qué dicen los estudios.

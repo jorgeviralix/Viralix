@@ -1,6 +1,7 @@
 ---
 titulo: Tenía 16 años. El crimen que puso a prueba la ley del menor.
 titulo_seo: El asesino de la katana: el crimen de Murcia que puso a prueba la ley del menor
+titulo_busqueda: El asesino de la katana (Murcia, 2000) y la ley del menor
 titulo_corto: El asesino de la katana
 descripcion: El asesino de la katana: el crimen de Murcia del año 2000, la investigación, el debate sobre los videojuegos y la ley del menor con la que fue juzgado.
 entradilla: José Rabadán mató a sus padres y a su hermana de 9 años con una espada japonesa. Su confesión paralizó España. Su condena enfureció a media nación.

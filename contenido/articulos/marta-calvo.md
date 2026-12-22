@@ -1,6 +1,7 @@
 ---
 titulo: Marta Calvo: la desaparición que destapó a un asesino en serie
 titulo_seo: Caso Marta Calvo: la desaparición que destapó a un asesino en serie
+titulo_busqueda: Marta Calvo: la desaparición que destapó a un asesino en serie
 titulo_corto: Caso Marta Calvo
 descripcion: Caso Marta Calvo: su desaparición en Valencia en 2019, la investigación que llevó hasta Jorge Ignacio Palma y cómo el caso destapó otros crímenes.
 entradilla: Marta Calvo tenía 25 años cuando fue a casa de Jorge Ignacio Palma en Manuel, Valencia. No volvió. Lo que la investigación descubrió fue más perturbador que cualquier novela de terror.

@@ -1,6 +1,7 @@
 ---
 titulo: Los torturaron durante años para que confesaran un crimen que no cometieron
 titulo_seo: El crimen de Cuenca: el error judicial que condenó a dos inocentes
+titulo_busqueda: Crimen de Cuenca: el error judicial que condenó a dos inocentes
 titulo_corto: El crimen de Cuenca: el error judicial
 descripcion: El crimen de Cuenca: dos hombres condenados por un asesinato que nunca existió, porque la víctima apareció viva. El gran error judicial español del siglo XX.
 entradilla: Osa de la Vega, Cuenca, 1910. Dos hombres inocentes fueron encerrados, torturados y condenados por un asesinato que nunca ocurrió. La víctima apareció viva doce años después.

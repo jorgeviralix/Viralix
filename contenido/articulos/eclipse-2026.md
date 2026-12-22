@@ -1,6 +1,7 @@
 ---
 titulo: El Eclipse Solar del Siglo. España en el centro.
 titulo_seo: Eclipse Solar 12 agosto 2026: España en el centro del fenómeno del siglo
+titulo_busqueda: Eclipse solar del 12 de agosto de 2026: España en el centro
 titulo_corto: Eclipse solar del 12 de agosto de 2026
 descripcion: Eclipse solar total del 12 de agosto de 2026 en España: qué es un eclipse total, por dónde pasó la franja de totalidad y qué se vio desde cada zona.
 entradilla: El 12 de agosto de 2026, la luna tapará el sol completamente sobre España. No volverá a ocurrir igual en décadas. Guía completa para verlo.

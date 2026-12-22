@@ -1,6 +1,7 @@
 ---
 titulo: El Caso Wanninkhof: condenaron a una inocente y el asesino siguió matando
 titulo_seo: El Caso Wanninkhof: condenaron a una inocente y el asesino siguió matando
+titulo_busqueda: Caso Wanninkhof: condenaron a una inocente, Dolores Vázquez
 titulo_corto: Caso Wanninkhof: condenaron a una inocente
 descripcion: Caso Wanninkhof: el asesinato de Rocío Wanninkhof en 1999, la condena errónea de Dolores Vázquez y la prueba de ADN que años después señaló a Tony King.
 etiquetas: Error Judicial

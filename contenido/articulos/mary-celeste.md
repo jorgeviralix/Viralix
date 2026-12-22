@@ -1,6 +1,7 @@
 ---
 titulo: El Mary Celeste: el barco que apareció navegando sin nadie a bordo
 titulo_seo: El misterio del Mary Celeste (1872): el barco fantasma del Atlántico
+titulo_busqueda: El misterio del Mary Celeste (1872): el barco fantasma
 titulo_corto: El misterio del Mary Celeste
 titulo_portada: El misterio del Mary Celeste
 descripcion: En 1872 el bergantín Mary Celeste apareció a la deriva en el Atlántico, intacto y sin tripulación. Qué se sabe, qué inventó la ficción y qué teorías hay.

@@ -1,6 +1,7 @@
 ---
 titulo: Super El Niño 2026: el fenómeno que podría ser el más devastador desde 1877
 titulo_seo: Super El Niño 2026: el fenómeno que podría ser el más devastador desde 1877
+titulo_busqueda: Super El Niño 2026: podría ser el más devastador desde 1877
 titulo_corto: Super El Niño 2026
 descripcion: El Super El Niño de 2026 podría ser el más devastador desde 1877. La NOAA confirma un 82% de probabilidad. Qué es, qué va a pasar y cómo te afecta en España.
 etiquetas: Clima | Actualidad

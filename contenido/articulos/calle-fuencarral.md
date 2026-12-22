@@ -1,6 +1,7 @@
 ---
 titulo: El crimen de la calle Fuencarral: el asesinato que inventó el juicio mediático en España
 titulo_seo: El crimen de la calle Fuencarral (1888): el primer juicio mediático
+titulo_busqueda: Crimen de la calle Fuencarral (1888): el primer juicio mediático
 titulo_corto: El crimen de la calle Fuencarral
 titulo_portada: El crimen de la calle Fuencarral
 descripcion: Madrid, 1888: una viuda asesinada, una criada acusada y un hijo preso que quizá salía de la cárcel. El caso que convirtió a la prensa española en tribunal.
