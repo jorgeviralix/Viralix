@@ -25,7 +25,7 @@ legado: si
 <p class="lead">La noche del 22 de agosto de 2016, Diana Quer López salió de una fiesta en A Pobra do Caramiñal, un pueblo costero de Galicia. Caminaba sola hacia la casa de su madre. Nunca llegó. Durante 497 días, España entera buscó a Diana. La encontraron en un pozo abandonado a 30 kilómetros de donde desapareció.</p>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
-<aside class="nota"><span class="nota__title">✓ Fuentes verificadas</span><p>Sentencia de la Audiencia Provincial de A Coruña, archivos de El País, La Voz de Galicia, El Mundo y declaraciones oficiales de la Guardia Civil (2016-2019).</p>
+<aside class="nota nota--ok"><span class="nota__title">✓ Fuentes verificadas</span><p>Sentencia de la Audiencia Provincial de A Coruña, archivos de El País, La Voz de Galicia, El Mundo y declaraciones oficiales de la Guardia Civil (2016-2019).</p>
 </aside>
 <aside class="ficha"><p class="ficha__title">Ficha del caso</p>
 <dl><dt>Víctima</dt><dd>Diana Quer López</dd><dt>Edad</dt><dd>18 años</dd><dt>Desaparición</dt><dd>22 agosto 2016</dd><dt>Lugar</dt><dd>A Pobra do Caramiñal, Galicia</dd><dt>Hallazgo</dt><dd>31 diciembre 2017</dd><dt>Asesino</dt><dd>José Enrique Abuín "El Chicle"</dd><dt>Condena</dt><dd>Prisión permanente revisable</dd></dl></aside>

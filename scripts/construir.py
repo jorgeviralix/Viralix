@@ -449,7 +449,7 @@ AMAZON_TAG = "viralixweb-21"
 def share_block(url: str, titulo: str) -> str:
     from urllib.parse import quote
     u, t = quote(url, safe=""), quote(titulo, safe="")
-    return f"""<div class="share" aria-label="Compartir este artículo">
+    return f"""<div class="share" role="group" aria-label="Compartir este artículo">
   <span class="share__label">Compartir</span>
   <a href="https://api.whatsapp.com/send?text={t}%20{u}" target="_blank" rel="noopener noreferrer">{ICON['wa']}<span>WhatsApp</span></a>
   <a href="https://twitter.com/intent/tweet?url={u}&amp;text={t}" target="_blank" rel="noopener noreferrer">{ICON['x']}<span>X</span></a>
@@ -1106,6 +1106,9 @@ def main():
     sitemap(arts, paginas)
     feed(arts)
     total = portada(arts)
+    faltan = {a["slug"] for a in arts + legado if a["categoria"] == "es"} ^ {c["slug"] for c in casos_espana()}
+    if faltan:
+        print("AVISO: contenido/casos-espana.json (mapa y timeline) no coincide con los artículos de España:", ", ".join(sorted(faltan)))
     print(f"OK: {len(arts)} artículos, {len(paginas)} páginas, {total} artículos en total")
 
 

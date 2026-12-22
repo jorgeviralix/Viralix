@@ -22,7 +22,7 @@ legado: si
 <p class="lead">Eleuterio Sánchez Rodríguez nació en 1942 en una chabola del barrio más pobre de Salamanca. Su madre era sordomuda. Su padre estaba preso. No sabía leer. Robó para comer desde los 7 años. A los 23 lo condenaron a muerte. Le conmutaron la pena por 30 años de cárcel. Escapó dos veces. Se convirtió en el hombre más buscado de España. Aprendió a leer y a escribir en prisión, se sacó la carrera de Derecho, publicó cinco libros y fue indultado. Su historia es la más increíble del siglo XX español.</p>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
-<aside class="nota"><span class="nota__title">✓ Fuentes verificadas</span><p>Memorias de Eleuterio Sánchez ("Camina o revienta", "Mañana seré libre"), archivos de El País, ABC, Canal Sur, sentencias judiciales y Real Decreto de indulto de 1981.</p>
+<aside class="nota nota--ok"><span class="nota__title">✓ Fuentes verificadas</span><p>Memorias de Eleuterio Sánchez ("Camina o revienta", "Mañana seré libre"), archivos de El País, ABC, Canal Sur, sentencias judiciales y Real Decreto de indulto de 1981.</p>
 </aside>
 <aside class="ficha"><p class="ficha__title">Ficha de Eleuterio Sánchez "El Lute"</p>
 <dl><dt>Nombre real</dt><dd>Eleuterio Sánchez Rodríguez</dd><dt>Nacimiento</dt><dd>15 abril 1942, Salamanca</dd><dt>Origen</dt><dd>Familia merchera, extrema pobreza</dd><dt>Condena original</dt><dd>Pena de muerte → 30 años</dd><dt>Fugas</dt><dd>2 fugas de máxima seguridad</dd><dt>Estudios en prisión</dt><dd>Licenciado en Derecho (UNED)</dd><dt>Libros publicados</dt><dd>5</dd><dt>Indulto</dt><dd>20 junio 1981</dd><dt>Hoy</dt><dd>Libre. Vive en Niebla, Huelva. 84 años.</dd></dl></aside>
@@ -45,17 +45,17 @@ legado: si
 <p>1942</p>
 <ol class="cronologia"><li><span class="hecho">Nace en una chabola de Salamanca. Familia merchera. Extrema pobreza.</span></li></ol>
 <p>1965</p>
-<ol class="cronologia"><li><span class="hecho"><strong>Atraco a una joyería en Madrid.</strong> Un policía muere. El Lute es condenado a muerte.</span></li></ol>
+<ol class="cronologia"><li><span class="hecho"><strong class="hecho__titulo">Atraco a una joyería en Madrid.</strong> Un policía muere. El Lute es condenado a muerte.</span></li></ol>
 <p>1966</p>
-<ol class="cronologia"><li><span class="hecho"><strong>Primera fuga.</strong> Escapa de prisión de máxima seguridad. Meses fugado.</span></li></ol>
+<ol class="cronologia"><li><span class="hecho"><strong class="hecho__titulo">Primera fuga.</strong> Escapa de prisión de máxima seguridad. Meses fugado.</span></li></ol>
 <p>1970</p>
-<ol class="cronologia"><li><span class="hecho"><strong>Segunda fuga.</strong> Escapa del Puerto de Santa María. 2 años y medio fugado. Se convierte en leyenda.</span></li></ol>
+<ol class="cronologia"><li><span class="hecho"><strong class="hecho__titulo">Segunda fuga.</strong> Escapa del Puerto de Santa María. 2 años y medio fugado. Se convierte en leyenda.</span></li></ol>
 <p>1973</p>
 <ol class="cronologia"><li><span class="hecho">Detenido en Sevilla. Ingresa en el penal de Cartagena.</span></li></ol>
 <p>1973-81</p>
-<ol class="cronologia"><li><span class="hecho"><strong>Aprende a leer y escribir.</strong> Se licencia en Derecho por la UNED. Publica "Camina o revienta" y "Mañana seré libre".</span></li></ol>
+<ol class="cronologia"><li><span class="hecho"><strong class="hecho__titulo">Aprende a leer y escribir.</strong> Se licencia en Derecho por la UNED. Publica "Camina o revienta" y "Mañana seré libre".</span></li></ol>
 <p>1981</p>
-<ol class="cronologia"><li><span class="hecho"><strong>Indultado.</strong> Sale libre el 20 de junio de 1981 con la llegada de la democracia.</span></li></ol>
+<ol class="cronologia"><li><span class="hecho"><strong class="hecho__titulo">Indultado.</strong> Sale libre el 20 de junio de 1981 con la llegada de la democracia.</span></li></ol>
 <p>2026</p>
 <ol class="cronologia"><li><span class="hecho">Tiene 84 años. Vive en Niebla, Huelva. Escritor y conferenciante. Libre.</span></li></ol>
 <h2>De analfabeto a abogado</h2>

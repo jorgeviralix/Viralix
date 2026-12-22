@@ -18,7 +18,7 @@ formato: html
 legado: si
 ---
 <p class="lead">Hay un lugar en el fondo del Pacífico donde el peso del océano aplasta el acero, donde la luz solar nunca ha llegado, y donde los humanos hemos estado exactamente cuatro veces. La Fosa de las Marianas es el punto más profundo del planeta, y lo que vive allí desafía todo lo que creíamos saber sobre los límites de la vida.</p>
-<aside class="nota"><span class="nota__title">✓ Datos verificados</span><p>Todos los datos de este artículo proceden de expediciones científicas documentadas: la expedición Challenger II (1951), James Cameron Deep Sea Challenge (2012), Limiting Factor (Victor Vescovo, 2019) y publicaciones de la NOAA y el Woods Hole Oceanographic Institution.</p>
+<aside class="nota nota--ok"><span class="nota__title">✓ Datos verificados</span><p>Todos los datos de este artículo proceden de expediciones científicas documentadas: la expedición Challenger II (1951), James Cameron Deep Sea Challenge (2012), Limiting Factor (Victor Vescovo, 2019) y publicaciones de la NOAA y el Woods Hole Oceanographic Institution.</p>
 </aside>
 <h2>El lugar más profundo de la Tierra</h2>
 <p>La Fosa de las Marianas se extiende unos 2.500 kilómetros al suroeste de las Islas Marianas, en el océano Pacífico occidental. Es el resultado de la subducción de la placa del Pacífico bajo la placa de las Marianas, un proceso que lleva ocurriendo desde hace 180 millones de años y que ha excavado en el fondo oceánico una grieta tan profunda que si depositásemos allí el monte Everest, su cima quedaría más de 2 kilómetros bajo el agua.</p>
@@ -61,7 +61,7 @@ legado: si
 <h2>La contaminación que ya llegó al fondo</h2>
 <p>Uno de los hallazgos más perturbadores de las expediciones recientes es el nivel de contaminación encontrado en el lugar más inaccesible de la Tierra. En 2019, Victor Vescovo encontró una bolsa de plástico y envoltorios de caramelos en el Abismo Challenger. No fue una anomalía.</p>
 <p>Un estudio publicado en la revista <em>Nature Ecology &amp; Evolution</em> analizó crustáceos recogidos en las fosas oceánicas más profundas del Pacífico y encontró contaminantes orgánicos persistentes, como PCBs y PBDEs, en concentraciones entre 50 y 100 veces superiores a las de los ríos más contaminados de China. Estos contaminantes se producen en superficie, entran al océano, se adhieren a partículas que se hunden, y terminan concentrándose en el fondo durante décadas.</p>
-<aside class="nota"><span class="nota__title">✓ Fuente verificada</span><p>Estudio: "Bioaccumulation of persistent organic pollutants in the deepest ocean fauna" — Nature Ecology &amp; Evolution, 2017. Autores: Jamieson et al. Disponible en Nature.com.</p>
+<aside class="nota nota--ok"><span class="nota__title">✓ Fuente verificada</span><p>Estudio: "Bioaccumulation of persistent organic pollutants in the deepest ocean fauna" — Nature Ecology &amp; Evolution, 2017. Autores: Jamieson et al. Disponible en Nature.com.</p>
 </aside>
 <h2>Lo que aún no sabemos</h2>
 <p>A pesar de todo lo que hemos descubierto, la realidad es que conocemos la Fosa de las Marianas peor que la superficie de la Luna. El fondo oceánico en general, incluyendo la fosa, está cartografiado con menos detalle que Marte. Solo hemos explorado de forma directa una fracción minúscula de su superficie total.</p>

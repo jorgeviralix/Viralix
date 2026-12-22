@@ -21,7 +21,7 @@ legado: si
 ---
 <p class="lead">En 1999, Rocío Wanninkhof fue asesinada en Marbella. La justicia condenó a Dolores Vázquez, la pareja de su madre, por el crimen. Era inocente. Mientras Dolores cumplía condena, el verdadero asesino, un ciudadano británico llamado Tony King que vivía en la zona, mató a otra joven: Sonia Carabantes, de 17 años. Solo cuando apareció el ADN de Tony King en el cuerpo de Sonia se vinculó al mismo hombre con la muerte de Rocío. El sistema judicial español había condenado a una inocente y dejado libre a un asesino que mató de nuevo.</p>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
-<aside class="nota"><span class="nota__title">✓ Fuentes verificadas</span><p>Sentencias de la Audiencia Provincial de Málaga, El País, El Mundo, El Confidencial y archivos judiciales del caso Wanninkhof-Carabantes (1999-2006).</p>
+<aside class="nota nota--ok"><span class="nota__title">✓ Fuentes verificadas</span><p>Sentencias de la Audiencia Provincial de Málaga, El País, El Mundo, El Confidencial y archivos judiciales del caso Wanninkhof-Carabantes (1999-2006).</p>
 </aside>
 <h2>Dos mujeres. Un asesino. Un sistema que falló.</h2>
 <div class="tarjetas"><div class="tarjeta"><p class="tarjeta__kicker">Dolores Vázquez</p>

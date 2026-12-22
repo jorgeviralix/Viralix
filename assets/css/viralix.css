@@ -398,5 +398,12 @@ html[data-theme="light"] .libro__kicker { color: var(--accent); }
   .linea__caso { padding: 18px; }
 }
 
+.hecho__titulo { display: block; }
+/* Notas: verde para fuentes verificadas, ámbar para avisos; el rojo queda para el resto */
+.nota--ok { --nota: #35c48f; } .nota--alerta { --nota: #d9b04c; }
+html[data-theme="light"] .nota--ok { --nota: #0f7350; } html[data-theme="light"] .nota--alerta { --nota: #7d5b0a; }
+.nota--ok, .nota--alerta { background: color-mix(in srgb, var(--nota) 9%, transparent); border-color: color-mix(in srgb, var(--nota) 34%, transparent); }
+.nota--ok .nota__title, .nota--alerta .nota__title { color: var(--nota); }
+
 /* Cursor nativo: puntero en todo lo clicable */
 a[href], button:not(:disabled), summary, select, label[for], [role="button"], [onclick], input[type="submit"], input[type="checkbox"], input[type="radio"] { cursor: pointer; }

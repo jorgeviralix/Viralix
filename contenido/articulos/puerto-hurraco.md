@@ -24,7 +24,7 @@ legado: si
 <div class="dato"><span class="dato__num">202</span><span class="dato__label">Cartuchos preparados</span></div>
 <div class="dato"><span class="dato__num">6</span><span class="dato__label">Años de odio acumulado antes del crimen</span></div>
 </div>
-<aside class="nota"><span class="nota__title">✓ Fuentes verificadas</span><p>Este artículo está basado en el sumario judicial del caso, el documental de RTVE "Puerto Hurraco 202" (2026) que tuvo acceso al expediente policial completo, reportajes de El Español, COPE e Infobae España, y la entrada de Wikipedia sobre la Masacre de Puerto Hurraco.</p>
+<aside class="nota nota--ok"><span class="nota__title">✓ Fuentes verificadas</span><p>Este artículo está basado en el sumario judicial del caso, el documental de RTVE "Puerto Hurraco 202" (2026) que tuvo acceso al expediente policial completo, reportajes de El Español, COPE e Infobae España, y la entrada de Wikipedia sobre la Masacre de Puerto Hurraco.</p>
 </aside>
 <h2>El origen: una casa que ardió en 1984</h2>
 <p>Para entender lo que pasó en 1990 hay que volver seis años atrás. En octubre de 1984, la casa de Isabel Izquierdo, matriarca de la familia Izquierdo, ardió con ella dentro en la calle Carrera de Puerto Hurraco. Los peritos dictaminaron que el incendio había sido accidental.</p>

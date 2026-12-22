@@ -26,7 +26,7 @@ legado: si
 <div class="dato"><span class="dato__num">16</span><span class="dato__label">Años que tenía el asesino</span></div>
 <div class="dato"><span class="dato__num">8</span><span class="dato__label">Años de condena, la máxima legal</span></div>
 </div>
-<aside class="nota"><span class="nota__title">✓ Fuentes verificadas</span><p>Este artículo está basado en la sentencia de la Audiencia Provincial de Murcia (2001), informes periciales psiquiátricos del juicio y archivo hemerográfico de El País, El Mundo y La Verdad de Murcia (2000-2003).</p>
+<aside class="nota nota--ok"><span class="nota__title">✓ Fuentes verificadas</span><p>Este artículo está basado en la sentencia de la Audiencia Provincial de Murcia (2001), informes periciales psiquiátricos del juicio y archivo hemerográfico de El País, El Mundo y La Verdad de Murcia (2000-2003).</p>
 </aside>
 <h2>Quién era José Rabadán</h2>
 <p>José Rabadán Pardo nació en 1983 en Murcia. Era el hijo mayor de una familia de clase media: su padre funcionario, su madre ama de casa. Tenía una hermana de 9 años, Mónica, con parálisis cerebral. Desde pequeño mostró una obsesión creciente por los videojuegos de rol japonés, especialmente la saga Final Fantasy. Pasaba horas frente a la pantalla y su rendimiento escolar se fue deteriorando a lo largo del curso 1999-2000.</p>

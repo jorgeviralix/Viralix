@@ -22,7 +22,7 @@ legado: si
 ---
 <p class="lead">El 12 de agosto de 2026, la Luna se interpondrá entre la Tierra y el Sol y cubrirá completamente el disco solar sobre buena parte de España. La franja de totalidad, donde el eclipse será completo y el día se convertirá en noche durante casi dos minutos, cruzará la Península en diagonal, desde la costa cantábrica y gallega hasta el Mediterráneo y las Baleares. Es el primer eclipse total visible desde la Península en más de un siglo. Y tú puedes verlo.</p>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
-<aside class="nota"><span class="nota__title">✓ Fuentes verificadas</span><p>NASA Eclipse Explorer, Instituto Geográfico Nacional (IGN), Sociedad Española de Astronomía, Time and Date, Royal Astronomical Society.</p>
+<aside class="nota nota--ok"><span class="nota__title">✓ Fuentes verificadas</span><p>NASA Eclipse Explorer, Instituto Geográfico Nacional (IGN), Sociedad Española de Astronomía, Time and Date, Royal Astronomical Society.</p>
 </aside>
 <aside class="ficha"><p class="ficha__title">Datos del eclipse</p>
 <dl><dt>Fecha</dt><dd>12 de agosto de 2026</dd><dt>Tipo</dt><dd>Eclipse total de Sol</dd><dt>Duración máxima de totalidad</dt><dd>2 min 18 s (máximo mundial, fuera de España); en la Península, algo menos de 2 minutos</dd><dt>Franja de totalidad España</dt><dd>Norte y este peninsular: de Galicia y la costa cantábrica a Aragón, la Comunidad Valenciana y Baleares</dd><dt>Próximo eclipse total en España</dt><dd>2 de agosto de 2027 (sur peninsular)</dd></dl></aside>
@@ -58,7 +58,7 @@ legado: si
 <p>Parcial</p>
 </div>
 </div>
-<aside class="nota"><span class="nota__title">⚠ Nunca mires el Sol directamente</span><p>Durante las fases parciales del eclipse, mirar el Sol sin protección adecuada puede causar daño permanente en la retina. Solo durante los segundos de totalidad completa es seguro mirar sin filtros. Usa gafas homologadas con certificación ISO 12312-2 para las fases parciales.</p>
+<aside class="nota nota--alerta"><span class="nota__title">⚠ Nunca mires el Sol directamente</span><p>Durante las fases parciales del eclipse, mirar el Sol sin protección adecuada puede causar daño permanente en la retina. Solo durante los segundos de totalidad completa es seguro mirar sin filtros. Usa gafas homologadas con certificación ISO 12312-2 para las fases parciales.</p>
 </aside>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
 <h2>¿Qué verás exactamente?</h2>

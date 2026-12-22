@@ -129,3 +129,15 @@ Diagnóstico previo en `AUDITORIA.md`. Un commit por artículo y uno por mejora.
 - **Técnico**: `robots.txt` limpio, `defer` en los scripts de las páginas antiguas, versión en la hoja de estilos para saltar la caché.
 - **«Sobre VIRALIX»** actualizada con los 55 artículos y la cobertura de Latinoamérica.
 
+## Pasada de calidad (22-dic-2026, rama `claude/gracious-fermi-e3haxn`)
+Sin contenido nuevo ni cambios de URL. Código de AdSense, enlaces de Amazon y texto de aviso legal y privacidad, idénticos.
+
+- **Cursor**: eliminado el cursor personalizado de la portada y de los 23 artículos antiguos.
+- **Diseño único**: los 55 artículos usan la misma plantilla y `assets/css/viralix.css`; los 23 antiguos pasan a `contenido/articulos/*.md` (`formato: html`, `legado: si`). Portada y timeline comparten cabecera y pie; los estilos propios de la portada están en `assets/css/portada.css`.
+- **Tipografía**: Bebas Neue y Barlow, servidas desde el propio dominio.
+- **Mapa del crimen**: contornos reales de España (`scripts/generar_mapa.cjs` → `contenido/mapa-portada.json`).
+- **Timeline**: se genera desde `contenido/casos-espana.json`, que también alimenta el mapa. Al publicar un caso español hay que añadirlo ahí y ejecutar `node scripts/generar_mapa.cjs`; `construir.py` avisa si falta.
+- **Rendimiento**: portadas en WebP con respaldo JPG, sin fuentes de terceros en la web, sin efectos que recalculen la página en cada scroll.
+- **SEO**: `<title>` de 65 caracteres o menos (salvo dos casos), `og:image` ligero, migas en Schema, 404 con categorías, 301 de `/sobre-nosotros.html`.
+- **Accesibilidad**: contraste AA en modo claro y oscuro, foco visible, un `h1` por página, mapa y quiz utilizables con teclado.
+- **Eliminado**: `article-features.js`, `audio-reader.js` y 14 archivos de fuentes sin uso.
