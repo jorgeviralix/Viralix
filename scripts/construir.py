@@ -311,6 +311,7 @@ window.adsbygoogle=window.adsbygoogle||[];window.adsbygoogle.requestNonPersonali
 THEME_INIT = "<script>try{if(localStorage.getItem('viralix_mode')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>"
 
 ICON = {
+    "audio": '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v4a2 2 0 0 0 2 2h1v-7H5a2 2 0 0 0-2 1zM21 14v4a2 2 0 0 1-2 2h-1v-7h1a2 2 0 0 1 2 1z"/><path d="M3 15v-3a9 9 0 0 1 18 0v3"/></svg>',
     "moon": '<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',
     "sun": '<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>',
     "menu": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>',
@@ -685,6 +686,7 @@ def render_articulo(a, arts):
         <span>{minutos} min de lectura</span>
         <span>{lugar_anio}</span>
         {estado}
+        <button class="escuchar" type="button" data-escuchar hidden>{ICON['audio']}<span>Escuchar artículo</span></button>
       </div>
       {cover_html}
     </header>

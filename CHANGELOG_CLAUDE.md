@@ -140,4 +140,5 @@ Sin contenido nuevo ni cambios de URL. Código de AdSense, enlaces de Amazon y t
 - **Rendimiento**: portadas en WebP con respaldo JPG, sin fuentes de terceros en la web, sin efectos que recalculen la página en cada scroll.
 - **SEO**: `<title>` de 65 caracteres o menos (salvo dos casos), `og:image` ligero, migas en Schema, 404 con categorías, 301 de `/sobre-nosotros.html`.
 - **Accesibilidad**: contraste AA en modo claro y oscuro, foco visible, un `h1` por página, mapa y quiz utilizables con teclado.
+- **Escuchar artículo**: disponible en los 55, con pausa (`assets/js/viralix.js`).
 - **Eliminado**: `article-features.js`, `audio-reader.js` y 13 archivos de fuentes sin uso.
