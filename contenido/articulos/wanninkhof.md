@@ -40,8 +40,6 @@ legado: si
 <h2>El juicio más visto de España</h2>
 <p>El caso se convirtió en un espectáculo mediático. Las cámaras de televisión siguieron cada sesión del juicio. Los programas de tarde debatían la culpabilidad de Dolores como si fuera un concurso. El país entero ya había decidido antes de que el jurado deliberara.</p>
 <p>El jurado popular la declaró culpable. Quince años de prisión. Dolores lo negó siempre. Su defensa recurrió y, en febrero de 2002, el Tribunal Superior de Justicia de Andalucía anuló la condena y ordenó repetir el juicio. Dolores salió de prisión. Pero mientras esperaba ese segundo juicio, algo ocurrió que lo cambió todo.</p>
-<blockquote><p>"Fue uno de los ejemplos más claros de la llamada pena de telediario: condenada por la opinión pública antes de que la justicia hablara."</p>
-<cite>Análisis del caso — Cátedra de Derecho Penal, Universidad de Málaga</cite></blockquote>
 <h2>El asesino seguía suelto. Y volvió a matar.</h2>
 <p>El 14 de agosto de 2003, mientras Dolores Vázquez esperaba su segundo juicio, Sonia Carabantes, de 17 años, desapareció en Coín, Málaga. Su cuerpo fue hallado días después. Otra chica joven. Otra zona similar. Mismo tipo de crimen.</p>
 <p>Esta vez los investigadores encontraron una colilla junto al cuerpo. El ADN de esa colilla se cotejó con la base de datos. Y coincidió con restos biológicos que llevaban cuatro años guardados en el archivo del caso Wanninkhof sin que nadie les hubiera dado importancia.</p>

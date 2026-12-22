@@ -42,8 +42,6 @@ legado: si
 <h2>¿Cómo fue posible?</h2>
 <p>La condena de Dolores Vázquez se basó en pruebas circunstanciales y en el prejuicio del jurado popular hacia su relación sentimental con la madre de Rocío. No había ADN que la vinculara al crimen, no había testigos directos, no había prueba material concluyente. El jurado la condenó de todos modos.</p>
 <p>Fue el primer juicio con jurado popular en España en un caso de asesinato de alto perfil. Y fue un fracaso estrepitoso. Los jurados no recibieron formación suficiente para evaluar pruebas forenses, se dejaron llevar por sesgos y emociones, y condenaron a una persona inocente.</p>
-<blockquote><p>"Pasé diecisiete meses en la cárcel por un crimen que no cometí. Nadie me los va a devolver. Nadie."</p>
-<cite>Dolores Vázquez — tras su exoneración, 2003</cite></blockquote>
 <h2>Sonia Carabantes: la víctima que pudo evitarse</h2>
 <p>El 14 de agosto de 2003, cuando Dolores Vázquez llevaba año y medio en libertad a la espera de un segundo juicio, Sonia Carabantes, de 17 años y vecina de Coín (Málaga), desapareció tras las fiestas del pueblo. Su cuerpo fue encontrado días después. Había sido asesinada de la misma forma que Rocío Wanninkhof cuatro años antes.</p>
 <p>El análisis de ADN del cuerpo de Sonia dio una coincidencia inesperada: el mismo perfil genético encontrado en el caso Wanninkhof. Había un asesino en serie. No era Dolores Vázquez. Era Tony King, que había vivido libre todos esos años mientras la justicia señalaba a una inocente.</p>

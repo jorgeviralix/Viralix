@@ -34,8 +34,6 @@ legado: si
 <h2>La condena sin cadáver</h2>
 <p>El juicio fue un escándalo que debería haber sido frenado antes de comenzar: no había cadáver, no había arma, no había testigos del crimen, no había ninguna prueba material. Solo las confesiones obtenidas bajo tortura, que ambos acusados retractaron en cuanto llegaron ante el juez alegando que habían sido forzados.</p>
 <p>En mayo de 1918, la Audiencia Provincial de Cuenca los condenó a dieciocho años de prisión. Llevaban ya más de cuatro en prisión preventiva. Gregorio Valero y León Sánchez Gascón eran inocentes, sabían que eran inocentes y no podían demostrarlo. Salieron en 1924 —algunas fuentes hablan de 1925—, tras once o doce años encerrados y sin que nadie hubiera reconocido el error.</p>
-<blockquote><p>"Yo no maté a nadie. Me pegaron hasta que dije lo que ellos querían. Pero yo no maté a nadie."</p>
-<cite>Gregorio Valero — declaración ante el juez durante el juicio</cite></blockquote>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
 <h2>El milagro: Grimaldos vuelve</h2>
 <p>A comienzos de 1926, más de quince años después de la desaparición, el cura de Tresjuncos recibió una carta del párroco de Mira, otro pueblo de la provincia. Un feligrés quería casarse y necesitaba su partida de bautismo. Se llamaba José María Grimaldos López. El hombre por cuyo "asesinato" se había condenado a dos vecinos estaba vivo.</p>
