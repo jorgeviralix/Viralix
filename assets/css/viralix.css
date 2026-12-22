@@ -54,7 +54,7 @@ html[data-theme="light"] {
   --shadow: 0 18px 50px rgba(20, 20, 30, 0.12);
   --cat-es: #c42810;
   --cat-intl: #2563c9;
-  --cat-latam: #12805a;
+  --cat-latam: #0f7350;
   --cat-mist: #8f6a10;
   --cat-crim: #6d45d6;
   --cat-ciencia: #b86b00;
@@ -361,6 +361,14 @@ figcaption .credit { display: block; margin-top: 2px; font-size: 12px; opacity: 
 .nota ul { margin: .5em 0 0; padding-left: 1.2em; }
 .nota li { margin: .25em 0; }
 .cronologia .hecho strong { color: var(--text); }
+
+/* ---------- Contraste AA: botones rellenos con texto blanco ---------- */
+:root { --accent-fill: #d42a13; --accent-fill-hover: #b8240d; }
+html[data-theme="light"] { --accent-fill: #b8240d; --accent-fill-hover: #9a1d09; --cat-ciencia: #8a5200; }
+html[data-theme="light"] .libro__kicker { color: var(--accent); }
+.prose .libro__btn, .libro .libro__btn { background: var(--accent-fill); color: #fff; text-decoration: none; }
+.btn:not(.btn--ghost), .skip-link, .to-top, .author-box__avatar, .libro__btn { background: var(--accent-fill); border-color: var(--accent-fill); color: #fff; }
+.btn:not(.btn--ghost):hover, .libro__btn:hover, .to-top:hover { background: var(--accent-fill-hover); border-color: var(--accent-fill-hover); filter: none; }
 
 /* Cursor nativo: puntero en todo lo clicable */
 a[href], button:not(:disabled), summary, select, label[for], [role="button"], [onclick], input[type="submit"], input[type="checkbox"], input[type="radio"] { cursor: pointer; }

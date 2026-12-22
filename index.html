@@ -22,7 +22,9 @@ gtag('consent','default',{ad_storage:ok?'granted':'denied',ad_user_data:ok?'gran
 window.adsbygoogle=window.adsbygoogle||[];window.adsbygoogle.requestNonPersonalizedAds=ok?0:1;window.adsbygoogle.pauseAdRequests=c?0:1;})();
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5337247644569859" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/assets/css/fuentes.css">
+<link rel="preload" href="/assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fuentes.css?v=20261116">
 <style>
 :root {
   --black: #05060a;
@@ -68,24 +70,24 @@ nav.scrolled { background: rgba(5,6,10,0.95); backdrop-filter: blur(20px); borde
 .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 100px 48px 60px; position: relative; overflow: hidden; }
 .hero-bg { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 70% 50%, rgba(232,50,26,0.08) 0%, transparent 60%), radial-gradient(ellipse 40% 40% at 20% 80%, rgba(15,244,198,0.04) 0%, transparent 50%), linear-gradient(180deg, #05060a 0%, #08090f 100%); }
 .hero-grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px); background-size: 80px 80px; mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%); }
-.hero-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 4px; text-transform: uppercase; color: var(--accent); margin-bottom: 24px; display: flex; align-items: center; gap: 12px; opacity: 0; animation: fadeUp .6s .2s forwards; }
+.hero-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 4px; text-transform: uppercase; color: var(--accent); margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
 .hero-eyebrow::before { content: ''; width: 40px; height: 1px; background: var(--accent); }
-.hero-title { font-family: var(--font-display); font-size: clamp(72px, 12vw, 160px); line-height: 0.88; letter-spacing: 2px; color: var(--white); max-width: 900px; opacity: 0; animation: fadeUp .8s .35s forwards; }
+.hero-title { font-family: var(--font-display); font-size: clamp(72px, 12vw, 160px); line-height: 0.88; letter-spacing: 2px; color: var(--white); max-width: 900px; }
 .hero-title .accent { color: var(--accent); }
 .hero-title .outline { -webkit-text-stroke: 1px rgba(244,242,238,0.3); color: transparent; }
-.hero-sub { font-family: var(--font-serif); font-size: clamp(16px, 2.5vw, 22px); font-style: italic; color: var(--muted); max-width: 520px; margin-top: 28px; margin-bottom: 40px; line-height: 1.5; opacity: 0; animation: fadeUp .8s .5s forwards; }
-.hero-actions { display: flex; gap: 16px; align-items: center; opacity: 0; animation: fadeUp .8s .65s forwards; }
+.hero-sub { font-family: var(--font-serif); font-size: clamp(16px, 2.5vw, 22px); font-style: italic; color: var(--muted); max-width: 520px; margin-top: 28px; margin-bottom: 40px; line-height: 1.5; }
+.hero-actions { display: flex; gap: 16px; align-items: center; }
 .btn-primary { background: var(--accent); color: var(--white); font-family: var(--font-body); font-size: 12px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; padding: 14px 32px; border: none; border-radius: 2px; cursor: pointer; text-decoration: none; transition: all .2s; display: inline-block; }
 .btn-primary:hover { background: var(--accent2); transform: translateY(-2px); }
 .btn-ghost { color: var(--muted); font-size: 12px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; display: flex; align-items: center; gap: 8px; transition: color .2s; }
 .btn-ghost:hover { color: var(--white); }
 .btn-ghost::after { content: '→'; transition: transform .2s; }
 .btn-ghost:hover::after { transform: translateX(4px); }
-.hero-stats { position: absolute; right: 48px; bottom: 60px; display: flex; flex-direction: column; gap: 24px; opacity: 0; animation: fadeLeft .8s .8s forwards; }
+.hero-stats { position: absolute; right: 48px; bottom: 60px; display: flex; flex-direction: column; gap: 24px; }
 .stat { text-align: right; }
 .stat-num { font-family: var(--font-display); font-size: 36px; letter-spacing: 2px; color: var(--white); line-height: 1; }
 .stat-label { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-top: 2px; }
-.hero-scroll { position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 8px; opacity: 0; animation: fadeUp .6s 1s forwards; }
+.hero-scroll { position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .scroll-line { width: 1px; height: 50px; background: linear-gradient(to bottom, transparent, var(--accent)); animation: scrollPulse 2s ease-in-out infinite; }
 .scroll-text { font-size: 9px; letter-spacing: 3px; text-transform: uppercase; color: var(--muted); }
 
@@ -255,8 +257,9 @@ body.light::before { opacity:0.1; }
 @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @keyframes scrollPulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
 
-.reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s ease, transform .7s ease; }
-.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal { opacity: 1; transform: none; transition: opacity .35s ease, transform .35s ease; }
+.reveal.reveal-pending { opacity: 0; transform: translateY(10px); }
+@media (prefers-reduced-motion: reduce) { .reveal, .reveal.reveal-pending { opacity: 1; transform: none; transition: none; } }
 
 
 /* SCROLLBAR OSCURA */
@@ -422,6 +425,44 @@ input, textarea, select { cursor:text; }
   *, *::before, *::after { transition-duration:.01ms !important; animation-duration:.01ms !important; }
 }
 
+/* La portada ya no se anima al cargar: el contenido queda por encima del fondo decorativo */
+.hero-eyebrow, .hero-title, .hero-sub, .hero-actions { position: relative; z-index: 1; }
+.hero-stats, .hero-scroll { z-index: 1; }
+/* Formularios y botones heredan la tipografía de la página */
+button, input, select, textarea { font-family: inherit; }
+/* Foco visible y coherente para teclado */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+/* Menú móvil: panel opaco a pantalla completa */
+@media (max-width: 900px) {
+  nav.menu-open { background: var(--black); border-bottom-color: var(--border); }
+  .nav-links.open { display: flex; flex-direction: column; align-items: stretch; position: absolute; top: 64px; left: 0; right: 0; height: calc(100vh - 66px); height: calc(100dvh - 66px); overflow-y: auto; background: var(--black); padding: 8px 20px 32px; gap: 0; }
+  .nav-links.open a { padding: 16px 4px; font-size: 13px; border-bottom: 1px solid var(--border); }
+  .nav-links.open .nav-cta { margin-top: 18px; text-align: center; border-bottom: 0; }
+  .nav-links.open button { align-self: flex-start; margin-top: 14px; min-width: 44px; min-height: 44px; }
+  #mapa { padding: 56px 16px !important; }
+}
+/* Mapa: lista de casos con enlaces grandes para pantallas pequeñas */
+.mapa-lista { display: none; list-style: none; margin: 20px 0 0; padding: 0; }
+.mapa-lista a { display: flex; justify-content: space-between; gap: 12px; padding: 14px 4px; border-bottom: 1px solid var(--border); color: var(--white); text-decoration: none; font-size: 15px; }
+.mapa-lista span { color: var(--muted); font-size: 13px; white-space: nowrap; }
+@media (max-width: 700px) { .mapa-lista { display: block; } #mapa svg text { display: none; } }
+/* Contraste AA en modo oscuro y claro */
+:root { --muted: rgba(244,242,238,0.68); --accent: #ef3b22; --accent-fill: #d92b14; }
+body.light { --muted: rgba(17,17,17,0.7); --accent: #c42810; --accent-fill: #c42810; }
+.nav-cta { background: var(--accent-fill) !important; color: #fff !important; }
+.btn-primary, .newsletter-btn, .caso-mes-btn, .quiz-next, .back-top, .ticker, body.light .ticker, .skip-link { background: var(--accent-fill); color: #fff; }
+.ticker-item { color: #fff; }
+.wa-share { color: #04210e; }
+.caso-mes-badge { color: #ffb3a6; }
+body.light .card-leer, body.light .read-more { color: var(--accent) !important; }
+body.light .tag { color: #3d3f48 !important; }
+body.light p[style*="color: #888"], body.light p[style*="color:#888"] { color: #555 !important; }
+body.light .caso-mes-badge { color: #8f1a08; }
+.vx-card.cat-es { --vx-cat:#ef3b22; }
+body.light .vx-card.cat-es { --vx-cat:#c42810; }
+body.light .hero-title .outline { -webkit-text-stroke-color: rgba(17,17,17,.45); }
+body.light .article-num { color: rgba(0,0,0,.06); }
+body.light .vx-card.cat-latam { --vx-cat:#0f7350; } body.light .vx-card.cat-intl { --vx-cat:#2563c9; } body.light .vx-card.cat-mist { --vx-cat:#8f6a10; } body.light .vx-card.cat-crim { --vx-cat:#6d45d6; }
 /* Tipografía unificada: Bebas Neue en titulares, Barlow en el texto */
 .article-title, .article-title-big, .caso-mes-title, .quiz-pregunta, .vx-card__title { font-weight: 600; }
 /* Cursor nativo: puntero en todo lo clicable */
@@ -571,7 +612,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
   </div>
   <div class="articles-grid">
     <div class="article-card clickable reveal" onclick="location.href='articulo-alcasser.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-alcasser-800.webp" type="image/webp"><img src="img-alcasser.png" alt="Caso Alcàsser: 30 años de preguntas sin respuesta" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-alcasser-800.webp" type="image/webp"><img src="images/optimizadas/img-alcasser-1200.jpg" alt="Caso Alcàsser: 30 años de preguntas sin respuesta" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">Caso Alcàsser: 30 años de preguntas sin respuesta</h3>
       <div class="article-meta"><span>Valencia · 1992</span><span class="dot"></span><span>10 min</span></div>
@@ -581,7 +622,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-wanninkhof.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-wanninkhof-800.webp" type="image/webp"><img src="img-wanninkhof.png" alt="Caso Wanninkhof: condenaron a una inocente" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-wanninkhof-800.webp" type="image/webp"><img src="images/optimizadas/img-wanninkhof-1200.jpg" alt="Caso Wanninkhof: condenaron a una inocente" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">Caso Wanninkhof: condenaron a una inocente</h3>
       <div class="article-meta"><span>Marbella · 1999</span><span class="dot"></span><span>10 min</span></div>
@@ -591,7 +632,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-marta-castillo.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-marta-castillo-800.webp" type="image/webp"><img src="img-marta-castillo.png" alt="Marta del Castillo: 17 años buscando su cuerpo" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-marta-castillo-800.webp" type="image/webp"><img src="images/optimizadas/img-marta-castillo-1200.jpg" alt="Marta del Castillo: 17 años buscando su cuerpo" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">Marta del Castillo: 17 años buscando su cuerpo</h3>
       <div class="article-meta"><span>Sevilla · 2009</span><span class="dot"></span><span>12 min</span></div>
@@ -601,7 +642,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-diana-quer.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-diana-quer-800.webp" type="image/webp"><img src="img-diana-quer.png" alt="Caso Diana Quer: 500 días buscándola" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-diana-quer-800.webp" type="image/webp"><img src="images/optimizadas/img-diana-quer-1200.jpg" alt="Caso Diana Quer: 500 días buscándola" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">Caso Diana Quer: 500 días buscándola</h3>
       <div class="article-meta"><span>Galicia · 2016</span><span class="dot"></span><span>11 min</span></div>
@@ -611,7 +652,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-asunta.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-asunta-800.webp" type="image/webp"><img src="img-asunta.png" alt="El caso Asunta: el crimen que juzgó a sus padres adoptivos" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-asunta-800.webp" type="image/webp"><img src="images/optimizadas/img-asunta-1200.jpg" alt="El caso Asunta: el crimen que juzgó a sus padres adoptivos" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">El caso Asunta: el crimen que juzgó a sus padres adoptivos</h3>
       <div class="article-meta"><span>Santiago · 2013</span><span class="dot"></span><span>11 min</span></div>
@@ -621,7 +662,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-asesino-baraja.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-asesino-baraja-800.webp" type="image/webp"><img src="img-asesino-baraja.png" alt="El Asesino de la Baraja: 6 muertos en Madrid" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-asesino-baraja-800.webp" type="image/webp"><img src="images/optimizadas/img-asesino-baraja-1200.jpg" alt="El Asesino de la Baraja: 6 muertos en Madrid" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">El Asesino de la Baraja: 6 muertos en Madrid</h3>
       <div class="article-meta"><span>Madrid · 2003</span><span class="dot"></span><span>10 min</span></div>
@@ -631,7 +672,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-katana.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-katana-800.webp" type="image/webp"><img src="img-katana.png" alt="El asesino de la katana: el crimen de Murcia del año 2000" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-katana-800.webp" type="image/webp"><img src="images/optimizadas/img-katana-1200.jpg" alt="El asesino de la katana: el crimen de Murcia del año 2000" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">El asesino de la katana: el crimen de Murcia del año 2000</h3>
       <div class="article-meta"><span>Murcia · 2000</span><span class="dot"></span><span>9 min</span></div>
@@ -641,7 +682,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-puerto-hurraco.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-puerto-hurraco-800.webp" type="image/webp"><img src="img-puerto-hurraco.png" alt="La matanza de Puerto Hurraco: una venganza de décadas" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-puerto-hurraco-800.webp" type="image/webp"><img src="images/optimizadas/img-puerto-hurraco-1200.jpg" alt="La matanza de Puerto Hurraco: una venganza de décadas" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">La matanza de Puerto Hurraco: una venganza de décadas</h3>
       <div class="article-meta"><span>Badajoz · 1990</span><span class="dot"></span><span>10 min</span></div>
@@ -651,7 +692,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-crimen-rol.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-crimen-rol-800.webp" type="image/webp"><img src="img-crimen-rol.png" alt="Los Crímenes del Rol: adolescentes que mataron por un juego" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-crimen-rol-800.webp" type="image/webp"><img src="images/optimizadas/img-crimen-rol-1200.jpg" alt="Los Crímenes del Rol: adolescentes que mataron por un juego" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">Los Crímenes del Rol: adolescentes que mataron por un juego</h3>
       <div class="article-meta"><span>Madrid · 1994</span><span class="dot"></span><span>9 min</span></div>
@@ -661,7 +702,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-urquijo.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-urquijo-800.webp" type="image/webp"><img src="img-urquijo.png" alt="El Crimen de los Marqueses de Urquijo" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-urquijo-800.webp" type="image/webp"><img src="images/optimizadas/img-urquijo-1200.jpg" alt="El Crimen de los Marqueses de Urquijo" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">El Crimen de los Marqueses de Urquijo</h3>
       <div class="article-meta"><span>Madrid · 1980</span><span class="dot"></span><span>11 min</span></div>
@@ -671,7 +712,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-el-lute.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-el-lute-800.webp" type="image/webp"><img src="img-el-lute.png" alt="El Lute: escapó dos veces y se convirtió en leyenda" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-el-lute-800.webp" type="image/webp"><img src="images/optimizadas/img-el-lute-1200.jpg" alt="El Lute: escapó dos veces y se convirtió en leyenda" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">El Lute: escapó dos veces y se convirtió en leyenda</h3>
       <div class="article-meta"><span>España · 1965</span><span class="dot"></span><span>12 min</span></div>
@@ -681,7 +722,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-crimen-cuenca.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-crimen-cuenca-800.webp" type="image/webp"><img src="img-crimen-cuenca.png" alt="El crimen de Cuenca: el error judicial que condenó a dos inocentes" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-crimen-cuenca-800.webp" type="image/webp"><img src="images/optimizadas/img-crimen-cuenca-1200.jpg" alt="El crimen de Cuenca: el error judicial que condenó a dos inocentes" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">El crimen de Cuenca: el error judicial que condenó a dos inocentes</h3>
       <div class="article-meta"><span>Cuenca · 1910</span><span class="dot"></span><span>11 min</span></div>
@@ -691,7 +732,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-marta-calvo.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-marta-calvo-800.webp" type="image/webp"><img src="img-marta-calvo.png" alt="Caso Marta Calvo: la desaparición que destapó a un asesino en serie" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-marta-calvo-800.webp" type="image/webp"><img src="images/optimizadas/img-marta-calvo-1200.jpg" alt="Caso Marta Calvo: la desaparición que destapó a un asesino en serie" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">Caso Marta Calvo: la desaparición que destapó a un asesino en serie</h3>
       <div class="article-meta"><span>Valencia · 2019</span><span class="dot"></span><span>11 min</span></div>
@@ -701,7 +742,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-wanninkhof-bis.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-wanninkhof-bis-800.webp" type="image/webp"><img src="img-wanninkhof-bis.png" alt="El asesino que mató de nuevo mientras una inocente cumplía condena" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-wanninkhof-bis-800.webp" type="image/webp"><img src="images/optimizadas/img-wanninkhof-bis-1200.jpg" alt="El asesino que mató de nuevo mientras una inocente cumplía condena" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">El asesino que mató de nuevo mientras una inocente cumplía condena</h3>
       <div class="article-meta"><span>Marbella · 1999-2003</span><span class="dot"></span><span>11 min</span></div>
@@ -711,7 +752,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-aguilar.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-aguilar-800.webp" type="image/webp"><img src="img-aguilar.png" alt="Las Niñas de Aguilar: desaparecieron haciendo autostop" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-aguilar-800.webp" type="image/webp"><img src="images/optimizadas/img-aguilar-1200.jpg" alt="Las Niñas de Aguilar: desaparecieron haciendo autostop" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">Las Niñas de Aguilar: desaparecieron haciendo autostop</h3>
       <div class="article-meta"><span>Palencia · 1992</span><span class="dot"></span><span>10 min</span></div>
@@ -721,7 +762,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-arropiero.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-arropiero-800.webp" type="image/webp"><img src="img-arropiero.png" alt="El Arropiero: el mayor asesino en serie de España" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-arropiero-800.webp" type="image/webp"><img src="images/optimizadas/img-arropiero-1200.jpg" alt="El Arropiero: el mayor asesino en serie de España" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">El Arropiero: el mayor asesino en serie de España</h3>
       <div class="article-meta"><span>España · 1964-1971</span><span class="dot"></span><span>12 min</span></div>
@@ -731,7 +772,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-breton.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-breton-800.webp" type="image/webp"><img src="img-breton.png" alt="Caso Bretón: la desaparición de Ruth y José" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-breton-800.webp" type="image/webp"><img src="images/optimizadas/img-breton-1200.jpg" alt="Caso Bretón: la desaparición de Ruth y José" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">Caso Bretón: la desaparición de Ruth y José</h3>
       <div class="article-meta"><span>Córdoba · 2011</span><span class="dot"></span><span>11 min</span></div>
@@ -741,7 +782,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-envenenadora.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-envenenadora-800.webp" type="image/webp"><img src="img-envenenadora.png" alt="La Envenenadora de Valencia: la última mujer ejecutada en España" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-envenenadora-800.webp" type="image/webp"><img src="images/optimizadas/img-envenenadora-1200.jpg" alt="La Envenenadora de Valencia: la última mujer ejecutada en España" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag">True Crime</span>
       <h3 class="article-title">La Envenenadora de Valencia: última mujer ejecutada en España</h3>
       <div class="article-meta"><span>Valencia · 1959</span><span class="dot"></span><span>10 min</span></div>
@@ -1074,7 +1115,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
   </div>
   <div class="articles-grid">
     <div class="article-card clickable reveal" onclick="location.href='articulo-eclipse-2026.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-eclipse-2026-800.webp" type="image/webp"><img src="img-eclipse-2026.png" alt="Eclipse Solar 12 agosto 2026: España en el centro del fenómeno del siglo" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-eclipse-2026-800.webp" type="image/webp"><img src="images/optimizadas/img-eclipse-2026-1200.jpg" alt="Eclipse Solar 12 agosto 2026: España en el centro del fenómeno del siglo" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag" style="background:rgba(249,115,22,0.15);color:#f39c12;border-color:rgba(249,115,22,0.3)">☀️ Ciencia</span>
       <h3 class="article-title">Eclipse Solar 12 agosto 2026: España en el centro del fenómeno del siglo</h3>
       <div class="article-meta"><span>España · 12 Ago 2026</span><span class="dot"></span><span>10 min</span></div>
@@ -1084,7 +1125,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-super-elnino.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-super-elnino-800.webp" type="image/webp"><img src="img-super-elnino.png" alt="Super El Niño 2026: el fenómeno más devastador desde 1877" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-super-elnino-800.webp" type="image/webp"><img src="images/optimizadas/img-super-elnino-1200.jpg" alt="Super El Niño 2026: el fenómeno más devastador desde 1877" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag" style="background:rgba(249,115,22,0.15);color:#f97316;border-color:rgba(249,115,22,0.3)">Ciencia</span>
       <h3 class="article-title">Super El Niño 2026: el fenómeno más devastador desde 1877</h3>
       <div class="article-meta"><span>Global · 2026</span><span class="dot"></span><span>8 min</span></div>
@@ -1094,7 +1135,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-marianas.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-marianas-800.webp" type="image/webp"><img src="img-marianas.png" alt="Qué encontraron realmente en el fondo del Pacífico" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-marianas-800.webp" type="image/webp"><img src="images/optimizadas/img-marianas-1200.jpg" alt="Qué encontraron realmente en el fondo del Pacífico" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag" style="background:rgba(249,115,22,0.15);color:#38bdf8;border-color:rgba(249,115,22,0.3)">Océanos</span>
       <h3 class="article-title">Qué encontraron realmente en el fondo del Pacífico</h3>
       <div class="article-meta"><span>Océano Pacífico</span><span class="dot"></span><span>6 min</span></div>
@@ -1104,7 +1145,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-hantavirus.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-hantavirus-800.webp" type="image/webp"><img src="img-hantavirus.png" alt="Hantavirus: el brote del crucero Hondius" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-hantavirus-800.webp" type="image/webp"><img src="images/optimizadas/img-hantavirus-1200.jpg" alt="Hantavirus: el brote del crucero Hondius" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag" style="background:rgba(249,115,22,0.15);color:#f97316;border-color:rgba(249,115,22,0.3)">Salud</span>
       <h3 class="article-title">Hantavirus: el brote del crucero Hondius</h3>
       <div class="article-meta"><span>Antártida</span><span class="dot"></span><span>8 min</span></div>
@@ -1114,7 +1155,7 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
       </div>
     </div>
     <div class="article-card clickable reveal" onclick="location.href='articulo-falsos-recuerdos.html'">
-      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-falsos-recuerdos-800.webp" type="image/webp"><img src="img-falsos-recuerdos.png" alt="El fenómeno que hace que recuerdes cosas que nunca pasaron" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
+      <div class="card-img" style="background:#000;overflow:hidden"><picture><source srcset="images/optimizadas/img-falsos-recuerdos-800.webp" type="image/webp"><img src="images/optimizadas/img-falsos-recuerdos-1200.jpg" alt="El fenómeno que hace que recuerdes cosas que nunca pasaron" width="800" height="533" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;opacity:0.85"></picture></div>
       <span class="tag" style="background:rgba(249,115,22,0.15);color:#a78bfa;border-color:rgba(249,115,22,0.3)">Mente</span>
       <h3 class="article-title">El fenómeno que hace que recuerdes cosas que nunca pasaron</h3>
       <div class="article-meta"><span>Psicología</span><span class="dot"></span><span>5 min</span></div>
@@ -1277,6 +1318,24 @@ a[href], button:not(:disabled), summary, select, label[for], [role="button"], [o
         <text x="360" y="453" fill="rgba(244,242,238,0.4)" font-size="9" font-family="Barlow,sans-serif">Los Galindos · 1975</text>
       </a>
     </svg>
+    <ul class="mapa-lista" aria-label="Casos del mapa">
+      <li><a href="articulo-alcasser.html"><strong>Alcàsser</strong><span>1992</span></a></li>
+      <li><a href="articulo-puerto-hurraco.html"><strong>Puerto Hurraco</strong><span>1990</span></a></li>
+      <li><a href="articulo-asesino-baraja.html"><strong>Madrid</strong><span>Baraja · 2003</span></a></li>
+      <li><a href="articulo-katana.html"><strong>Murcia</strong><span>Katana · 2000</span></a></li>
+      <li><a href="articulo-marta-castillo.html"><strong>Sevilla</strong><span>Marta · 2009</span></a></li>
+      <li><a href="articulo-wanninkhof.html"><strong>Marbella</strong><span>Wanninkhof · 1999</span></a></li>
+      <li><a href="articulo-crimen-rol.html"><strong>Madrid</strong><span>Rol · 1994</span></a></li>
+      <li><a href="articulo-urquijo.html"><strong>Somosaguas</strong><span>Urquijo · 1980</span></a></li>
+      <li><a href="articulo-el-lute.html"><strong>Salamanca</strong><span>El Lute · 1965</span></a></li>
+      <li><a href="articulo-asunta.html"><strong>Santiago</strong><span>Asunta · 2013</span></a></li>
+      <li><a href="articulo-sacamantecas.html"><strong>Vitoria</strong><span>Sacamantecas · 1870s</span></a></li>
+      <li><a href="articulo-crimen-fago.html"><strong>Fago</strong><span>Huesca · 2007</span></a></li>
+      <li><a href="articulo-enriqueta-marti.html"><strong>Barcelona</strong><span>Raval · 1912</span></a></li>
+      <li><a href="articulo-guardia-urbana.html"><strong>Foix</strong><span>Guardia Urbana · 2017</span></a></li>
+      <li><a href="articulo-caras-belmez.html"><strong>Bélmez</strong><span>Caras · 1971</span></a></li>
+      <li><a href="articulo-galindos.html"><strong>Paradas</strong><span>Los Galindos · 1975</span></a></li>
+    </ul>
 
     <!-- LEYENDA -->
     <div style="display:flex;justify-content:center;gap:24px;margin-top:24px;flex-wrap:wrap">
@@ -1494,21 +1553,23 @@ window.addEventListener('scroll', () => { navbar.classList.toggle('scrolled', wi
 document.getElementById('menuBtn').addEventListener('click', () => {
   const links = document.getElementById('navLinks');
   const btn = document.getElementById('menuBtn');
-  const abierto = links.style.display === 'flex';
-  btn.setAttribute('aria-expanded', abierto ? 'false' : 'true');
-  if (abierto) {
-    links.style.display = 'none';
-  } else {
-    links.style.cssText = 'display:flex;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:rgba(5,6,10,0.98);border-bottom:1px solid rgba(255,255,255,0.07);padding:20px 20px;gap:20px;';
-  }
+  const abierto = links.classList.toggle('open');
+  btn.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+  btn.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
+  document.querySelector('nav').classList.toggle('menu-open', abierto);
 });
+document.getElementById('navLinks').addEventListener('click', e => { if (e.target.closest('a')) document.getElementById('menuBtn').click(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.getElementById('navLinks').classList.contains('open')) document.getElementById('menuBtn').click(); });
 
 // REVEAL
 const reveals = document.querySelectorAll('.reveal');
-const observer = new IntersectionObserver(entries => {
-  entries.forEach((e, i) => { if (e.isIntersecting) { setTimeout(() => e.target.classList.add('visible'), i * 60); } });
-}, { threshold: 0.08 });
-reveals.forEach(r => observer.observe(r));
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.remove('reveal-pending'); e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  }, { threshold: 0.01, rootMargin: '0px 0px 80px 0px' });
+  // Solo se anima lo que está por debajo de la pantalla: lo visible al cargar nunca se oculta
+  reveals.forEach(r => { if (r.getBoundingClientRect().top > window.innerHeight) { r.classList.add('reveal-pending'); observer.observe(r); } });
+}
 
 // NEWSLETTER (sin servidor: prepara un correo de alta; no se simula un registro que no existe)
 document.getElementById('newsletterBtn').addEventListener('click', () => {
