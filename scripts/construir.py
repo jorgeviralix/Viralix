@@ -151,6 +151,19 @@ class Render:
         self.fuentes_html = ""
         self.imagenes = []  # (tipo, alt, pie)
 
+    def html_crudo(self, body: str) -> str:
+        """Cuerpo ya en HTML (artículos de la primera etapa): solo añade id a los h2 y construye el índice."""
+        usados = set()
+        def h2(m):
+            txt = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+            hid = slugify(txt) or "seccion"
+            while hid in usados:
+                hid += "-2"
+            usados.add(hid)
+            self.toc.append((hid, txt))
+            return f'<h2 id="{hid}">{m.group(1)}</h2>'
+        return re.sub(r"<h2>(.*?)</h2>", h2, body, flags=re.S)
+
     def figura(self, tipo: str, alt: str, pie: str) -> str:
         src = f"images/articulos/{self.slug}-{tipo}.webp"
         w, h = img_size(ROOT / src)
@@ -379,7 +392,8 @@ FOOTER = f"""<footer class="site-footer">
 
 
 def head(title: str, desc: str, canonical: str, og_type: str, image: str, image_alt: str,
-         extra_meta: str = "", jsonld: list | None = None, robots: str = "index, follow, max-image-preview:large") -> str:
+         extra_meta: str = "", jsonld: list | None = None, robots: str = "index, follow, max-image-preview:large",
+         og_w: int = 1200, og_h: int = 630) -> str:
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>\n' for j in (jsonld or []))
     return f"""<!DOCTYPE html>
 <html lang="es">
@@ -401,8 +415,8 @@ def head(title: str, desc: str, canonical: str, og_type: str, image: str, image_
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{image}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="{og_w}">
+<meta property="og:image:height" content="{og_h}">
 <meta property="og:image:alt" content="{e(image_alt)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(title)}">
@@ -412,14 +426,15 @@ def head(title: str, desc: str, canonical: str, og_type: str, image: str, image_
 {extra_meta}{THEME_INIT}
 {CONSENT}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE}" crossorigin="anonymous"></script>
-<link rel="preload" href="/assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/fuentes.css">
-<link rel="stylesheet" href="/assets/css/viralix.css?v=20261112">
+<link rel="preload" href="/assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fuentes.css?v={VER}">
+<link rel="stylesheet" href="/assets/css/viralix.css?v={VER}">
 {ld}</head>"""
 
 
-SCRIPTS = '<script src="/assets/js/viralix.js" defer></script>\n<script src="/cookies-banner.js" defer></script>'
+VER = "20261116"
+SCRIPTS = f'<script src="/assets/js/viralix.js?v={VER}" defer></script>\n<script src="/cookies-banner.js" defer></script>'
 
 ORG = {"@type": "Organization", "name": "VIRALIX", "url": SITE + "/",
        "logo": {"@type": "ImageObject", "url": SITE + "/images/logo-viralix.png", "width": 512, "height": 512},
@@ -459,13 +474,19 @@ def cargar_articulos():
         meta, body = leer_md(p)
         meta["slug"] = p.stem
         r = Render(p.stem, meta)
-        meta["_html"] = r.bloques(body)
+        meta.setdefault("entradilla", ""); meta.setdefault("lugar", "")
+        meta["_html"] = r.html_crudo(body) if meta.get("formato") == "html" else r.bloques(body)
         meta["_r"] = r
         meta["_palabras"] = palabras(meta["_html"]) + palabras(meta.get("entradilla", ""))
         arts.append(meta)
-    orden = {"es": 0, "latam": 1, "intl": 2, "mist": 3, "crim": 4}
+    orden = {"es": 0, "latam": 1, "intl": 2, "mist": 3, "crim": 4, "ciencia": 5}
     arts.sort(key=lambda a: (orden[a["categoria"]], a.get("orden", "50"), a["slug"]))
     return arts
+
+
+def separar(todos):
+    """Artículos de la plantilla (portada, feed, autor) y artículos de la primera etapa (solo se renderizan)."""
+    return [a for a in todos if not a.get("legado")], [a for a in todos if a.get("legado")]
 
 
 def card_html(slug, titulo, cat, meta_txt, img, img_w=1200, img_h=630, extra_class="") -> str:
@@ -566,25 +587,38 @@ def nota_autor_html(a) -> str:
             f'<p><em>— <a href="{AUTOR["url"]}">{AUTOR["corto"]}</a>, fundador y editor de VIRALIX</em></p></aside>')
 
 
+COVER_SIZES = "(max-width: 900px) 100vw, 1100px"
+AUTHOR_BOX_JF = '<aside class="author-box" aria-label="Sobre el autor"><div class="author-box__avatar" aria-hidden="true">JF</div><div><h2><a href="/autor/jorge-de-la-fuente.html" rel="author">Jorge de la Fuente Gutiérrez</a></h2><p>Fundador y editor de VIRALIX. Escribe sobre crímenes reales, misterios y criminología desde la provincia de Jaén siguiendo nuestra <a href="/metodologia.html">metodología editorial</a>. <a href="/autor/jorge-de-la-fuente.html">Ver perfil y artículos</a>. ¿Has visto un error? <a href="/contacto.html">Escríbenos</a> y lo revisamos.</p></div></aside>'
+
+
 def render_articulo(a, arts):
     slug, r = a["slug"], a["_r"]
     cat = CATS[a["categoria"]]
     url = f"{SITE}/articulo-{slug}.html"
-    cover_jpg = f"{SITE}/images/articulos/{slug}-portada.jpg"
+    es_leg = bool(a.get("legado"))
+    cover_jpg = f"{SITE}/img-{slug}.png" if es_leg else f"{SITE}/images/articulos/{slug}-portada.jpg"
+    og_w, og_h = (1536, 1024) if es_leg else (1200, 630)
+    pub_iso = a.get("publicado_iso") or a["publicado"] + "T09:00:00+01:00"
+    mod_iso = a.get("actualizado_iso") or a["actualizado"] + "T09:00:00+01:00"
+    thumb = f"{SITE}/images/optimizadas/img-{slug}-800.webp" if es_leg else f"{SITE}/images/articulos/{slug}-portada.webp"
+    ld_author = ({"@type": "Organization", "name": "Equipo editorial VIRALIX", "url": SITE + "/sobre.html"} if es_leg else
+                 {"@type": "Person", "@id": SITE + AUTOR["url"] + "#persona", "name": AUTOR["nombre"],
+                  "url": SITE + AUTOR["url"], "jobTitle": "Fundador y editor de VIRALIX"})
+    pre_img = (f"/images/optimizadas/img-{slug}-800.webp 800w, /images/optimizadas/img-{slug}-1200.webp 1200w" if es_leg
+               else f"/images/articulos/{slug}-portada.webp")
     cover_alt = a.get("alt_portada", f"Portada de VIRALIX: {a['titulo_corto']}")
     minutos = max(4, math.ceil(a["_palabras"] / 220))
-    title = f'{a["titulo_seo"]} | VIRALIX'
+    title = a.get("titulo_completo") or f'{a["titulo_seo"]} | VIRALIX'
     jsonld = [
         {"@context": "https://schema.org", "@type": "Article", "@id": url + "#articulo",
          "headline": a["titulo"][:110], "alternativeHeadline": a["titulo_seo"], "description": a["descripcion"],
-         "image": [{"@type": "ImageObject", "url": cover_jpg, "width": 1200, "height": 630, "caption": cover_alt}],
-         "thumbnailUrl": f"{SITE}/images/articulos/{slug}-portada.webp",
-         "datePublished": a["publicado"] + "T09:00:00+01:00", "dateModified": a["actualizado"] + "T09:00:00+01:00",
+         "image": [{"@type": "ImageObject", "url": cover_jpg, "width": og_w, "height": og_h, "caption": cover_alt}],
+         "thumbnailUrl": thumb,
+         "datePublished": pub_iso, "dateModified": mod_iso,
          "inLanguage": "es-ES", "articleSection": cat["nombre"], "keywords": a.get("palabras_clave", ""),
          "wordCount": a["_palabras"], "isAccessibleForFree": True,
          "articleBody": extracto(a["entradilla"] + " " + a["_html"], 600),
-         "author": {"@type": "Person", "@id": SITE + AUTOR["url"] + "#persona", "name": AUTOR["nombre"],
-                    "url": SITE + AUTOR["url"], "jobTitle": "Fundador y editor de VIRALIX"},
+         "author": ld_author,
          "publisher": ORG,
          "mainEntityOfPage": {"@type": "WebPage", "@id": url}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -592,14 +626,42 @@ def render_articulo(a, arts):
             {"@type": "ListItem", "position": 2, "name": cat["nombre"], "item": f"{SITE}/#{cat['ancla']}"},
             {"@type": "ListItem", "position": 3, "name": a["titulo_corto"], "item": url}]},
     ]
-    extra = (f'<meta property="article:published_time" content="{a["publicado"]}T09:00:00+01:00">\n'
-             f'<meta property="article:modified_time" content="{a["actualizado"]}T09:00:00+01:00">\n'
+    extra = (f'<meta property="article:published_time" content="{pub_iso}">\n'
+             f'<meta property="article:modified_time" content="{mod_iso}">\n'
              f'<meta property="article:section" content="{e(cat["nombre"])}">\n'
-             f'<meta name="author" content="{AUTOR["nombre"]}">\n')
+             f'<meta name="author" content="{"Equipo VIRALIX" if es_leg else AUTOR["nombre"]}">\n'
+             f'<link rel="preload" as="image" type="image/webp" imagesrcset="{pre_img}" imagesizes="{COVER_SIZES}" fetchpriority="high">\n')
     toc = "".join(f'<li><a href="#{i}">{inline(t)}</a></li>' for i, t in r.toc)
     estado = f'<span class="status-pill">{e(a["estado"])}</span>' if a.get("estado") else ""
-    w, h = img_size(IMG_DIR / f"{slug}-portada.webp")
-    page = f"""{head(title, a['descripcion'], url, 'article', cover_jpg, cover_alt, extra, jsonld)}
+    leg = bool(a.get("legado"))
+    kicker = f'<p class="kicker">{e(a["antetitulo"])}</p>' if a.get("antetitulo") else ""
+    dek = f'<p class="article-dek">{a["entradilla"] if leg else inline(a["entradilla"])}</p>' if a.get("entradilla") else ""
+    lugar_anio = " · ".join(e(x) for x in (a.get("lugar", ""), a.get("anio", "")) if x)
+    tags = [x.strip() for x in a.get("etiquetas", "").split("|") if x.strip()]
+    if tags:
+        estado += '<span class="tags">' + "".join(f'<span class="tag">{e(t)}</span>' for t in tags) + "</span>"
+    if leg:
+        webp = f"/images/optimizadas/img-{slug}-1200.webp"
+        srcset = f"/images/optimizadas/img-{slug}-800.webp 800w, {webp} 1200w"
+        w, h = img_size(ROOT / webp.lstrip("/"))
+        cover_html = (f'<figure class="cover"><picture><source type="image/webp" srcset="{srcset}" sizes="{COVER_SIZES}">'
+                      f'<img src="/images/optimizadas/img-{slug}-1200.jpg" alt="{e(cover_alt)}" width="{w}" height="{h}" fetchpriority="high" decoding="async"></picture></figure>')
+        byline = 'Por <a href="/sobre.html"><strong>Equipo VIRALIX</strong></a>'
+        apoyo = "" if "buymeacoffee" in a["_html"] else apoyo_html({})
+        author_box = ('<aside class="author-box" aria-label="Sobre la autoría"><div class="author-box__avatar" aria-hidden="true">VX</div><div>'
+                      '<h2><a href="/sobre.html">Equipo VIRALIX</a></h2><p>Artículo de la primera etapa de VIRALIX, elaborado por el equipo editorial siguiendo nuestra '
+                      '<a href="/metodologia.html">metodología</a>. ¿Has visto un error? <a href="/contacto.html">Escríbenos</a>.</p></div></aside>')
+    else:
+        srcset = f"/images/articulos/{slug}-portada.webp"
+        w, h = img_size(IMG_DIR / f"{slug}-portada.webp")
+        cover_html = (f'<figure class="cover">\n        <picture><source srcset="{srcset}" type="image/webp">'
+                      f'<img src="/images/articulos/{slug}-portada.jpg" alt="{e(cover_alt)}" width="{w}" height="{h}" fetchpriority="high" decoding="async"></picture>\n'
+                      f'        <figcaption>{inline(a.get("pie_portada", "Ilustración de portada."))}<span class="credit">Ilustración: elaboración propia de VIRALIX'
+                      f'{(". " + CREDITO_MAPA[a["mapa"]["base"]]) if a.get("mapa") else ""}.</span></figcaption>\n      </figure>')
+        byline = f'Escrito por <a href="{AUTOR["url"]}" rel="author"><strong>{AUTOR["corto"]}</strong></a>'
+        apoyo = apoyo_html(a)
+        author_box = AUTHOR_BOX_JF
+    page = f"""{head(title, a['descripcion'], url, 'article', cover_jpg, cover_alt, extra, jsonld, og_w=og_w, og_h=og_h)}
 <body class="page-articulo {cat['clase']}">
 {header()}
 <main id="contenido">
@@ -608,31 +670,29 @@ def render_articulo(a, arts):
     <header class="article-hero">
       <div class="article-hero__head">
         <a class="chip" href="/#{cat['ancla']}">{e(cat['nombre'])}</a>
+        {kicker}
         <h1 itemprop="headline">{e(a['titulo'])}</h1>
-        <p class="article-dek">{inline(a['entradilla'])}</p>
+        {dek}
       </div>
       <div class="article-meta">
-        <span>Escrito por <a href="{AUTOR['url']}" rel="author"><strong>{AUTOR['corto']}</strong></a></span>
+        <span>{byline}</span>
         <span>Publicado el <time datetime="{a['publicado']}">{fecha_larga(a['publicado'])}</time></span>
         <span>{minutos} min de lectura</span>
-        <span>{e(a['lugar'])} · {e(a['anio'])}</span>
+        <span>{lugar_anio}</span>
         {estado}
       </div>
-      <figure class="cover">
-        <picture><source srcset="/images/articulos/{slug}-portada.webp" type="image/webp"><img src="/images/articulos/{slug}-portada.jpg" alt="{e(cover_alt)}" width="{w}" height="{h}" fetchpriority="high" decoding="async"></picture>
-        <figcaption>{inline(a.get('pie_portada', 'Ilustración de portada.'))}<span class="credit">Ilustración: elaboración propia de VIRALIX{('. ' + CREDITO_MAPA[a['mapa']['base']]) if a.get('mapa') else ''}.</span></figcaption>
-      </figure>
+      {cover_html}
     </header>
     <div class="article-layout">
       <nav class="toc" aria-label="Índice del artículo"><div class="toc__box"><p class="toc__title">En este artículo</p><ol>{toc}</ol></div></nav>
       <div class="prose" itemprop="articleBody">
 {a['_html']}
 {r.fuentes_html}
-{apoyo_html(a)}
+{apoyo}
 {relacionados_bloque(a, arts)}
 {nota_autor_html(a)}
 {share_block(url, a['titulo_seo'])}
-        <aside class="author-box" aria-label="Sobre el autor"><div class="author-box__avatar" aria-hidden="true">JF</div><div><h2><a href="{AUTOR['url']}" rel="author">{AUTOR['nombre']}</a></h2><p>Fundador y editor de VIRALIX. Escribe sobre crímenes reales, misterios y criminología desde la provincia de Jaén siguiendo nuestra <a href="/metodologia.html">metodología editorial</a>. <a href="{AUTOR['url']}">Ver perfil y artículos</a>. ¿Has visto un error? <a href="/contacto.html">Escríbenos</a> y lo revisamos.</p></div></aside>
+        {author_box}
         <p class="updated">Última revisión: <time datetime="{a['actualizado']}">{fecha_larga(a['actualizado'])}</time>.</p>
       </div>
     </div>
@@ -806,6 +866,10 @@ def optimizar_antiguas():
             im = Image.open(png).convert("RGB")
             h = round(im.height * wdt / im.width)
             im.resize((wdt, h), Image.LANCZOS).save(out, "WEBP", quality=78, method=6)
+        jpg = OPT_DIR / f"{png.stem}-1200.jpg"  # respaldo ligero para navegadores sin WebP
+        if not jpg.exists():
+            im = Image.open(png).convert("RGB")
+            im.resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS).save(jpg, "JPEG", quality=80, optimize=True, progressive=True)
 
 
 # ---------------------------------------------------------------------------
@@ -928,17 +992,17 @@ def portada(arts):
 
 
 def main():
-    arts = cargar_articulos()
+    arts, legado = separar(cargar_articulos())
     datos_imagenes(arts)
     if "--imagenes" in sys.argv:
         slugs = [x for x in sys.argv[1:] if not x.startswith("--")]
         subprocess.run(["node", str(ROOT / "scripts" / "generar_imagenes.cjs"), *slugs], check=True)
         convertir_imagenes()
     optimizar_antiguas()
-    arts = cargar_articulos()  # re-render con tamaños reales de imagen
+    arts, legado = separar(cargar_articulos())  # re-render con tamaños reales de imagen
     global ARTS
     ARTS = arts
-    for a in arts:
+    for a in arts + legado:
         render_articulo(a, arts)
     paginas = render_paginas() if (CONT / "paginas").exists() else []
     render_autor(arts)
