@@ -21,10 +21,8 @@ window.adsbygoogle=window.adsbygoogle||[];window.adsbygoogle.requestNonPersonali
 :root{--bg:#0a0804;--bg2:#120e08;--bg3:#1a1510;--border:rgba(217,119,6,0.1);--amber:#d97706;--amber2:#f59e0b;--amber-dark:#92400e;--white:#f5efe6;--muted:rgba(245,239,230,0.4);--gris:#6b5e4e;--verde:#059669}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--white);font-family:'Lora',serif;font-weight:400;line-height:1.85;cursor:none;overflow-x:hidden}
-@media(hover:none){.cursor,.cursor-ring{display:none!important}body{cursor:auto!important}}
-.cursor{width:8px;height:8px;background:var(--amber);border-radius:50%;position:fixed;pointer-events:none;z-index:9999;mix-blend-mode:difference}
-.cursor-ring{width:32px;height:32px;border:1px solid rgba(217,119,6,0.3);border-radius:50%;position:fixed;pointer-events:none;z-index:9998;transition:all .12s ease}
+body{background:var(--bg);color:var(--white);font-family:'Lora',serif;font-weight:400;line-height:1.85;overflow-x:hidden}
+
 .progress-bar{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--amber-dark),var(--amber),var(--amber2));z-index:9999;width:0%}
 nav{position:fixed;top:2px;left:0;right:0;z-index:500;padding:20px 48px;display:flex;align-items:center;justify-content:space-between;transition:all .4s}
 nav.scrolled{background:rgba(10,8,4,0.95);border-bottom:1px solid var(--border);backdrop-filter:blur(16px)}
@@ -133,8 +131,6 @@ ins.adsbygoogle[data-ad-status="unfilled"],ins.adsbygoogle:empty{display:none!im
 </head>
 <body>
 <div class="progress-bar" id="progressBar"></div>
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cursorRing"></div>
 
 <nav id="navbar">
   <a href="index.html" class="logo">VIRAL<span>I</span>X</a>
@@ -302,9 +298,6 @@ ins.adsbygoogle[data-ad-status="unfilled"],ins.adsbygoogle:empty{display:none!im
 
 <script>
 window.addEventListener('scroll',()=>{const t=document.body.scrollHeight-window.innerHeight;document.getElementById('progressBar').style.width=(window.scrollY/t*100)+'%'});
-const cursor=document.getElementById('cursor'),ring=document.getElementById('cursorRing');let mx=0,my=0;
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
-(function a(){cursor.style.transform=`translate(${mx-4}px,${my-4}px)`;const rx=parseFloat(ring.style.left||0),ry=parseFloat(ring.style.top||0);ring.style.left=(rx+(mx-16-rx)*0.15)+'px';ring.style.top=(ry+(my-16-ry)*0.15)+'px';requestAnimationFrame(a)})();
 const nav=document.getElementById('navbar');window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>60)});
 const reveals=document.querySelectorAll('.reveal');const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}})},{threshold:0.08});reveals.forEach(r=>io.observe(r));
 </script>

@@ -336,3 +336,6 @@ figcaption .credit { display: block; margin-top: 2px; font-size: 12px; opacity: 
 .cafe { text-align: center; margin: 18px 0 40px; }
 .cafe a { display: inline-block; padding: 12px 28px; border-radius: 8px; background: #ffdd00; color: #000; font-weight: 700; font-size: 15px; text-decoration: none; }
 .cafe a:hover { filter: brightness(.95); }
+
+/* Cursor nativo: puntero en todo lo clicable */
+a[href], button:not(:disabled), summary, select, label[for], [role="button"], [onclick], input[type="submit"], input[type="checkbox"], input[type="radio"] { cursor: pointer; }

@@ -43,12 +43,8 @@ window.adsbygoogle=window.adsbygoogle||[];window.adsbygoogle.requestNonPersonali
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-@media (hover: none) { .cursor, .cursor-ring { display: none !important; } body { cursor: auto !important; } }
-body { background: var(--black); color: var(--white); font-family: var(--font-body); overflow-x: hidden; cursor: none; }
 
-/* CURSOR */
-.cursor { width: 10px; height: 10px; background: var(--accent); border-radius: 50%; position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999; transition: transform .12s ease; mix-blend-mode: difference; }
-.cursor-ring { width: 36px; height: 36px; border: 1px solid rgba(232,50,26,0.5); border-radius: 50%; position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9998; transition: transform .25s ease, width .2s, height .2s; }
+body { background: var(--black); color: var(--white); font-family: var(--font-body); overflow-x: hidden; }
 
 /* NOISE */
 body::before { content: ''; position: fixed; inset: 0; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E"); pointer-events: none; z-index: 1000; opacity: 0.6; }
@@ -233,7 +229,6 @@ body.light { --black:#f5f5f5; --deep:#eee; --card:#fff; --border:rgba(0,0,0,0.08
 body.light .hero-bg { background: radial-gradient(ellipse 80% 60% at 70% 50%, rgba(232,50,26,0.04) 0%, transparent 60%), linear-gradient(180deg, #f5f5f5 0%, #eee 100%); }
 body.light nav.scrolled { background:rgba(245,245,245,0.97); }
 body.light .ticker { background:var(--accent); }
-body.light .cursor { mix-blend-mode:normal; }
 body.light::before { opacity:0.1; }
 
 /* MAP */
@@ -422,11 +417,13 @@ input, textarea, select { cursor:text; }
 .footer-legal button { background:none; border:0; padding:0; font:inherit; font-size:11px; color:var(--muted); cursor:pointer; }
 .footer-legal button:hover { color:var(--white); }
 @media (prefers-reduced-motion: reduce) {
-  .cursor, .cursor-ring { display:none !important; }
   body { cursor:auto !important; }
   .ticker-inner { animation:none; }
   *, *::before, *::after { transition-duration:.01ms !important; animation-duration:.01ms !important; }
 }
+
+/* Cursor nativo: puntero en todo lo clicable */
+a[href], button:not(:disabled), summary, select, label[for], [role="button"], [onclick], input[type="submit"], input[type="checkbox"], input[type="radio"] { cursor: pointer; }
 </style>
 <link rel="canonical" href="https://www.viralixweb.es/">
 <meta property="og:image" content="https://www.viralixweb.es/images/og-viralix.jpg">
@@ -452,8 +449,6 @@ input, textarea, select { cursor:text; }
 
 
 <div class="progress-bar" id="progressBar"></div>
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cursorRing"></div>
 
 <!-- NAVBAR -->
 <a class="skip-link" href="#articulos">Saltar al contenido</a>
@@ -1482,18 +1477,6 @@ input, textarea, select { cursor:text; }
 
 
 <script>
-// CURSOR
-const cursor = document.getElementById('cursor');
-const ring = document.getElementById('cursorRing');
-let mx = 0, my = 0, rx = 0, ry = 0;
-document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; });
-function animCursor() {
-  cursor.style.transform = `translate(${mx - 5}px, ${my - 5}px)`;
-  rx += (mx - rx) * 0.12; ry += (my - ry) * 0.12;
-  ring.style.transform = `translate(${rx - 18}px, ${ry - 18}px)`;
-  requestAnimationFrame(animCursor);
-}
-animCursor();
 
 // PROGRESS BAR
 window.addEventListener('scroll', () => {
