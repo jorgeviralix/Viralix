@@ -12,7 +12,7 @@ anio: 1872
 lugar: Océano Atlántico
 estado: Sin resolver
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: Mary Celeste, barco fantasma, Dei Gratia, Benjamin Briggs, Azores, Gibraltar 1872, Conan Doyle, misterio del mar, alcohol desnaturalizado
 alt_portada: Ilustración editorial con el mapa del Atlántico Norte, la ruta desde Nueva York hacia las Azores y un marcador en el punto del hallazgo, junto al año 1872
 pie_portada: El Mary Celeste fue hallado entre las Azores y la costa de Portugal, a cientos de millas de cualquier puerto.
@@ -70,7 +70,7 @@ La última anotación en la pizarra de bitácora era del **25 de noviembre de 18
 
 La tripulación del *Dei Gratia* llevó el *Mary Celeste* hasta **Gibraltar**, donde reclamó el derecho de salvamento ante el **Tribunal del Vicealmirantazgo**. El fiscal general de Gibraltar, **Frederick Solly-Flood**, sospechó un crimen: un motín, un asesinato o incluso una conspiración entre ambas tripulaciones para cobrar el salvamento. Ordenó examinar unas manchas que resultaron no ser de sangre y unas marcas en la proa que se atribuyeron al desgaste natural.
 
-No apareció ninguna prueba de violencia. El tribunal concedió a la tripulación del *Dei Gratia* unas **1.700 libras**, aproximadamente una quinta parte del valor del barco y su carga. Era poco, y hay quien lo leyó como una forma discreta de decir que las sospechas no se habían disipado del todo.
+No apareció ninguna prueba de violencia. En marzo de 1873, el tribunal concedió a la tripulación del *Dei Gratia* unas **1.700 libras**, aproximadamente una quinta parte del valor del barco y su carga. Era poco, y hay quien lo leyó como una forma discreta de decir que las sospechas no se habían disipado del todo.
 
 :::cronologia
 - 7 nov 1872 | El Mary Celeste zarpa de Nueva York rumbo a Génova.
@@ -86,9 +86,9 @@ No apareció ninguna prueba de violencia. El tribunal concedió a la tripulació
 
 ## Cuando la ficción se comió la historia
 
-Buena parte de lo que mucha gente «sabe» del *Mary Celeste* es falso. En 1884, un joven médico llamado **Arthur Conan Doyle**, que aún no había creado a Sherlock Holmes, publicó un relato anónimo, *J. Habakuk Jephson's Statement*, inspirado en el caso. En él añadía detalles inventados: tazas de té todavía calientes, comida servida en la mesa, un barco en perfecto orden. Incluso cambiaba el nombre a «*Marie Celeste*».
+Buena parte de lo que mucha gente «sabe» del *Mary Celeste* es falso. En 1884, un joven médico llamado **Arthur Conan Doyle**, que aún no había creado a Sherlock Holmes, publicó un relato anónimo, *J. Habakuk Jephson's Statement*, inspirado en el caso. En él inventaba buena parte de la historia y cambiaba el nombre a «*Marie Celeste*».
 
-Muchos lectores lo tomaron por un documento real, y aquellos detalles inventados se han repetido desde entonces en libros, películas y documentales. Si alguna vez ha oído lo del té todavía caliente, ya sabe de dónde viene.
+Muchos lectores lo tomaron por un documento real. A partir de ahí, las versiones que vinieron después añadieron sus propios adornos: tazas de té todavía calientes, el desayuno servido en la mesa. Lo que consta en la audiencia de Gibraltar es lo contrario: en la mesa del camarote no había nada de comer ni de beber.
 
 ## Las teorías
 
@@ -102,7 +102,7 @@ Una investigación divulgada en 2007 propuso otra explicación: la **bomba de ac
 
 ### Otras hipótesis
 
-Se han propuesto también una **tromba marina**, un **maremoto** submarino, un ataque de **piratas** o un **motín**. Las tres últimas cuentan con poco apoyo: no se robó nada de valor ni había señales de lucha.
+Se han propuesto también una **tromba marina**, un **maremoto** submarino, un ataque de **piratas** o un **motín**. Las dos últimas cuentan con poco apoyo: no se robó nada de valor ni había señales de lucha.
 
 :::nota Lo que sí parece claro
 La mayoría de los historiadores coincide en un punto: la tripulación abandonó el barco **voluntariamente y con cierta prisa**, en el bote salvavidas, creyendo que corría un peligro. El *Mary Celeste* resultó ser más seguro que el bote en el que se marcharon.
@@ -128,7 +128,7 @@ Ese es el verdadero misterio, y probablemente no se resolverá.
 **Diez**: el capitán Benjamin Briggs, su esposa Sarah, su hija Sophia, de dos años, y siete tripulantes. Nunca se encontró rastro de ninguno ni del bote salvavidas.
 
 ### ¿Es verdad que había comida servida y tazas calientes?
-No. Esos detalles proceden de un relato de ficción de Arthur Conan Doyle publicado en 1884. Los testimonios del hallazgo describen un barco en condiciones de navegar, pero no una escena congelada en el tiempo.
+No. Son adornos de la ficción y de las versiones que siguieron al relato que Arthur Conan Doyle publicó en 1884. Los testimonios del hallazgo describen un barco en condiciones de navegar, pero no una escena congelada en el tiempo.
 
 ### ¿Fue un acto de piratería?
 No hay indicios: la carga estaba casi intacta, no faltaban objetos de valor y no había señales de lucha. La audiencia de Gibraltar no encontró pruebas de violencia.
@@ -136,7 +136,14 @@ No hay indicios: la carga estaba casi intacta, no faltaban objetos de valor y no
 ### ¿Dónde está hoy el barco?
 Terminó encallado frente a Haití en 1885, en un intento de fraude al seguro. En 2001 se anunció la localización de sus restos, pero esa identificación ha sido cuestionada.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior atribuía directamente a Conan Doyle el detalle de las tazas de té calientes. Las fuentes consultadas lo sitúan en la ficción y en las versiones posteriores, sin que hayamos podido comprobar que estuviera en su relato. Las fuentes no coinciden en el día de salida de Nueva York (5 o 7 de noviembre) ni en el del hallazgo (4 o 5 de diciembre).
+:::
+
 :::fuentes
+- Royal Museums Greenwich: el misterio del *Mary Celeste*. [rmg.co.uk](https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste)
+- *Smithsonian Magazine*: el hallazgo del barco abandonado en 1872. [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/an-abandoned-merchant-ship-was-discovered-floating-in-the-atlantic-in-1872-the-mystery-of-its-missing-crew-was-never-solved-180985547/)
+- The Arthur Conan Doyle Encyclopedia: «Mary Celeste». [arthur-conan-doyle.com](https://www.arthur-conan-doyle.com/index.php/Mary_Celeste)
 - Hicks, Brian (2004). *Ghost Ship: The Mysterious True Story of the Mary Celeste and Her Missing Crew*. Nueva York: Ballantine Books.
 - Begg, Paul. *Mary Celeste: The Greatest Mystery of the Sea*. Harlow: Pearson Longman.
 - Doyle, Arthur Conan (1884). «J. Habakuk Jephson's Statement». *The Cornhill Magazine*, enero de 1884.
