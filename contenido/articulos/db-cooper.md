@@ -11,7 +11,7 @@ anio: 1971
 lugar: Portland–Seattle, EE. UU.
 estado: Sin resolver
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: D. B. Cooper, Dan Cooper, secuestro aéreo 1971, vuelo 305 Northwest Orient, Boeing 727, NORJAK, FBI, Tena Bar, paracaídas, Columbia
 alt_portada: Ilustración editorial con el mapa de los estados de Washington y Oregón, la ruta del vuelo 305 y un marcador en el suroeste de Washington, junto al año 1971
 pie_portada: El salto se produjo, según el FBI, sobre los bosques del suroeste del estado de Washington.
@@ -48,7 +48,7 @@ Estado: Sin resolver
 
 ## Seattle: dinero a cambio de pasajeros
 
-El avión aterrizó en el aeropuerto de **Seattle-Tacoma** a primera hora de la tarde. El FBI había reunido el dinero —10.000 billetes de 20 dólares cuyos números de serie se fotografiaron— y los paracaídas. Cooper liberó a los **36 pasajeros** y a parte de la tripulación a cambio del rescate. Según los testimonios de la tripulación, en ningún momento perdió la calma; fue educado, casi amable.
+El avión aterrizó en el aeropuerto de **Seattle-Tacoma** entre las cinco y las seis de la tarde, casi de noche. El FBI había reunido el dinero —10.000 billetes de 20 dólares cuyos números de serie se fotografiaron— y los paracaídas. Cooper liberó a los **36 pasajeros** y a parte de la tripulación a cambio del rescate. Según los testimonios de la tripulación, en ningún momento perdió la calma; fue educado, casi amable.
 
 Después dio nuevas instrucciones: el avión debía despegar rumbo a **Ciudad de México**, con escala para repostar, volar a baja altitud y velocidad reducida, con los flaps parcialmente desplegados y **la escalera trasera bajada**. Los pilotos negociaron que repostaría en **Reno** (Nevada).
 
@@ -81,16 +81,17 @@ En **febrero de 1980**, un niño de ocho años, **Brian Ingram**, encontró mien
 - 1972 | Varios secuestros imitadores; la industria introduce la «Cooper vane» en los Boeing 727.
 - Feb 1980 | Brian Ingram encuentra 5.800 dólares del rescate en Tena Bar.
 - Jul 2016 | El FBI suspende la investigación activa del caso NORJAK.
+- Dic 2025 | El FBI devuelve el paracaídas de la familia McCoy sin anunciar ninguna identificación.
 :::
 
-![Infografía con la cronología del caso D. B. Cooper entre 1971 y 2016](cronologia "Cuarenta y cinco años de investigación sin una identificación definitiva.")
+![Infografía con la cronología del caso D. B. Cooper entre 1971 y 2025](cronologia "Más de medio siglo sin una identificación definitiva.")
 
 ## Los sospechosos
 
 A lo largo de los años, el FBI investigó a **cientos de personas**. Algunos nombres se han repetido en libros y documentales:
 
-1. **Richard McCoy**, autor de un secuestro aéreo muy similar en 1972. Fue detenido, pero el FBI consideró que no encajaba con las descripciones de los testigos del vuelo 305.
-2. **Kenneth Christiansen**, antiguo paracaidista militar y empleado de aerolínea, propuesto por un periodista y por su propia familia como posible candidato.
+1. **Richard McCoy**, autor de un secuestro aéreo muy similar en 1972. Fue detenido, pero el FBI consideró que no encajaba con las descripciones de los testigos del vuelo 305. Sus hijos entregaron al FBI un paracaídas que, según ellos, demostraría que era Cooper; la agencia lo devolvió a finales de 2025 sin anunciar ninguna identificación.
+2. **Kenneth Christiansen**, antiguo paracaidista militar y empleado de aerolínea, propuesto por su propio hermano como posible candidato.
 3. **Robert Rackstraw**, veterano del ejército con formación en paracaidismo, objeto de un documental en 2016.
 
 Ninguno ha podido vincularse de manera concluyente. El análisis de **partículas en la corbata** que dejó Cooper, realizado por investigadores privados con autorización del FBI, encontró restos de metales poco comunes que podrían apuntar a un trabajo en la industria aeroespacial o química, pero no a una persona concreta.
@@ -130,7 +131,13 @@ No. Ningún pasajero ni tripulante resultó herido, aunque la amenaza de bomba p
 ### ¿Qué es la «Cooper vane»?
 Un pequeño dispositivo aerodinámico instalado en la cola de los Boeing 727 tras el secuestro y sus imitaciones. Impide que la escalera trasera pueda bajarse mientras el avión está en vuelo, precisamente para que nadie pudiera repetir el salto de Cooper.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior decía que el avión aterrizó en Seattle a primera hora de la tarde. Las cronologías consultadas sitúan el aterrizaje entre las 17:24 y las 17:46. También se ha añadido lo ocurrido con el paracaídas de la familia McCoy.
+:::
+
 :::fuentes
+- *Cowboy State Daily*: «FBI's 'One-in-a-Billion' Parachute Returns» (22-2-2026). [cowboystatedaily.com](https://cowboystatedaily.com/2026/02/22/fbis-one-in-a-billion-parachute-returns-and-revives-d-b-cooper-mystery/)
+- FBI (2006). «A Byte Out of History: D.B. Cooper». [fbi.gov](https://www.fbi.gov/news/stories/2006/november/dbcooper_112406)
 - FBI. «D. B. Cooper Hijacking», serie *Famous Cases & Criminals*. [fbi.gov/history/famous-cases](https://www.fbi.gov/history/famous-cases/db-cooper-hijacking)
 - FBI Records: The Vault — «D. B. Cooper» (documentos desclasificados del expediente NORJAK). [vault.fbi.gov](https://vault.fbi.gov)
 - FBI Seattle (12 de julio de 2016). Comunicado sobre la reasignación de recursos del caso NORJAK.
