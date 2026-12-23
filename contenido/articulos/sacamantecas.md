@@ -11,7 +11,7 @@ anio: 1870-1879
 lugar: Vitoria, Álava
 estado: Resuelto
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: Sacamantecas, Juan Díaz de Garayo, Vitoria, Álava, asesino en serie siglo XIX, garrote vil 1881, antropología criminal, Lombroso
 alt_portada: Ilustración editorial con el mapa de Álava resaltado y un marcador sobre Vitoria, junto a las fechas 1870-1879
 pie_portada: Los crímenes se produjeron en caminos y campos de los alrededores de Vitoria.
@@ -36,7 +36,7 @@ Nombre: Juan Díaz de Garayo
 Apodo: «el Sacamantecas»
 Nacimiento: 1821, Eguílaz (Álava)
 Periodo de los crímenes: 1870-1879
-Víctimas: Seis mujeres asesinadas, según la reconstrucción judicial, y varios intentos
+Víctimas: Seis mujeres asesinadas, según la mayoría de las fuentes, y varios intentos
 Zona: Vitoria y su entorno rural
 Condena: Pena de muerte
 Ejecución: 11 de mayo de 1881, en Vitoria
@@ -46,7 +46,7 @@ Ejecución: 11 de mayo de 1881, en Vitoria
 
 Según la reconstrucción que se hizo en el proceso judicial, Garayo atacaba a **mujeres que caminaban solas** por las afueras de Vitoria: trabajadoras que iban o volvían de las labores del campo, mujeres que se desplazaban entre pueblos o que vivían en situación de pobreza. Las abordaba en lugares apartados, a menudo al caer la tarde, y las asesinaba allí mismo.
 
-El primer crimen que se le atribuyó data de **1870**. La mayoría de los demás llegaron en **1878 y 1879**, y fue entonces cuando el miedo se apoderó de la ciudad.
+El primer crimen que se le atribuyó es del **2 de abril de 1870**. Siguieron otro en marzo de **1871** y dos en agosto de **1872**. Después pasaron años en los que solo constan intentos, hasta que el **7 y el 8 de septiembre de 1879** mató a dos mujeres en dos días: María Dolores García de Cortázar, de 25 años, y Manuela Audícana, de 52. Fue entonces cuando el miedo se apoderó de la ciudad.
 
 No vamos a reproducir los detalles de las agresiones. La prensa de la época lo hizo con una crudeza que hoy cuesta leer, y no aporta nada a la comprensión del caso.
 
@@ -66,16 +66,17 @@ Con esas herramientas, unir crímenes separados por meses o años, sin testigos 
 
 ## La detención y la confesión
 
-La captura llegó en **1879**. Según las crónicas, fueron mujeres que habían sobrevivido a sus ataques, o que lo habían visto merodear, quienes pudieron describirlo e identificarlo. Ya detenido, Garayo **confesó**, y su declaración permitió atribuirle asesinatos que hasta entonces se investigaban por separado.
+La captura llegó en **septiembre de 1879**, pocos días después de los dos últimos crímenes. Según las crónicas, fue decisiva la denuncia de una molinera que había sobrevivido a uno de sus ataques. Ya detenido, Garayo **confesó**, y su declaración permitió atribuirle asesinatos que hasta entonces se investigaban por separado.
 
 Vitoria descubrió así que el monstruo de los cuentos era un vecino más. La prensa recurrió enseguida al viejo nombre del folclore y, desde entonces, para varias generaciones de españoles «el Sacamantecas» dejó de ser un personaje inventado para tener nombre y apellidos.
 
 :::cronologia
 - 1821 | Nace Juan Díaz de Garayo en Eguílaz, en la Llanada alavesa.
-- 1870 | Primer asesinato que se le atribuye, en las afueras de Vitoria.
+- 2 abr 1870 | Primer asesinato que se le atribuye, en las afueras de Vitoria.
+- 1871-1872 | Se le atribuyen otras tres muertes.
 - 1872-1876 | Tercera Guerra Carlista: el territorio vive años de inestabilidad.
-- 1878-1879 | Se concentra la mayoría de los crímenes y se extiende el pánico en Vitoria.
-- 1879 | Detención tras ser identificado por testigos; confiesa los asesinatos.
+- 7-8 sep 1879 | Dos mujeres asesinadas en dos días; se extiende el pánico en Vitoria.
+- Sep 1879 | Detención; confiesa los asesinatos.
 - 1880-1881 | Proceso judicial y debate sobre su estado mental; condena a muerte.
 - 11 may 1881 | Ejecución en Vitoria.
 :::
@@ -118,7 +119,7 @@ La leyenda popular del sacamantecas —un hombre que extrae la grasa humana para
 
 En todas las versiones del mito hay un monstruo. Casi nunca hay víctimas. Eran mujeres pobres que caminaban solas porque su trabajo lo exigía, en una sociedad que no las protegía y que tardó años en tomarse en serio sus muertes.
 
-Sus nombres figuran en la documentación judicial; en la leyenda, en cambio, apenas se recuerdan. Esa diferencia dice mucho de cómo se ha contado este caso durante siglo y medio.
+Melitona Segura, Águeda Sabando, María Campos, María Dolores García de Cortázar, Manuela Audícana y una niña de trece años. En la leyenda apenas se recuerdan sus nombres. Esa diferencia dice mucho de cómo se ha contado este caso durante siglo y medio.
 
 ![Ficha del caso del Sacamantecas con nombre, apodo, nacimiento, periodo de los crímenes, víctimas, zona, condena y ejecución](ficha "La ficha del caso en formato tarjeta, pensada para guardar o compartir.")
 
@@ -128,7 +129,7 @@ Sus nombres figuran en la documentación judicial; en la leyenda, en cambio, ape
 Porque la prensa y la calle le aplicaron el nombre de un personaje del folclore, el hombre que supuestamente extraía la grasa de sus víctimas. El apodo existía mucho antes de Garayo y no describe lo que quedó probado en su proceso.
 
 ### ¿Cuántas víctimas tuvo?
-La reconstrucción judicial le atribuyó **seis asesinatos de mujeres** y varios intentos. Algunas crónicas de la época elevaron la cifra, pero sin pruebas documentales que lo respalden.
+La mayoría de las fuentes habla de **seis asesinatos** y varios intentos, aunque alguna eleva la cifra a siete. La condena a muerte se dictó por los dos últimos, los de septiembre de 1879.
 
 ### ¿Fue el primer asesino en serie de España?
 Es uno de los primeros documentados en la España contemporánea, aunque los historiadores evitan hablar del «primero», porque los registros de siglos anteriores son incompletos y el concepto de asesino en serie es muy posterior.
@@ -136,7 +137,15 @@ Es uno de los primeros documentados en la España contemporánea, aunque los his
 ### ¿Qué fue de sus restos?
 Como ocurrió con otros condenados de la época, su caso despertó el interés de médicos y estudiosos de la antropología criminal. Las informaciones sobre el destino de sus restos son contradictorias y no hemos podido verificarlas con fuentes fiables.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior situaba la mayoría de los crímenes en 1878 y 1879. En realidad, cuatro de las seis muertes que se le suelen atribuir son de 1870 a 1872 y las dos últimas, de septiembre de 1879. Se han añadido los nombres de las víctimas y se aclara que las fuentes no coinciden en la cifra total.
+:::
+
 :::fuentes
+- *Gasteiz Hoy*: «Las víctimas de Juan Díaz de Garayo, 'El Sacamantecas'». [gasteizhoy.com](https://www.gasteizhoy.com/las-victimas-de-juan-diaz-de-garayo-el-sacamantecas/)
+- *Confilegal*: «Juan Díaz de Garayo, alias Sacamantecas: el primer asesino en serie en la Álava del siglo XIX» (16-11-2025). [confilegal.com](https://confilegal.com/20251116-juan-diaz-de-garayo-alias-sacamantecas-el-primer-asesino-en-serie-en-la-alava-del-siglo-xix/)
+- *Infobae*: «La historia real sobre 'el Sacamantecas'» (6-11-2026). [infobae.com](https://www.infobae.com/espana/cultura/2026/11/06/la-historia-real-sobre-el-sacamantecas-el-primer-asesino-en-serie-espanol-el-campesino-que-genero-todo-un-mito-a-su-alrededor-como-si-fuera-el-hombre-del-saco/)
+- Becerro de Bengoa, Ricardo (1881). *El Sacamantecas*. Vitoria. Monografía publicada el mismo año de la ejecución.
 - Hemeroteca Digital de la Biblioteca Nacional de España: prensa nacional de 1879 a 1881 (*La Correspondencia de España*, *El Imparcial*). [hemerotecadigital.bne.es](https://hemerotecadigital.bne.es)
 - Archivo Histórico Provincial de Álava: fondos judiciales del siglo XIX.
 - Lombroso, Cesare (1876). *L'uomo delinquente*. Milán: Hoepli (para el contexto del debate sobre el «criminal nato»).
