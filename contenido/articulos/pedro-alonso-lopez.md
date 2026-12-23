@@ -11,7 +11,7 @@ anio: 1980
 lugar: Ambato, Ecuador
 estado: Condenado; paradero desconocido
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: Pedro Alonso López, Monstruo de los Andes, Ambato 1980, asesino en serie, Ecuador, Colombia, Perú, pena máxima, niñas desaparecidas, Tungurahua
 alt_portada: Ilustración editorial con el mapa de Colombia, Ecuador y Perú y un marcador sobre Ambato junto al año 1980
 pie_portada: Ambato, en la sierra central de Ecuador, donde fue detenido en 1980.
@@ -23,7 +23,7 @@ libro_sub: El criminólogo Vicente Garrido explica qué sabemos, y qué no, sobr
 libro_busqueda: Perfiles criminales Vicente Garrido
 todo_imagenes: Mercado andino al aire libre a primera hora con puestos de fruta cubiertos por lonas, niebla sobre las montañas, sin personas, tono documental || Puerta metálica de una prisión antigua de piedra en una ciudad de la sierra, luz gris, sin personas || Quebrada de páramo ecuatoriano tras una crecida, tierra removida y vegetación baja, cielo nublado, sin personas
 ---
-En la primavera de **1980**, unas vendedoras de un mercado de **Ambato**, en la sierra de Ecuador, retuvieron a un hombre que intentaba llevarse de la mano a una niña. Lo entregaron a la policía.
+En la primavera de **1980**, varios comerciantes de un mercado de **Ambato**, en la sierra de Ecuador, retuvieron a un hombre que intentaba llevarse de la mano a una niña. Lo entregaron a la policía.
 
 Era un colombiano de 31 años llamado **Pedro Alonso López**. No llevaba armas ni tenía antecedentes en el país.
 
@@ -43,9 +43,9 @@ Ese es el primer dato que conviene retener. Un asesino en serie no elige a sus v
 Nombre: Pedro Alonso López, nacido en Tolima (Colombia) en 1948
 Detención: Ambato (Ecuador), 1980
 Confesión: Unos 300 asesinatos en Colombia, Ecuador y Perú
-Hallazgos: Decenas de cuerpos localizados en la provincia de Tungurahua
+Hallazgos: 53 tumbas localizadas en la zona de Ambato
 Condena: 16 años de prisión en Ecuador (1981), la máxima entonces
-Excarcelación: 1994, tras cumplir unos 14 años
+Excarcelación: 31 de agosto de 1994, tras cumplir unos 14 años
 Colombia: Internado en un psiquiátrico y liberado en 1998
 Estado: Paradero desconocido
 :::
@@ -70,7 +70,7 @@ De ser cierto, fue la primera vez que un Estado tuvo la oportunidad de detenerlo
 
 Entre 1978 y 1980 se movió entre Colombia y Ecuador. En **Ambato** y otras localidades de la provincia de Tungurahua las desapariciones se multiplicaron.
 
-A comienzos de 1980, una **crecida** removió la tierra a las afueras de la ciudad y dejó al descubierto los restos de varias niñas. Por primera vez, la policía tuvo que admitir que no se trataba de fugas.
+En marzo o abril de 1980, según la fuente, una **crecida** removió la tierra a las afueras de la ciudad y dejó al descubierto los restos de varias niñas. Por primera vez, la policía tuvo que admitir que no se trataba de fugas.
 
 Poco después se produjo la escena del mercado.
 
@@ -78,11 +78,11 @@ Poco después se produjo la escena del mercado.
 
 ## La investigación: una confesión y un mapa de tumbas
 
-Al principio, López no dijo nada. Los investigadores recurrieron a una estratagema: un oficial se hizo pasar por preso y compartió celda con él hasta ganarse su confianza.
+Al principio, López no dijo nada. Según el relato más repetido, la policía recurrió a un truco: alguien se hizo pasar por preso y compartió celda con él hasta ganarse su confianza. No hemos encontrado un documento que lo confirme.
 
 El resultado superó cualquier previsión. López confesó haber matado a unas **110 niñas en Ecuador**, a un centenar en Colombia y a otras tantas o más en Perú. Unas **300** en total.
 
-La policía no le creyó hasta que él mismo se ofreció a demostrarlo. Guio a los agentes a distintos puntos de los alrededores de Ambato. Allí se localizaron los restos de **más de cincuenta víctimas**.
+La policía no le creyó hasta que él mismo se ofreció a demostrarlo. Guio a los agentes a distintos puntos de los alrededores de Ambato. Allí se localizaron **53 tumbas**.
 
 ### Qué prueba una confesión
 
@@ -114,13 +114,15 @@ Era tarde para este caso. El principio de legalidad impide aplicar a un condenad
 
 ## Después de la cárcel: Colombia y el vacío
 
-Ecuador lo **deportó** a Colombia en cuanto cruzó la puerta de la prisión.
+Salió el **31 de agosto de 1994**. Menos de una hora después volvieron a detenerlo por estar en el país sin papeles, y Ecuador lo **deportó** a Colombia.
 
 Allí fue procesado por un crimen cometido años antes en su región de origen. Los peritos lo consideraron enfermo mental y la justicia ordenó su internamiento en un **hospital psiquiátrico** de Bogotá.
 
 En **1998**, un nuevo informe lo declaró apto para salir. Quedó en libertad bajo una fianza mínima y con la obligación de presentarse periódicamente ante las autoridades.
 
-No se presentó. Desde entonces **no hay constancia oficial de su paradero**. En los años siguientes, las autoridades colombianas lo relacionaron con un nuevo crimen y pidieron su localización. Nunca se le encontró, ni vivo ni muerto. Si sigue con vida, tendría hoy 78 años.
+No se presentó. Desde entonces **no hay constancia oficial de su paradero**. Varias fuentes fechan la última noticia sobre él en septiembre de 1999, en Bogotá.
+
+En octubre de 2002, Colombia pidió a Interpol que lo buscara por la muerte de una niña en El Espinal, en el Tolima. La orden se desactivó en 2005. Nunca se le encontró, ni vivo ni muerto. Si sigue con vida, tendría hoy 78 años.
 
 :::cronologia
 - 1948 | Nace en el departamento de Tolima (Colombia).
@@ -128,14 +130,15 @@ No se presentó. Desde entonces **no hay constancia oficial de su paradero**. En
 - 1978-1980 | Desaparecen decenas de niñas en la sierra central de Ecuador.
 - 1980 | Una crecida deja al descubierto varios cuerpos cerca de Ambato.
 - 1980 | Es retenido en un mercado de Ambato y entregado a la policía.
-- 1980 | Confiesa y conduce a los agentes hasta las tumbas de más de cincuenta víctimas.
+- 1980 | Confiesa y conduce a los agentes hasta 53 tumbas.
 - 1981 | Condenado a 16 años, la pena máxima en Ecuador.
-- 1994 | Sale de prisión y es deportado a Colombia.
+- 31 ago 1994 | Sale de prisión y es deportado a Colombia.
 - 1994-1998 | Internado en un hospital psiquiátrico de Bogotá.
 - 1998 | Queda en libertad. Se pierde su rastro.
+- Oct 2002 | Colombia pide a Interpol que lo busque. La orden se desactiva en 2005.
 :::
 
-![Infografía con la cronología de Pedro Alonso López desde 1948 hasta 1998](cronologia "Entre su detención y su desaparición definitiva pasaron dieciocho años.")
+![Infografía con la cronología de Pedro Alonso López desde 1948 hasta 2002](cronologia "Entre su detención y su desaparición definitiva pasaron dieciocho años.")
 
 ## Las dudas abiertas
 
@@ -146,7 +149,7 @@ No se presentó. Desde entonces **no hay constancia oficial de su paradero**. En
 **¿Cómo pudo quedar libre dos veces?** En Ecuador, porque cumplió la pena que marcaba la ley. En Colombia, porque el sistema lo trató como a un paciente que había mejorado. En ninguno de los dos países existía un mecanismo de **seguimiento** para alguien así.
 
 :::nota Lo que dice la criminología
-El caso contradice varios tópicos. No hubo un genio criminal: hubo un hombre que se movía por zonas pobres y fronterizas donde nadie cruzaba datos. Tampoco lo descubrió un [perfil psicológico](/articulo-perfil-criminal.html): lo detuvieron unas vendedoras que desconfiaron. Y su historia muestra los límites de etiquetas como [psicopatía](/articulo-psicopatia.html): describen rasgos, no predicen por sí solas la conducta ni resuelven qué debe hacer un Estado con quien ya ha cumplido su condena.
+El caso contradice varios tópicos. No hubo un genio criminal: hubo un hombre que se movía por zonas pobres y fronterizas donde nadie cruzaba datos. Tampoco lo descubrió un [perfil psicológico](/articulo-perfil-criminal.html): lo detuvieron unos comerciantes que desconfiaron. Y su historia muestra los límites de etiquetas como [psicopatía](/articulo-psicopatia.html): describen rasgos, no predicen por sí solas la conducta ni resuelven qué debe hacer un Estado con quien ya ha cumplido su condena.
 :::
 
 ## Conclusión editorial: el monstruo y los que miraron a otro lado
@@ -171,7 +174,7 @@ Porque era la pena máxima que permitía la ley ecuatoriana en 1981, sin posibil
 
 ### ¿Cuántas víctimas están probadas?
 
-La investigación ecuatoriana localizó los restos de más de cincuenta. La cifra de unas 300 procede de su confesión y no pudo comprobarse fuera de Ecuador.
+La investigación ecuatoriana localizó 53 tumbas. La cifra de unas 300 procede de su confesión y no pudo comprobarse fuera de Ecuador.
 
 ### ¿Dónde está ahora?
 
@@ -179,10 +182,15 @@ Se desconoce. Tras ser liberado de un hospital psiquiátrico en Colombia en 1998
 
 ![Ficha del caso de Pedro Alonso López con detención, confesión, hallazgos, condena y estado](ficha "La ficha del caso.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+Se han precisado el número de tumbas localizadas, la fecha de salida de prisión y la orden de Interpol de 2002, que faltaba. El episodio del falso compañero de celda se cuenta ahora como lo que es: un relato muy repetido que no hemos podido confirmar.
+:::
+
 :::fuentes
-- *El Tiempo* (Colombia): archivo y reportajes sobre asesinos en serie colombianos. [eltiempo.com](https://www.eltiempo.com)
-- *El Comercio* (Ecuador): archivo sobre el caso y la reforma de las penas máximas. [elcomercio.com](https://www.elcomercio.com)
-- *El Telégrafo* (Ecuador): sección judicial y reportajes históricos. [eltelegrafo.com.ec](https://www.eltelegrafo.com.ec)
-- BBC News Mundo: reportajes sobre los asesinos en serie de América Latina. [bbc.com/mundo](https://www.bbc.com/mundo)
-- Código Orgánico Integral Penal de Ecuador (2014): régimen de penas y acumulación. [defensa.gob.ec](https://www.defensa.gob.ec/wp-content/uploads/downloads/2021/03/COIP_act_feb-2021.pdf)
+- *A&E*: quién es Pedro Alonso López y qué se sabe de su paradero. [aetv.com](https://www.aetv.com/articles/pedro-alonso-lopez-monster-of-the-andes)
+- *El Tiempo* (Colombia): el misterio por su paradero. [eltiempo.com](https://www.eltiempo.com/colombia/otras-ciudades/pedro-alonso-lopez-el-misterio-por-paradero-del-peor-asesino-en-serie-618915)
+- *Infobae*: su historia y la falta de noticias desde 1998. [infobae.com](https://www.infobae.com/america/historia-america/2019/01/27/el-misterio-de-el-monstruo-de-los-andes-el-mayor-asesino-serial-de-la-historia-moderna-del-que-hace-20-anos-no-se-tienen-noticias/)
+- *La Nación* (Argentina): reportaje sobre el caso. [lanacion.com.ar](https://www.lanacion.com.ar/el-mundo/la-historia-del-monstruo-de-los-andes-mato-a-350-ninas-y-nadie-sabe-donde-esta-nid10062021/)
+- Wikipedia: Pedro Alonso López. [es.wikipedia.org](https://es.wikipedia.org/wiki/Pedro_Alonso_L%C3%B3pez)
+- Código Orgánico Integral Penal de Ecuador (2014). [defensa.gob.ec](https://www.defensa.gob.ec/wp-content/uploads/downloads/2021/03/COIP_act_feb-2021.pdf)
 :::

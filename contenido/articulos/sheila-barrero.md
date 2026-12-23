@@ -11,13 +11,13 @@ anio: 2004
 lugar: Degaña, Asturias
 estado: Archivado sin juicio
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: Sheila Barrero, crimen de Degaña, alto de La Collada, Villablino, Cangas del Narcea, residuos de disparo, sobreseimiento provisional, prescripción, Guardia Civil, Asturias
 alt_portada: Ilustración editorial con el mapa de Asturias y un marcador sobre Degaña junto al año 2004
 pie_portada: Degaña, en el suroccidente de Asturias, limita con la comarca leonesa de Laciana.
 relacionados: helena-jubany, aguilar, galindos, diana-quer
 mapa: {"base":"es","extent":[[-7.25,42.55],[-5.2,43.75]],"resaltar":{"provincias":["Asturias"]},"localizador":[[-9.6,35.8],[4.5,43.9]],"titulo":"Entre Laciana y Degaña, enero de 2004","marcadores":[{"lon":-6.52,"lat":42.945,"texto":"Alto de La Collada","sub":"Lugar del hallazgo · 25 ene 2004","dy":-10},{"lon":-6.319,"lat":42.939,"texto":"Villablino (León)","sub":"Donde trabajaba los fines de semana"},{"lon":-6.549,"lat":43.177,"texto":"Cangas del Narcea","sub":"Juzgado de instrucción","lado":"izq"},{"lon":-5.661,"lat":43.545,"texto":"Gijón","sub":"Donde vivía entre semana"}],"etiquetas":[{"lon":-6.0,"lat":42.7,"texto":"León","tipo":"pais"},{"lon":-6.3,"lat":43.66,"texto":"Mar Cantábrico","tipo":"mar"}]}
-diagrama: {"tipo":"flujo","kicker":"Recorrido judicial","titulo":"Dos aperturas, dos archivos","nota":"Elaboración propia de VIRALIX a partir de las notas del Poder Judicial y de la prensa regional. Nadie ha sido juzgado.","pasos":[["2004 · El crimen","Sheila aparece muerta en su coche. La Guardia Civil investiga a un joven de su entorno."],["2007 · Primer archivo","El juzgado de Cangas del Narcea sobresee la causa por falta de pruebas."],["2015 · Reapertura","Se reabre para aplicar técnicas de análisis que no existían en 2004."],["2019 · La Fiscalía","El ministerio público pide un nuevo sobreseimiento provisional."],["2020 · Segundo archivo","El juzgado archiva y la Audiencia Provincial lo confirma."],["2024 · Veinte años","La familia sigue reclamando que el caso no se dé por perdido."]]}
+diagrama: {"tipo":"flujo","kicker":"Recorrido judicial","titulo":"Dos aperturas, dos archivos","nota":"Elaboración propia de VIRALIX a partir de las notas del Poder Judicial y de la prensa regional. Nadie ha sido juzgado.","pasos":[["2004 · El crimen","Sheila aparece muerta en su coche. La Guardia Civil investiga a un joven de su entorno."],["2008 · Primer archivo","El juzgado de Cangas del Narcea sobresee la causa por falta de pruebas."],["2015 · Reapertura","Se reabre para aplicar técnicas de análisis que no existían en 2004."],["2019 · La Fiscalía","El ministerio público pide un nuevo sobreseimiento provisional."],["2020 · Segundo archivo","El juzgado archiva y la Audiencia Provincial lo confirma."],["2024 · Veinte años","La familia sigue reclamando que el caso no se dé por perdido."]]}
 libro: CSI. Casos reales españoles
 libro_sub: Cómo trabaja la policía científica en investigaciones reales: balística, residuos de disparo, ADN y escena del crimen.
 libro_busqueda: CSI casos reales españoles criminalística
@@ -46,7 +46,7 @@ Fecha: 25 de enero de 2004
 Causa de la muerte: Disparo en la cabeza con un arma corta de pequeño calibre
 Investigación: Guardia Civil; Juzgado de Instrucción n.º 1 de Cangas del Narcea
 Investigados: Uno, nunca acusado formalmente
-Resoluciones: Archivo en 2007, reapertura en 2015 y nuevo archivo en 2020
+Resoluciones: Archivo en 2008, reapertura en 2015 y nuevo archivo en 2020
 Estado: Sobreseimiento provisional
 :::
 
@@ -92,7 +92,7 @@ El investigado ofreció explicaciones alternativas y negó cualquier relación c
 
 ### El primer archivo
 
-Con esos mimbres, la instrucción se alargó tres años sin que la Fiscalía viera base para acusar. En **2007**, el Juzgado de Instrucción n.º 1 de Cangas del Narcea dictó el **sobreseimiento provisional**.
+Con esos mimbres, la instrucción se alargó cuatro años sin que la Fiscalía viera base para acusar. En **2008**, el Juzgado de Instrucción n.º 1 de Cangas del Narcea dictó el **sobreseimiento provisional**.
 
 ![Diagrama con las seis etapas judiciales del caso Sheila Barrero entre 2004 y 2024](diagrama "El caso se ha abierto dos veces y se ha archivado otras dos, siempre con la misma persona como única investigada.")
 
@@ -112,16 +112,17 @@ No lo vio así el ministerio público. En diciembre de 2019 la Fiscalía pidió 
 
 El juzgado le dio la razón y archivó. Los padres de Sheila recurrieron, y en septiembre de **2020** la **Audiencia Provincial de Asturias** confirmó el cierre.
 
-El razonamiento de los jueces es el núcleo del caso. La coincidencia química acredita, como mucho, que el investigado estuvo en contacto con un disparo de munición similar. No lo sitúa en el alto de La Collada, no prueba que él apretara el gatillo y no excluye otras explicaciones. Un indicio aislado, por sólido que sea, no basta para abrir juicio.
+El razonamiento de los jueces es el núcleo del caso. La coincidencia química acredita, como mucho, que el investigado estuvo en contacto con un disparo de munición similar. No lo sitúa en el alto de La Collada, no prueba que él apretara el gatillo y no excluye otras explicaciones. La Audiencia habló de una posible «contaminación» o «transferencia» de los restos. Un indicio aislado, por sólido que sea, no basta para abrir juicio.
 
 :::cronologia
 - 24 ene 2004 | Sheila trabaja su turno de fin de semana en un pub de Villablino (León).
 - 25 ene 2004 | De madrugada emprende el regreso a Degaña. A mediodía su hermano encuentra el coche en el alto de La Collada.
 - 2004 | La Guardia Civil investiga a un joven de su entorno. Se le detectan residuos de disparo.
-- 2007 | Primer sobreseimiento provisional por falta de pruebas.
+- 2008 | Primer sobreseimiento provisional por falta de pruebas.
 - 2015 | El juzgado reabre la causa para practicar nuevos análisis.
 - Dic 2019 | La Fiscalía solicita otra vez el archivo.
-- 2020 | El juzgado de Cangas del Narcea archiva; la Audiencia Provincial lo confirma en septiembre.
+- 28 ene 2020 | El juzgado de Cangas del Narcea archiva la causa.
+- Sep 2020 | La Audiencia Provincial de Asturias confirma el archivo.
 - Ene 2024 | Se cumplen veinte años del crimen sin que nadie haya sido juzgado.
 :::
 
@@ -133,9 +134,9 @@ El razonamiento de los jueces es el núcleo del caso. La coincidencia química a
 
 **¿Se protegió bien la escena?** El coche fue descubierto por un familiar, en un lugar de paso y a la intemperie. Es inevitable que hubiera contaminación antes de que llegaran los especialistas, y eso siempre resta valor a lo que se recoge después.
 
-**¿Ha prescrito el delito?** El plazo general para un homicidio o un asesinato es de veinte años (artículo 131 del Código Penal), que se cumplieron en enero de 2024. Sin embargo, el cómputo se interrumpe mientras el procedimiento se dirige contra una persona determinada y vuelve a correr cuando se paraliza (artículo 132.2). Dado que hubo un investigado durante años, la fecha exacta es una cuestión jurídica discutible, no un simple cálculo de calendario.
+**¿Ha prescrito el delito?** El plazo general para un homicidio o un asesinato es de veinte años (artículo 131 del Código Penal), que se cumplieron en enero de 2024. Sin embargo, el cómputo se interrumpe mientras el procedimiento se dirige contra una persona determinada y vuelve a correr cuando se paraliza (artículo 132.2). Por eso la prensa da el crimen por prescrito desde enero de 2024 para cualquier autor nuevo, mientras que para el único investigado el plazo sería más largo. Las fuentes no coinciden en cuánto.
 
-**¿Puede reabrirse?** Sí, mientras no haya prescrito y aparezca algo nuevo: el arma, un testigo, una confesión.
+**¿Puede reabrirse?** Solo en la medida en que no haya prescrito y si aparece algo nuevo: el arma, un testigo, una confesión.
 
 :::nota La distancia entre sospechar y probar
 En el proceso penal español, para abrir juicio hacen falta **indicios racionales de criminalidad**; para condenar, prueba de cargo que destruya la presunción de inocencia más allá de toda duda razonable. Un solo indicio puede justificar que se investigue a alguien. La jurisprudencia exige varios, plurales y que apunten en la misma dirección, para condenarlo. Ese escalón es el que este caso nunca logró subir.
@@ -173,7 +174,15 @@ Partículas microscópicas de plomo, bario y antimonio que desprende el fulminan
 
 ![Ficha del caso Sheila Barrero con víctima, lugar, fecha, causa de la muerte, investigación y estado](ficha "La ficha del caso. El sobreseimiento es provisional: la causa puede reabrirse.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior situaba el primer archivo en 2007. Las informaciones publicadas lo fechan en 2008. También se ha precisado la situación de la prescripción, sobre la que las fuentes no coinciden.
+:::
+
 :::fuentes
+- *Diario de León*: «La Audiencia Provincial de Asturias cierra el caso de Sheila Barrero» (2020). [diariodeleon.es](https://www.diariodeleon.es/articulo/provincia/audiencia-provincial-asturias-cierra-caso-sheila-barrero/202009160132132045251.html)
+- *Laciana Digital*: «Carpetazo al crimen de Sheila Barrero: se cierra sin resolver» (2020). [lacianadigital.com](https://www.lacianadigital.com/carpetazo-al-crimen-de-sheila-barrero-se-cierra-sin-resolver/203252/)
+- *Diario de León*: «El crimen de Sheila Barrero se cierra a los 20 años sin culpables» (2024). [diariodeleon.es](https://www.diariodeleon.es/leon/provincia/240124/1508160/crimen-sheila-barrero-cierra-20-anos-culpables.html)
+- *León 24 Horas*: «Veintidós años de silencio: el olvido judicial de Sheila Barrero» (2026). [leon24horas.net](https://www.leon24horas.net/actualidad/veintidos-anos-de-silencio-el-olvido-judicial-de-sheila-barrero/20260128090455148736.html)
 - Consejo General del Poder Judicial, TSJ de Asturias: nota sobre el sobreseimiento provisional de las diligencias reabiertas en 2015. [poderjudicial.es](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Asturias/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-juzgado-dicta-el-sobreseimiento-provisional-para-las-diligencias-reabiertas-en-2015-sobre-el-homicidio-de-una-mujer-en-el-concejo-de-Degana-en-2004--)
 - *Diario de León*: «Dieciocho años del asesinato sin resolver de Sheila: "Esa bala cambió nuestras vidas"». [diariodeleon.es](https://www.diariodeleon.es/leon/provincia/220126/1398082/dieciocho-anos-asesinato-resolver-sheila-bala-cambio-vidas.html)
 - *Diario de León*: reportaje gráfico en el vigésimo aniversario del caso. [diariodeleon.es](https://www.diariodeleon.es/sociedad/240124/1507933/fotografias-20-anos-caso-sheila-barrero.html)

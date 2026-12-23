@@ -129,3 +129,28 @@ Diagnóstico previo en `AUDITORIA.md`. Un commit por artículo y uno por mejora.
 - **Técnico**: `robots.txt` limpio, `defer` en los scripts de las páginas antiguas, versión en la hoja de estilos para saltar la caché.
 - **«Sobre VIRALIX»** actualizada con los 55 artículos y la cobertura de Latinoamérica.
 
+## Pasada de calidad (22-dic-2026, rama `claude/gracious-fermi-e3haxn`)
+Sin contenido nuevo ni cambios de URL. Código de AdSense, enlaces de Amazon y texto de aviso legal y privacidad, idénticos.
+
+- **Cursor**: eliminado el cursor personalizado de la portada y de los 23 artículos antiguos.
+- **Diseño único**: los 55 artículos usan la misma plantilla y `assets/css/viralix.css`; los 23 antiguos pasan a `contenido/articulos/*.md` (`formato: html`, `legado: si`). Portada y timeline comparten cabecera y pie; los estilos propios de la portada están en `assets/css/portada.css`.
+- **Tipografía**: Bebas Neue y Barlow, servidas desde el propio dominio.
+- **Mapa del crimen**: contornos reales de España (`scripts/generar_mapa.cjs` → `contenido/mapa-portada.json`).
+- **Timeline**: se genera desde `contenido/casos-espana.json`, que también alimenta el mapa. Al publicar un caso español hay que añadirlo ahí y ejecutar `node scripts/generar_mapa.cjs`; `construir.py` avisa si falta.
+- **Rendimiento**: portadas en WebP con respaldo JPG, sin fuentes de terceros en la web, sin efectos que recalculen la página en cada scroll.
+- **SEO**: `<title>` de 65 caracteres o menos (salvo dos casos), `og:image` ligero, migas en Schema, 404 con categorías, 301 de `/sobre-nosotros.html`.
+- **Accesibilidad**: contraste AA en modo claro y oscuro, foco visible, un `h1` por página, mapa y quiz utilizables con teclado.
+- **Escuchar artículo**: disponible en los 55, con pausa (`assets/js/viralix.js`).
+- **Eliminado**: `article-features.js`, `audio-reader.js` y 13 archivos de fuentes sin uso.
+
+## Contraste de artículos (22 y 23-dic-2026, rama `claude/gracious-fermi-e3haxn`)
+- **30 artículos contrastados**: los 23 antiguos y siete de noviembre (María Soledad Morales, Pedro Alonso López, Elisa Lam, mujer de Isdal, hombre de Somerton, Monstruo de Florencia y museo Gardner). Cada uno lleva sus fuentes y una nota de corrección fechada.
+- **Los otros 25, contrastados el 23-dic-2026**: con ellos, los 55 artículos tienen fuentes concretas y, si algo cambió, una nota de corrección. Lo más grave: Fago y Fuencarral no los juzgó un jurado; dos víctimas de Los Galindos tenían mal el nombre; un dato falso sobre la búsqueda de Cristina Bergua; fechas de la Guardia Urbana, Jarabo y el Sacamantecas. Lizzie Borden no necesitó cambios de contenido.
+- **Método y límites**: búsquedas en prensa, enciclopedias y artículos académicos, casi siempre a partir de resúmenes; no se han leído las sentencias completas.
+- **Portada**: «100 % fuentes verificadas» pasa a «Fuentes citadas en cada artículo» (comprobado en los 55). El caso del mes deja de llevar fecha y Alcàsser pasa al 1 de mayo, como en su artículo.
+- **Minutos de lectura**: 22 artículos antiguos anunciaban en la portada más tiempo que en su página. `construir.py` los toma ahora del propio artículo.
+- **RSS**: 23 fechas decían jueves 1 de mayo de 2026; era viernes.
+- **Retirado**: citas sin fuente, porcentajes sin origen y detalles forenses que no aparecían en ninguna parte.
+- **Actualizado a diciembre de 2026**: El Niño, el brote de hantavirus del MV Hondius y el eclipse de agosto.
+- **Infografías de cronología**: muestran todos los hechos (antes se cortaban en ocho) y ya no enseñan asteriscos de formato.
+- **Plantilla**: los artículos revisados muestran «Actualizado el…» junto a la fecha de publicación.

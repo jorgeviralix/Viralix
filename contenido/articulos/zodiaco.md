@@ -11,7 +11,7 @@ anio: 1968-1969
 lugar: Bahía de San Francisco, EE. UU.
 estado: Sin resolver
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: asesino del Zodiaco, Zodiac Killer, San Francisco, Vallejo, Lake Berryessa, cifrado Z340, cifrado 408, Arthur Leigh Allen, Paul Stine, criptografía
 alt_portada: Ilustración editorial con el mapa de la bahía de San Francisco y un marcador en Vallejo, junto a los años 1968-1969
 pie_portada: Los ataques confirmados se produjeron en los condados de Solano, Napa y San Francisco.
@@ -21,7 +21,7 @@ nota_autor: Cada vez que aparece un titular asegurando que por fin se ha identif
 ---
 En el verano de 1969, tres periódicos de la bahía de San Francisco recibieron casi a la vez tres cartas inquietantes. El remitente decía ser el autor de varios asesinatos sin resolver, adjuntaba a cada una un trozo de un **mensaje cifrado** con símbolos extraños y exigía que se publicara en portada. Días después empezó a firmar con un nombre: **el Zodiaco**.
 
-Más de medio siglo después, casi todos sus mensajes se han descifrado. Su nombre sigue sin aparecer.
+Más de medio siglo después, sus dos mensajes cifrados más largos se han resuelto. Su nombre sigue sin aparecer.
 
 ## Los ataques
 
@@ -49,7 +49,7 @@ Estado: Sin resolver
 
 ## Las cartas y el nacimiento de un nombre
 
-El **31 de julio de 1969**, el *Vallejo Times-Herald*, el *San Francisco Chronicle* y el *San Francisco Examiner* recibieron las tres cartas con el cifrado repartido en tres partes. Días después, en una nueva carta, el autor utilizó por primera vez la fórmula que lo haría célebre: *«This is the Zodiac speaking»* («Aquí habla el Zodiaco»).
+Enviadas el **31 de julio de 1969**, las tres cartas llegaron al *Vallejo Times-Herald*, el *San Francisco Chronicle* y el *San Francisco Examiner* con el cifrado repartido en tres partes. Días después, en una nueva carta, el autor utilizó por primera vez la fórmula que lo haría célebre: *«This is the Zodiac speaking»* («Aquí habla el Zodiaco»).
 
 Después vinieron muchas más. Detalles de los crímenes que solo el autor podía conocer, amenazas, dibujos, un trozo de la camisa de una víctima como prueba de autenticidad, nuevos cifrados. Y siempre la misma firma: **un círculo atravesado por una cruz**.
 
@@ -68,7 +68,7 @@ El contenido, de nuevo, decepcionó a quienes esperaban un nombre: el autor se b
 :::cronologia
 - 20 dic 1968 | Lake Herman Road: Betty Lou Jensen y David Faraday son asesinados.
 - 4 jul 1969 | Blue Rock Springs: muere Darlene Ferrin; Michael Mageau sobrevive.
-- 31 jul 1969 | Tres periódicos reciben las cartas con el cifrado de 408 símbolos.
+- 31 jul-1 ago 1969 | Tres periódicos reciben las cartas con el cifrado de 408 símbolos.
 - 8 ago 1969 | Donald y Bettye Harden descifran el «408».
 - 27 sep 1969 | Lake Berryessa: muere Cecelia Shepard; Bryan Hartnell sobrevive.
 - 11 oct 1969 | San Francisco: asesinato del taxista Paul Stine.
@@ -87,7 +87,7 @@ El nombre que más se repite en la historia del caso es el de **Arthur Leigh All
 
 ### Teorías recientes
 
-Cada pocos años aparece alguien que asegura haber resuelto el caso. En 2021 lo hizo un grupo de investigadores aficionados; el FBI y la policía de San Francisco respondieron que **el caso seguía abierto** y que esa identificación no era concluyente. Conviene leer con escepticismo cualquier titular que diga lo contrario.
+Cada pocos años aparece alguien que asegura haber resuelto el caso. En 2021 lo hizo un grupo de investigadores aficionados; el FBI y la policía de San Francisco respondieron que **el caso seguía abierto** y que esa identificación no era concluyente. Entre 2025 y 2026 circuló otra supuesta solución, basada en uno de los cifrados cortos; otros analistas la discuten y no consta que el FBI la haya validado. Conviene leer con escepticismo cualquier titular que diga que el caso está resuelto.
 
 :::nota Lo que el ADN podría cambiar
 La genealogía genética, que permitió identificar en 2018 al llamado asesino del Golden State, ha reavivado la esperanza de resolver casos antiguos. Para aplicarla al Zodiaco haría falta un perfil de ADN fiable asociado sin duda al autor, algo difícil con pruebas manipuladas durante décadas, como los sellos y sobres de las cartas.
@@ -120,7 +120,13 @@ Sí. La policía de San Francisco y otras jurisdicciones mantienen el caso abier
 ### ¿Por qué firmaba con un círculo y una cruz?
 Nunca lo explicó. El símbolo recuerda a la mira de un arma y a ciertos símbolos astronómicos y astrológicos, de ahí el nombre que adoptó. Su significado real es desconocido.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior decía que casi todos los mensajes cifrados se habían resuelto. Se han resuelto dos de cuatro. También se ha precisado la fecha de las primeras cartas (enviadas el 31 de julio; varias fuentes sitúan su llegada el 1 de agosto) y se menciona la última teoría difundida.
+:::
+
 :::fuentes
+- *The Register*: la resolución del cifrado de 340 símbolos, con la confirmación del FBI (12-12-2020). [theregister.com](https://www.theregister.com/2020/12/12/zodiac_killers_cipher_solved/)
+- *History*: «Could any of these men have been the Zodiac Killer?», con los análisis de ADN de 2002. [history.com](https://www.history.com/articles/could-any-of-these-men-have-been-the-zodiac-killer)
 - FBI Records: The Vault — «Zodiac Killer» (documentos desclasificados). [vault.fbi.gov](https://vault.fbi.gov)
 - FBI San Francisco (diciembre de 2020). Comunicado sobre el descifrado del cifrado de 340 caracteres.
 - Graysmith, Robert (1986). *Zodiac*. Nueva York: St. Martin's Press.

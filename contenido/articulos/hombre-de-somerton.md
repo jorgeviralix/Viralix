@@ -11,13 +11,13 @@ anio: 1948
 lugar: Adelaida, Australia
 estado: Identificación propuesta en 2022
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: hombre de Somerton, Tamam Shud, Somerton Man, Adelaida 1948, Rubaiyat, Omar Jayyam, código sin descifrar, Carl Webb, genealogía genética, Derek Abbott
 alt_portada: Ilustración editorial con el mapa del sureste de Australia y un marcador sobre Adelaida junto al año 1948
 pie_portada: Somerton Park es un barrio costero de Adelaida, capital de Australia Meridional.
 relacionados: mujer-de-isdal, zodiaco, db-cooper, mary-celeste
 mapa: {"base":"world","extent":[[127,-41],[153,-29]],"resaltar":{"paises":["Australia"]},"localizador":[[108,-47],[160,-8]],"titulo":"Sureste de Australia, 1948","marcadores":[{"lon":138.513,"lat":-34.99,"texto":"Somerton Park (Adelaida)","sub":"Hallazgo · 1 dic 1948","lado":"izq"},{"lon":144.9631,"lat":-37.8136,"texto":"Melbourne","sub":"Ciudad natal de Carl Webb","lado":"izq"},{"lon":149.13,"lat":-35.2809,"texto":"Canberra","sub":"Capital federal"}],"etiquetas":[{"lon":133,"lat":-37.5,"texto":"Gran Bahía Australiana","tipo":"mar"},{"lon":134.5,"lat":-30.5,"texto":"Australia Meridional","tipo":"pais"},{"lon":146.5,"lat":-32,"texto":"Nueva Gales del Sur","tipo":"pais"}]}
-diagrama: {"tipo":"flujo","kicker":"Las pistas","titulo":"De un papel enrollado a un árbol genealógico","nota":"Elaboración propia de VIRALIX a partir de la investigación policial de 1948-1949 y de los trabajos de la Universidad de Adelaida (2009-2022).","pasos":[["Dic 1948 · El cuerpo","Un hombre sin documentación ni etiquetas en la ropa aparece muerto en la playa."],["Ene 1949 · La maleta","En la consigna de la estación hay una maleta suya. Tres prendas llevan el apellido Keane."],["1949 · El papel","En un bolsillo oculto aparece un recorte impreso: «Tamám Shud»."],["Jul 1949 · El libro","Se localiza el ejemplar del que se arrancó. Contiene un teléfono y unas líneas de letras."],["2021 · La exhumación","La policía recupera los restos para obtener ADN."],["2022 · El nombre","La genealogía genética apunta a Carl Webb, ingeniero de Melbourne."]]}
+diagrama: {"tipo":"flujo","kicker":"Las pistas","titulo":"De un papel enrollado a un árbol genealógico","nota":"Elaboración propia de VIRALIX a partir de la investigación policial de 1948-1949 y de los trabajos de la Universidad de Adelaida (2009-2022).","pasos":[["Dic 1948 · El cuerpo","Un hombre sin documentación ni etiquetas en la ropa aparece muerto en la playa."],["Ene 1949 · La maleta","En la consigna de la estación hay una maleta suya. Tres objetos llevan el apellido Keane."],["1949 · El papel","En un bolsillo oculto aparece un recorte impreso: «Tamám Shud»."],["Jul 1949 · El libro","Se localiza el ejemplar del que se arrancó. Contiene un teléfono y unas líneas de letras."],["2021 · La exhumación","La policía recupera los restos para obtener ADN."],["2022 · El nombre","La genealogía genética apunta a Carl Webb, ingeniero de Melbourne."]]}
 libro: Rubaiyat
 libro_sub: Los cuartetos de Omar Jayyam, el poemario persa del siglo XI del que salió el papel que dio nombre al caso.
 libro_busqueda: Rubaiyat Omar Jayyam edición español
@@ -74,7 +74,7 @@ En enero de 1949, la policía localizó en la consigna de la **estación de Adel
 
 Contenía ropa sin etiquetas, útiles de afeitar, un cuchillo afilado, tijeras y un kit de plantillas para marcar mercancías. También un hilo encerado naranja, poco común, idéntico al usado para remendar un bolsillo del pantalón del muerto.
 
-Tres prendas conservaban un nombre: **«Keane»** o «T. Keane». No había ningún desaparecido con ese apellido.
+Tres objetos conservaban un nombre: una corbata marcada como «T. Keane», una bolsa de lavandería con **«Keane»** y una camiseta con «Kean». No había ningún desaparecido con ese apellido.
 
 ![Mapa del sureste de Australia con Adelaida, Melbourne y Canberra señalados](mapa "Somerton Park está a unos once kilómetros del centro de Adelaida.")
 
@@ -123,7 +123,7 @@ Fue sepultado en el cementerio de West Terrace bajo una lápida que decía: «Aq
 :::cronologia
 - 30 nov 1948 | Un hombre deposita una maleta en la estación de Adelaida. Por la tarde, varios testigos lo ven tumbado en la playa de Somerton.
 - 1 dic 1948 | Aparece muerto junto al paseo marítimo.
-- 14 ene 1949 | La policía localiza la maleta. Tres prendas llevan el apellido Keane.
+- 14 ene 1949 | La policía localiza la maleta. Tres objetos llevan el apellido Keane.
 - 1949 | En un bolsillo oculto se halla el papel con las palabras «Tamám Shud».
 - Jun 1949 | La investigación judicial termina sin identidad ni causa de la muerte.
 - Jul 1949 | Aparece el libro del que se arrancó el papel, con un teléfono y unas líneas de letras.
@@ -150,13 +150,13 @@ El **26 de julio de 2022** anunciaron el resultado. El hombre de Somerton era, s
 
 ### Lo que explica y lo que no
 
-La biografía encaja con varias piezas. Webb tenía un cuñado llamado **Thomas Keane**, lo que explicaría las prendas marcadas. Era aficionado a la poesía y escribía versos. Le gustaban las apuestas hípicas, y hay quien cree que las letras del libro son iniciales de nombres de caballos.
+La biografía encaja con varias piezas. Una hermana de Webb estaba casada con un hombre apellidado **Keane**. Los investigadores creen que parte de la ropa era de un sobrino, John Russell Keane, muerto en la guerra. Era aficionado a la poesía y escribía versos. Le gustaban las apuestas hípicas, y hay quien cree que las letras del libro son iniciales de nombres de caballos.
 
-Su esposa lo había dejado en 1947 y se había instalado en Australia Meridional. Es posible que viajara a Adelaida para buscarla.
+Se había casado en 1941 con Dorothy Robertson. En abril de 1947 su rastro desaparece de los registros. En 1951, ella pidió el divorcio por abandono. Para entonces vivía en Bute, un pueblo de Australia Meridional, y por eso algunos piensan que Webb viajó a Adelaida para buscarla. No está demostrado.
 
 No apareció, en cambio, ningún vínculo genético ni documental con la enfermera.
 
-La policía de Australia Meridional, que había exhumado el cuerpo en 2021 para su propio análisis, recibió el anuncio con cautela y señaló que la confirmación oficial correspondía a las autoridades forenses. VIRALIX no ha podido verificar que esa confirmación se haya hecho pública.
+La policía de Australia Meridional, que había exhumado el cuerpo en 2021 para su propio análisis, recibió el anuncio con cautela y señaló que la confirmación oficial correspondía a las autoridades forenses. En diciembre de 2026 no hemos encontrado ninguna confirmación oficial.
 
 ## Las dudas abiertas
 
@@ -204,10 +204,15 @@ No se sabe. La autopsia de 1948 sospechó un envenenamiento, pero no se halló n
 
 ![Ficha del caso del hombre de Somerton con hallazgo, descripción, causa de la muerte, pistas e identificación propuesta](ficha "La ficha del caso.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior daba por hecho que la mujer de Webb lo había dejado en 1947 y vivía ya cerca de Adelaida. Lo que consta es que él desaparece de los registros ese año y que ella pidió el divorcio en 1951, por abandono. También se han precisado los objetos con el apellido Keane.
+:::
+
 :::fuentes
-- Universidad de Adelaida: trabajos del profesor Derek Abbott sobre el caso. [adelaide.edu.au](https://www.adelaide.edu.au/)
-- ABC News (Australia): cobertura de la exhumación de 2021 y del anuncio de 2022. [abc.net.au](https://www.abc.net.au/news)
-- Policía de Australia Meridional: comunicados sobre la exhumación. [police.sa.gov.au](https://www.police.sa.gov.au/)
-- State Library of South Australia: fondos y hemeroteca sobre el caso. [slsa.sa.gov.au](https://www.slsa.sa.gov.au/)
-- BBC News: «Somerton Man: mystery of Australia's "most enduring" cold case». [bbc.com/news](https://www.bbc.com/news)
+- ABC News (Australia): quién era Carl Webb. [abc.net.au](https://www.abc.net.au/news/2022-08-02/somerton-man-who-was-carl-charles-webb/101288890)
+- ABC News (Australia): la ropa del sobrino. [abc.net.au](https://www.abc.net.au/news/2022-09-08/somerton-man-found-in-nephews-clothe-researchers-believes/101405152)
+- ABC News (Australia): las seis pistas del caso. [abc.net.au](https://www.abc.net.au/news/2021-05-19/six-clues-that-have-failed-to-solve-the-somerton-man-mystery/100148922)
+- *Smithsonian Magazine*: la identificación de 2022. [smithsonianmag.com](https://www.smithsonianmag.com/smart-news/have-scholars-finally-identified-the-mysterious-somerton-man-180980540/)
+- CNN: el anuncio de Derek Abbott. [cnn.com](https://www.cnn.com/2022/07/26/australia/australia-somerton-man-mystery-solved-claim-intl-hnk-dst/index.html)
+- Wikipedia: Derek Abbott. [en.wikipedia.org](https://en.wikipedia.org/wiki/Derek_Abbott)
 :::

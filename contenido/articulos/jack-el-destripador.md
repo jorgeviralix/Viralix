@@ -11,7 +11,7 @@ anio: 1888
 lugar: Whitechapel, Londres
 estado: Sin resolver
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: Jack el Destripador, Jack the Ripper, Whitechapel, Londres 1888, Mary Ann Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes, Mary Jane Kelly, Abberline, From Hell
 alt_portada: Ilustración editorial con el mapa del sureste de Inglaterra y un marcador sobre el este de Londres, junto al año 1888
 pie_portada: Whitechapel, en el East End, era uno de los barrios más pobres del Londres victoriano.
@@ -83,13 +83,13 @@ Los periódicos baratos de gran tirada vivían su expansión y competían a golp
 
 La policía de 1888 trabajaba sin huellas dactilares, sin fotografía forense sistemática, sin análisis de sangre fiables y, por supuesto, sin ADN. Aun así, los investigadores —con el inspector **Frederick Abberline** como figura más conocida— interrogaron a miles de personas, registraron casas de huéspedes y organizaron patrullas.
 
-En noviembre de 1888, el médico **Thomas Bond** elaboró para la policía un informe sobre el probable perfil del autor: un hombre solitario, de apariencia inofensiva y con hábitos regulares. Se considera uno de los **primeros perfiles criminales de la historia**, un antecedente de la técnica que analizamos en nuestro artículo sobre [la perfilación criminal](articulo-perfil-criminal.html).
+En noviembre de 1888, el médico **Thomas Bond** elaboró para la policía un informe sobre el probable perfil del autor: un hombre de aspecto tranquilo e inofensivo, solitario, de costumbres excéntricas y probablemente sin ocupación fija. Se considera uno de los **primeros perfiles criminales de la historia**, un antecedente de la técnica que analizamos en nuestro artículo sobre [la perfilación criminal](articulo-perfil-criminal.html).
 
 La presión se cobró al menos un cargo: el comisario jefe de la Policía Metropolitana, **Sir Charles Warren**, dimitió en noviembre de 1888, en parte por las críticas a su gestión.
 
 ## Los sospechosos
 
-En 1894, el subcomisario **Melville Macnaghten** redactó un memorando en el que mencionaba a tres hombres como posibles sospechosos: **Montague John Druitt**, un abogado y profesor hallado muerto en el Támesis a finales de 1888; **Aaron Kosminski**, un inmigrante polaco internado después en un asilo; y **Michael Ostrog**, un estafador con antecedentes. Ninguno fue acusado formalmente.
+En 1894, **Melville Macnaghten**, alto cargo de la Policía Metropolitana, redactó un memorando en el que mencionaba a tres hombres como posibles sospechosos: **Montague John Druitt**, un abogado y profesor hallado muerto en el Támesis a finales de 1888; **Aaron Kosminski**, un inmigrante polaco internado después en un asilo; y **Michael Ostrog**, un estafador con antecedentes. Ninguno fue acusado formalmente.
 
 Desde entonces se han propuesto **más de cien nombres**: médicos, artistas, escritores, hasta miembros de la realeza. Algunas teorías han vendido muchos libros. Ninguna ha resistido un examen serio:
 
@@ -124,7 +124,12 @@ Probablemente no. La mayoría de los expertos cree que la carta «Dear Boss», q
 ### ¿Eran prostitutas todas las víctimas?
 Esa fue la etiqueta que se les aplicó durante más de un siglo. Investigaciones recientes, como la de Hallie Rubenhold, sostienen que al menos varias de ellas no ejercían la prostitución, aunque la cuestión sigue debatiéndose. En cualquier caso, eran mujeres pobres en una ciudad que no les ofrecía protección.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior decía que el informe del doctor Bond describía a un hombre «con hábitos regulares». El texto dice lo contrario: solitario, excéntrico en sus costumbres y sin ocupación regular.
+:::
+
 :::fuentes
+- Bond, Thomas (10 de noviembre de 1888). Informe a Robert Anderson, reproducido en «Dr. Thomas Bond's Offender Profile». [jack-the-ripper-tour.com](https://www.jack-the-ripper-tour.com/generalnews/dr-thomas-bonds-profile/)
 - Rubenhold, Hallie (2019). *The Five: The Untold Lives of the Women Killed by Jack the Ripper*. Londres: Doubleday.
 - The National Archives (Reino Unido). Expedientes de la Policía Metropolitana sobre los asesinatos de Whitechapel (serie MEPO 3/140). [nationalarchives.gov.uk](https://www.nationalarchives.gov.uk)
 - Sugden, Philip. *The Complete History of Jack the Ripper*. Londres: Robinson (edición revisada).

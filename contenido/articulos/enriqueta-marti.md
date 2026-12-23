@@ -11,7 +11,7 @@ anio: 1912
 lugar: Barcelona, España
 estado: Nunca juzgada
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: Enriqueta Martí, vampira del Raval, vampira de Barcelona, Teresita Guitart, calle Ponent, Barcelona 1912, leyenda urbana, sensacionalismo
 alt_portada: Ilustración editorial con el mapa de la provincia de Barcelona y un marcador sobre el barrio del Raval, junto al año 1912
 pie_portada: El caso se desarrolló en el Raval, uno de los barrios más pobres de la Barcelona de principios del siglo XX.
@@ -84,7 +84,7 @@ Los forenses examinaron los restos. Según la documentación revisada por los hi
 
 ## Una muerte también envuelta en leyenda
 
-Enriqueta Martí murió el **12 de mayo de 1913** en la prisión de mujeres de Reina Amàlia, sin haber sido juzgada. Ni siquiera su muerte se libró de la leyenda: durante décadas se repitió que la habían linchado otras reclusas. Los estudios que han consultado la documentación de la época apuntan a una **causa natural**, probablemente una enfermedad.
+Enriqueta Martí murió el **12 de mayo de 1913** en la prisión de mujeres de Reina Amàlia, sin haber sido juzgada. Ni siquiera su muerte se libró de la leyenda: durante décadas se repitió que la habían linchado otras reclusas. Los estudios que han consultado la documentación de la época apuntan a una **causa natural**: el acta de defunción, según citan, registra un cáncer de útero.
 
 Con ella murió también la causa judicial. Y eso es clave: **jurídicamente, Enriqueta Martí nunca fue declarada culpable de asesinato**. Lo que sí está acreditado es que retuvo a una niña que no era suya, un delito grave del que existen pruebas y testimonios.
 
@@ -124,7 +124,14 @@ Volvió con su familia tras el rescate. La prensa de la época publicó relatos 
 ### ¿Existe todavía la calle Ponent?
 Sí, aunque con otro nombre: es la actual **calle de Joaquim Costa**, en el Raval de Barcelona. El edificio y su entorno han cambiado mucho desde 1912.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior hablaba de «probablemente una enfermedad» al referirse a la muerte de Enriqueta Martí. Las obras y reportajes consultados citan el acta de defunción, que registra un cáncer de útero. También se ha añadido a las fuentes el ensayo de Elsa Plaza, que faltaba.
+:::
+
 :::fuentes
+- Plaza, Elsa (2014). *Desmontando el caso de la Vampira del Raval*. Barcelona: Icaria.
+- *Libertad Digital*: «La verdadera historia de la 'Vampira del Raval'» (2-5-2016). [libertaddigital.com](https://www.libertaddigital.com/cultura/series/2016-05-02/la-verdadera-historia-de-la-vampira-del-raval-1276573160/)
+- *El Debate*: «El terror en Barcelona: la historia oculta de la 'vampira' del Raval» (29-4-2024). [eldebate.com](https://www.eldebate.com/espana/cataluna/barcelona/20240429/terror-barcelona-historia-oculta-vampira-raval-cns_186553.html)
 - Hemeroteca de *La Vanguardia*: ediciones de febrero de 1912 a mayo de 1913. [hemeroteca.lavanguardia.com](https://hemeroteca.lavanguardia.com)
 - Corominas i Julián, Jordi. *Barcelona 1912: el caso Enriqueta Martí*. Ensayo histórico basado en la prensa y la documentación de la época.
 - Plaza, Elsa. *El cielo bajo los pies*. Novela documentada sobre el caso y la Barcelona de 1912.

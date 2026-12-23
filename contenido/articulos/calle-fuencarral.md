@@ -1,6 +1,7 @@
 ---
 titulo: El crimen de la calle Fuencarral: el asesinato que inventó el juicio mediático en España
 titulo_seo: El crimen de la calle Fuencarral (1888): el primer juicio mediático
+titulo_busqueda: Crimen de la calle Fuencarral (1888): el primer juicio mediático
 titulo_corto: El crimen de la calle Fuencarral
 titulo_portada: El crimen de la calle Fuencarral
 descripcion: Madrid, 1888: una viuda asesinada, una criada acusada y un hijo preso que quizá salía de la cárcel. El caso que convirtió a la prensa española en tribunal.
@@ -11,8 +12,8 @@ anio: 1888
 lugar: Madrid, España
 estado: Resuelto con dudas
 publicado: 2026-11-03
-actualizado: 2026-11-04
-palabras_clave: crimen calle Fuencarral, Higinia Balaguer, Luciana Borcino, José Vázquez Varela, Millán Astray, Galdós, juicio por jurado 1888, Madrid siglo XIX
+actualizado: 2026-12-23
+palabras_clave: crimen calle Fuencarral, Higinia Balaguer, Luciana Borcino, José Vázquez Varela, Millán Astray, Galdós, acción popular, Madrid siglo XIX
 alt_portada: Ilustración editorial con un mapa de la Comunidad de Madrid y un marcador sobre la capital, junto al año 1888 y el título del caso
 pie_portada: El caso se desarrolló en el centro de Madrid, a pocos minutos de la Puerta del Sol.
 relacionados: jack-el-destripador, enriqueta-marti, jarabo, envenenadora
@@ -37,8 +38,8 @@ La persona que estaba en la casa era **Higinia Balaguer**, una criada nacida en 
 Víctima: Luciana Borcino, viuda de Vázquez
 Lugar: Calle Fuencarral, 109 (Madrid)
 Fecha: Noche del 1 al 2 de julio de 1888
-Acusados: Higinia Balaguer, Dolores Ávila y José Vázquez Varela
-Juicio: Ante jurado, en 1889
+Procesados: Higinia Balaguer, Dolores Ávila, María Ávila, José Vázquez Varela y José Millán Astray
+Juicio: Audiencia de Madrid, ante cinco magistrados, desde el 26 de marzo de 1889
 Sentencia: Pena de muerte para Higinia Balaguer
 Ejecución: 19 de julio de 1890
 Estado: Cerrado, con dudas históricas sobre la autoría
@@ -71,20 +72,24 @@ Los periódicos publicaron detalles del sumario que debían ser secretos, dibujo
 
 Entre los periodistas que siguieron el caso estuvo **Benito Pérez Galdós**, que escribió crónicas sobre el crimen como corresponsal del diario argentino *La Prensa* de Buenos Aires. Galdós observó con agudeza cómo la opinión pública se fabricaba en los cafés y en las redacciones antes de que los jueces dijeran nada, y cómo el caso retrataba a una sociedad desconfiada de sus propias instituciones.
 
-### El jurado, recién estrenado
+### Los periódicos, parte de la acusación
 
-Había, además, una novedad legal. En 1888 se había aprobado en España una **nueva Ley del Jurado**, que permitía que ciudadanos legos decidieran sobre la culpabilidad en determinados delitos graves. El caso Fuencarral fue uno de los primeros procesos de gran repercusión juzgados con este sistema, y muchos lo vivieron como una prueba de fuego: ¿podía un jurado popular decidir con serenidad cuando toda la prensa del país ya había dictado su propio veredicto?
+Hubo, además, algo que hoy sorprende: parte de la prensa madrileña no se limitó a informar y **ejerció la acción popular**, es decir, se personó como acusación. Pedía la condena del hijo de la víctima y del director de la cárcel. El fiscal, Salvador Viada, apuntaba en cambio a la criada.
+
+En abril de ese mismo año se había aprobado una nueva **Ley del Jurado**, y a veces se lee que este fue uno de sus primeros procesos. No fue así: lo juzgaron **cinco magistrados** de la Audiencia de Madrid.
 
 ## El juicio y la sentencia
 
-El juicio oral se celebró en 1889. La sala se llenaba de curiosos y las sesiones se comentaban en los cafés como si fueran estrenos de teatro. Higinia mantuvo ante el tribunal la misma actitud cambiante. No le ayudó.
+El juicio oral empezó el **26 de marzo de 1889** en el Palacio de Justicia de Madrid. A Higinia la defendía Nicolás Salmerón, que había sido presidente de la Primera República. La sentencia llegó a finales de mayo. La sala se llenaba de curiosos y las sesiones se comentaban en los cafés como si fueran estrenos de teatro. Higinia mantuvo ante el tribunal la misma actitud cambiante. No le ayudó.
 
 Este fue el resultado:
 
 1. **Higinia Balaguer** fue declarada culpable del asesinato y condenada a muerte.
-2. **Dolores Ávila**, su amiga, fue condenada a una larga pena de prisión como cómplice.
+2. **Dolores Ávila**, su amiga, fue condenada a dieciocho años de reclusión como cómplice.
 3. **José Vázquez Varela**, el hijo de la víctima, quedó absuelto.
-4. Las sospechas sobre el director de la Cárcel Modelo no se tradujeron en una condena por el crimen.
+4. **José Millán Astray**, que también se sentó en el banquillo, y María Ávila fueron absueltos.
+
+El Tribunal Supremo confirmó la sentencia el **26 de abril de 1890**.
 
 La sentencia cerró el caso en los tribunales, no en la calle. Para una parte del público, condenar a la criada era la salida más cómoda: castigaba al eslabón más débil y dejaba sin tocar las preguntas incómodas sobre la cárcel. Es una sospecha que, con lo que sabemos hoy, no se puede confirmar. Tampoco descartar.
 
@@ -93,7 +98,9 @@ La sentencia cerró el caso en los tribunales, no en la calle. Para una parte de
 - Jul 1888 | Detención de la criada, Higinia Balaguer, que da su primera versión de los hechos.
 - 1888 | Las declaraciones de Higinia implican al hijo de la víctima, preso en la Cárcel Modelo, y a su amiga Dolores Ávila.
 - 1888-1889 | La prensa madrileña convierte el sumario en un folletín diario y toma partido.
-- 1889 | Juicio ante jurado: Higinia Balaguer, condenada a muerte; José Vázquez Varela, absuelto.
+- 26 mar 1889 | Empieza el juicio oral ante cinco magistrados de la Audiencia de Madrid.
+- May 1889 | Higinia Balaguer, condenada a muerte; José Vázquez Varela y José Millán Astray, absueltos.
+- 26 abr 1890 | El Tribunal Supremo confirma la sentencia.
 - 19 jul 1890 | Higinia Balaguer es ejecutada en Madrid ante una gran multitud.
 :::
 
@@ -111,7 +118,7 @@ Visto con casi siglo y medio de distancia, lo más interesante del caso no es el
 
 ### Un manual de lo que no debe hacer un periódico
 
-El caso mostró por primera vez en España dinámicas que hoy reconocemos de inmediato: **filtraciones interesadas**, culpables decididos antes del juicio, presión mediática sobre un jurado, mezcla de información y especulación, y la conversión de personas reales en personajes de folletín. Muchos de los debates actuales sobre los «juicios paralelos» tienen su precedente directo en aquel verano de 1888.
+El caso mostró por primera vez en España dinámicas que hoy reconocemos de inmediato: **filtraciones interesadas**, culpables decididos antes del juicio, presión mediática sobre un tribunal, mezcla de información y especulación, y la conversión de personas reales en personajes de folletín. Muchos de los debates actuales sobre los «juicios paralelos» tienen su precedente directo en aquel verano de 1888.
 
 ### Una radiografía de la desconfianza
 
@@ -144,7 +151,7 @@ Higinia Balaguer subió al patíbulo con todas sus contradicciones a cuestas. Si
 Según la sentencia de 1889, su criada, **Higinia Balaguer**, con la complicidad de Dolores Ávila. El hijo de la víctima fue absuelto y nadie más fue condenado.
 
 ### ¿Por qué se dice que fue el primer juicio mediático de España?
-Porque fue el primer caso en el que la prensa de gran tirada publicó a diario detalles del sumario, tomó partido por unos u otros acusados y convirtió el proceso en un fenómeno de masas, en un momento en que además se estrenaba el juicio por jurado.
+Porque fue el primer caso en el que la prensa de gran tirada publicó a diario detalles del sumario, tomó partido por unos u otros acusados y convirtió el proceso en un fenómeno de masas y varios periódicos llegaron a ejercer la acusación popular.
 
 ### ¿Qué papel tuvo Galdós?
 Benito Pérez Galdós escribió crónicas sobre el caso para el diario argentino *La Prensa*. Sus textos son hoy una fuente valiosa para entender cómo vivió Madrid aquel proceso y cómo se formaba la opinión pública en la época.
@@ -152,7 +159,14 @@ Benito Pérez Galdós escribió crónicas sobre el caso para el diario argentino
 ### ¿Sigue existiendo el edificio?
 La calle Fuencarral sigue siendo una de las vías más transitadas del centro de Madrid, aunque su aspecto ha cambiado mucho desde 1888. No hemos podido confirmar con fuentes fiables si el inmueble original se conserva, así que preferimos no darlo por hecho.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior decía que el caso se juzgó ante un jurado. No es correcto: lo juzgaron cinco magistrados de la Audiencia de Madrid. También se ha añadido que el director de la cárcel fue procesado y absuelto, el papel de la prensa como acusación popular y las fechas del juicio. Las fuentes no coinciden en el día exacto de la sentencia (25 o 29 de mayo de 1889).
+:::
+
 :::fuentes
+- «La célebre causa del crimen de Fuencarral. Proceso penal y opinión pública bajo la Restauración». *Anuario de Historia del Derecho Español*, 2005. [boe.es](https://www.boe.es/biblioteca_juridica/anuarios_derecho/abrir_pdf.php?id=ANU-H-2005-10036900412)
+- Álvarez de Toledo Abaitua, A. *El proceso penal en el crimen de la calle Fuencarral*. Trabajo de fin de grado, Universidad Pontificia Comillas. [repositorio.comillas.edu](https://repositorio.comillas.edu/xmlui/bitstream/handle/11531/101863/TFG%20-%20%C3%81lvarez%20de%20Toledo%20Abaitua,%20Alonso.pdf?sequence=1)
+- *Chamberí 30 días*: «El crimen de la calle de Fuencarral cumple 130 años». [chamberi30dias.es](https://www.chamberi30dias.es/reportajes/el-crimen-de-la-calle-de-fuencarral-cumple-130-anos)
 - Hemeroteca Digital de la Biblioteca Nacional de España: *El Imparcial*, *El Liberal* y *La Correspondencia de España* (julio de 1888 a julio de 1890). [hemerotecadigital.bne.es](https://hemerotecadigital.bne.es)
 - Pérez Galdós, Benito. Crónicas para el diario *La Prensa* de Buenos Aires (1888-1889), recogidas en distintas ediciones de su obra periodística.
 - Ley de 20 de abril de 1888, del Jurado. *Gaceta de Madrid*. Colección histórica del BOE. [boe.es](https://www.boe.es/buscar/gazeta.php)

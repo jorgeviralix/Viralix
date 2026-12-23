@@ -27,7 +27,7 @@
   }
 
   var css = '' +
-    '#cookie-banner{--cb-bg:#11141c;--cb-text:#f1efe9;--cb-muted:rgba(241,239,233,.72);--cb-border:rgba(255,255,255,.14);--cb-accent:#ef3b22;' +
+    '#cookie-banner{--cb-bg:#11141c;--cb-text:#f1efe9;--cb-muted:rgba(241,239,233,.72);--cb-border:rgba(255,255,255,.14);--cb-accent:#d42a13;' +
     'position:fixed;left:16px;right:16px;bottom:16px;z-index:99999;max-width:980px;margin:0 auto;background:var(--cb-bg);color:var(--cb-text);' +
     'border:1px solid var(--cb-border);border-top:3px solid var(--cb-accent);border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.45);' +
     'font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px;line-height:1.55;padding:18px 20px}' +

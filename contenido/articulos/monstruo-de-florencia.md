@@ -11,7 +11,7 @@ anio: 1968-1985
 lugar: Florencia, Italia
 estado: Condenas parciales
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: Monstruo de Florencia, Mostro di Firenze, Pietro Pacciani, compagni di merende, Mario Vanni, Giancarlo Lotti, pista sarda, Beretta calibre 22, Mario Spezi, Douglas Preston
 alt_portada: Ilustración editorial con el mapa de la provincia de Florencia y un marcador sobre la ciudad junto a los años 1968-1985
 pie_portada: Los crímenes se cometieron en caminos rurales de las colinas que rodean Florencia.
@@ -45,7 +45,7 @@ Víctimas: Dieciséis personas
 Arma: Una pistola Beretta del calibre 22, nunca hallada
 Principal acusado: Pietro Pacciani, condenado en 1994 y absuelto en 1996
 Condenas firmes: Mario Vanni (cadena perpetua) y Giancarlo Lotti (26 años), en 2000
-Estado: Cerrado judicialmente solo en parte
+Estado: Condenas por cuatro de los ocho ataques; la fiscalía volvió a analizar las pruebas en 2026
 :::
 
 ## Los hechos: diecisiete años
@@ -145,10 +145,13 @@ Sí tuvo consecuencias para quienes la criticaban. El periodista **Mario Spezi**
 - 1 nov 1994 | Pietro Pacciani, condenado a cadena perpetua.
 - 13 feb 1996 | Absuelto en apelación. En diciembre, Casación ordena repetir el juicio.
 - Feb 1998 | Pacciani muere antes del nuevo proceso.
-- Sep 2000 | Condenas firmes de Mario Vanni y Giancarlo Lotti.
+- 26 sep 2000 | Condenas firmes de Mario Vanni y Giancarlo Lotti.
+- Jul 2025 | El ADN revela que el niño que sobrevivió en 1968 era hijo de Giovanni Vinci.
+- Feb 2026 | Casación rechaza revisar la condena de Vanni.
+- Nov 2026 | La fiscalía busca ADN en las pruebas guardadas.
 :::
 
-![Infografía con la cronología del caso del Monstruo de Florencia desde 1968 hasta 2000](cronologia "Entre el primer crimen y las condenas firmes pasaron 32 años.")
+![Infografía con la cronología del caso del Monstruo de Florencia desde 1968 hasta 2026](cronologia "Entre el primer crimen y las condenas firmes pasaron 32 años.")
 
 ## Las dudas abiertas
 
@@ -160,7 +163,13 @@ Sí tuvo consecuencias para quienes la criticaban. El periodista **Mario Spezi**
 
 **¿Por qué paró?** Los asesinos de este tipo rara vez dejan de actuar por voluntad propia. Que no hubiera más crímenes tras 1985 sugiere que el autor murió, fue encarcelado por otra causa o perdió la capacidad de actuar. Ninguna de esas opciones encaja con comodidad en la versión oficial.
 
-En los últimos años, la fiscalía de Florencia ha abierto y cerrado nuevas diligencias, y ha habido peticiones de revisión de las condenas. Ninguna ha alterado el resultado.
+### Lo que ha pasado en 2025 y 2026
+
+En julio de 2025, una prueba de ADN encargada por la fiscalía de Florencia reveló que el niño que sobrevivió en 1968 no era hijo de Stefano Mele, sino de **Giovanni Vinci**. Era hermano de dos de los investigados en la pista sarda, aunque a él nunca lo investigaron, y ya había muerto. El dato devolvió la atención a aquel primer crimen, pero no señala a un culpable.
+
+En febrero de 2026, el Tribunal de Casación **rechazó revisar** la condena de Mario Vanni, como pedía su sobrino. Sus abogados anunciaron en noviembre que preparan otra petición, con dos nuevos testigos.
+
+Ese mismo mes se supo que la fiscalía había vuelto a abrir las cajas de pruebas para **buscar ADN**. Los *carabinieri* han pedido muestras de saliva a familiares de las víctimas para poder compararlas. A 23 de diciembre de 2026 no se conocen resultados.
 
 :::nota Visión de túnel
 Los estudios sobre errores judiciales llaman **visión de túnel** al proceso por el que una investigación se fija en un sospechoso y, a partir de ahí, interpreta cada dato como confirmación y descarta lo que no encaja. No requiere mala fe: basta la presión por resolver. El caso de Florencia la muestra en cadena. Cada equipo construyó su teoría, la defendió frente a la anterior y dejó sin explicar las piezas que sobraban. El resultado son cuatro relatos incompatibles, tres de ellos sostenidos en su día por autoridades judiciales.
@@ -198,11 +207,16 @@ No. La pistola Beretta del calibre 22 empleada en todos los ataques nunca ha sid
 
 ![Ficha del caso del Monstruo de Florencia con periodo, lugar, ataques, víctimas, arma y condenas](ficha "La ficha del caso.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior no recogía las novedades de 2025 y 2026: la prueba de ADN sobre el niño que sobrevivió en 1968, el rechazo a revisar la condena de Vanni y la nueva búsqueda de ADN en las pruebas. Se han añadido.
+:::
+
 :::fuentes
-- *La Nazione* (Florencia): archivo histórico sobre el caso. [lanazione.it](https://www.lanazione.it/)
-- *Corriere della Sera*, edición de Florencia: cobertura de los juicios y de las investigaciones recientes. [corrierefiorentino.corriere.it](https://corrierefiorentino.corriere.it/)
-- *la Repubblica*: archivo sobre los procesos a Pacciani y a los «compagni di merende». [repubblica.it](https://www.repubblica.it/)
-- Corte Suprema di Cassazione: jurisprudencia. [cortedicassazione.it](https://www.cortedicassazione.it/)
+- Wikipedia: Mostro di Firenze. [it.wikipedia.org](https://it.wikipedia.org/wiki/Mostro_di_Firenze)
+- La sentencia de Casación del 26 de septiembre de 2000. [mostrodifirenze.com](https://www.mostrodifirenze.com/2000/09/26/26-settembre-2000-la-corte-di-cassazione-conferma-la-sentenza-per-mario-vanni-giancarlo-lotti/)
+- ANSA: el ADN del niño que sobrevivió en 1968 (julio de 2025). [ansa.it](https://www.ansa.it/sito/notizie/cronaca/2025/07/22/mostro-di-firenze-il-dna-svela-il-padre-del-bimbo-sopravvissuto-al-delitto_ab507c17-268d-4950-85a9-168033743f33.html)
+- *La Nazione*, vía mostrodifirenze.com: Casación rechaza la revisión (febrero de 2026). [mostrodifirenze.com](https://www.mostrodifirenze.com/2026/02/07/7-febbraio-2026-stampa-la-nazione-mostro-di-firenze-ultimo-atto-la-cassazione-boccia-la-revisione-no-alla-richiesta-del-nipote-di-mario-vanni/)
+- *Secolo d'Italia*: los dos nuevos testigos y la búsqueda de ADN (noviembre de 2026). [secoloditalia.it](https://www.secoloditalia.it/2026/11/mostro-di-firenze-spuntano-due-nuovi-testimoni-oculari-in-arrivo-listanza-di-revisione-del-processo-caccia-al-dna-del-killer/)
+- *L'Unione Sarda*: la muerte de Mario Vanni. [unionesarda.it](https://www.unionesarda.it/news/italia/mostro-di-firenze-e-morto-vanni-un-compagno-di-merende-di-pacciani-db69kfzl)
 - Douglas Preston y Mario Spezi: *El monstruo de Florencia* (2008; edición española de 2010).
-- Código Procesal Penal italiano, artículo 192 (valoración de la prueba). [normattiva.it](https://www.normattiva.it/)
 :::

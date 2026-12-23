@@ -4,14 +4,14 @@ titulo_seo: El crimen de la Guardia Urbana (2017): el caso Rosa Peral
 titulo_corto: El crimen de la Guardia Urbana
 titulo_portada: El crimen de la Guardia Urbana
 descripcion: El agente Pedro Rodríguez apareció en 2017 en un coche calcinado junto al pantano de Foix. Cómo se investigó el crimen y se juzgó a Rosa Peral y Albert López.
-entradilla: En mayo de 2017 apareció un coche calcinado junto al pantano de Foix, cerca de Barcelona. Dentro estaba el cuerpo de Pedro Rodríguez, agente de la Guardia Urbana. Los investigadores tardaron dos semanas en detener a dos compañeros suyos: su pareja, Rosa Peral, y el examante de esta, Albert López.
+entradilla: En mayo de 2017 apareció un coche calcinado junto al pantano de Foix, cerca de Barcelona. Dentro estaba el cuerpo de Pedro Rodríguez, agente de la Guardia Urbana. Nueve días después fueron detenidos dos compañeros suyos: su pareja, Rosa Peral, y el examante de esta, Albert López.
 categoria: es
 orden: 50
 anio: 2017
 lugar: Cubelles y Foix, Barcelona
 estado: Resuelto con condena
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: crimen de la Guardia Urbana, Rosa Peral, Albert López, Pedro Rodríguez, pantano de Foix, Cubelles, El cuerpo en llamas, jurado popular Barcelona
 alt_portada: Ilustración editorial con el mapa de la provincia de Barcelona y un marcador en la comarca del Garraf, junto al año 2017
 pie_portada: Los hechos se produjeron entre Cubelles, en la costa del Garraf, y el pantano de Foix, a pocos kilómetros tierra adentro.
@@ -21,7 +21,7 @@ nota_autor: Revisando la cobertura de este caso me llamó la atención lo poco q
 ---
 El **4 de mayo de 2017** apareció un coche calcinado en una pista forestal junto al **pantano de Foix**, en Castellet i la Gornal (Barcelona). Dentro había un cuerpo tan dañado por el fuego que identificarlo no fue inmediato. Era **Pedro Rodríguez**, agente de la Guardia Urbana de Barcelona.
 
-Trece días después, los Mossos d'Esquadra detuvieron a dos compañeros suyos: **Rosa Peral**, su pareja, y **Albert López**, con quien ella había tenido una relación anterior.
+Nueve días después, los Mossos d'Esquadra detuvieron a dos compañeros suyos: **Rosa Peral**, su pareja, y **Albert López**, con quien ella había tenido una relación anterior.
 
 Tres policías. Un triángulo sentimental. Y un juicio en el que cada acusado señaló al otro.
 
@@ -30,7 +30,7 @@ Tres policías. Un triángulo sentimental. Y un juicio en el que cada acusado se
 Los tres implicados pertenecían a la **Guardia Urbana de Barcelona**, la policía municipal de la ciudad:
 
 - **Pedro Rodríguez**, la víctima, mantenía una relación sentimental con Rosa Peral y convivía con ella en su casa de **Cubelles**, en la costa del Garraf.
-- **Rosa Peral**, agente de la Guardia Urbana, había estado casada con otro agente del cuerpo, del que se había separado.
+- **Rosa Peral**, agente de la Guardia Urbana, había estado casada con un agente de los Mossos d'Esquadra, del que se había separado.
 - **Albert López**, también agente, había mantenido una relación con Rosa Peral antes de que esta empezara con Pedro.
 
 Ese entramado sentimental entre compañeros de trabajo acaparó buena parte de la cobertura. Al tribunal, en cambio, le interesaban otras cosas: dónde estaba cada uno aquella noche y qué decían las pruebas.
@@ -40,17 +40,17 @@ Víctima: Pedro Rodríguez, agente de la Guardia Urbana de Barcelona
 Lugar del crimen: Vivienda de Cubelles (Barcelona)
 Hallazgo: 4 de mayo de 2017, coche calcinado junto al pantano de Foix
 Detenidos: Rosa Peral y Albert López, agentes de la Guardia Urbana
-Detención: 17 de mayo de 2017
+Detención: 13 de mayo de 2017
 Juicio: Jurado popular, Audiencia de Barcelona (2020)
-Condenas: 25 años (Rosa Peral) y 20 años (Albert López)
+Condenas: 25 años (Rosa Peral) y 20 años (Albert López), confirmadas por el Tribunal Supremo en 2021
 Adaptaciones: Serie «El cuerpo en llamas» y documental «Las cintas de Rosa Peral» (Netflix, 2023)
 :::
 
 ## Del hallazgo a la detención
 
-Primero había que saber quién era. El fuego había borrado casi todo lo que permite reconocer a una persona, y la clave acabó siendo un detalle médico: **una pieza metálica de una antigua operación**, con un número de serie que confirmó la identidad de Pedro Rodríguez.
+Primero había que saber quién era. El fuego había borrado casi todo lo que permite reconocer a una persona, y la clave acabó siendo un detalle médico: **una placa de titanio numerada** que llevaba en la columna tras una operación y que confirmó la identidad de Pedro Rodríguez.
 
-Después, los **Mossos d'Esquadra** reconstruyeron sus últimos días. Las primeras declaraciones de Rosa Peral apuntaron a su exmarido, también agente, con quien estaba enfrentada. Los investigadores comprobaron que él no tenía nada que ver.
+Después, los **Mossos d'Esquadra** reconstruyeron sus últimos días. Las primeras declaraciones de Rosa Peral apuntaron a su exmarido, con quien estaba enfrentada. Los investigadores comprobaron que él no tenía nada que ver.
 
 ![Mapa de la zona del Garraf y el Penedès con Cubelles, el pantano de Foix y Barcelona señalados](mapa "Entre la vivienda de Cubelles y el lugar donde apareció el coche hay apenas unos kilómetros de carreteras secundarias.")
 
@@ -58,7 +58,7 @@ Después, los **Mossos d'Esquadra** reconstruyeron sus últimos días. Las prime
 
 Lo que de verdad resolvió el caso fue el **rastro digital**. Los datos de posicionamiento de los teléfonos situaban a los sospechosos en lugares y horas concretos, y los mensajes entre ellos en los días anteriores y posteriores al crimen dibujaban una historia muy distinta de la que contaban. A eso se sumó el examen de la vivienda de Cubelles.
 
-El **17 de mayo de 2017**, Rosa Peral y Albert López fueron detenidos.
+El **13 de mayo de 2017**, Rosa Peral y Albert López fueron detenidos.
 
 ## Un juicio de acusaciones cruzadas
 
@@ -67,18 +67,26 @@ El juicio se celebró a comienzos de **2020** en la **Audiencia de Barcelona**, 
 - Rosa Peral sostuvo que Albert López había matado a Pedro Rodríguez.
 - Albert López sostuvo que fue Rosa Peral quien cometió el crimen y que él solo la ayudó después.
 
-La acusación sostuvo que ambos habían actuado de común acuerdo. El jurado consideró probado que los dos participaron en el asesinato y en el intento de hacer desaparecer el cuerpo. La Audiencia condenó a **Rosa Peral a 25 años de prisión** y a **Albert López a 20 años**. Según informaron los medios, las condenas fueron confirmadas después por los tribunales superiores.
+La acusación sostuvo que ambos habían actuado de común acuerdo. El jurado consideró probado que los dos participaron en el asesinato y en el intento de hacer desaparecer el cuerpo. La Audiencia condenó a **Rosa Peral a 25 años de prisión** y a **Albert López a 20 años**. El Tribunal Superior de Justicia de Cataluña confirmó las penas en 2020 y el **Tribunal Supremo**, en septiembre de **2021**.
+
+### Lo que ha pasado después
+
+En abril de **2024** se supo que Albert López había admitido ante los técnicos de la prisión que mató a Pedro Rodríguez. Su abogado lo matizó: según él, López lamentaba haber ayudado a encubrir el crimen, no haberlo cometido. La defensa de Rosa Peral pidió con ese argumento revisar la condena y el Supremo lo rechazó en julio de **2025**. Ella mantiene que es inocente.
+
+López disfrutó de su primer permiso de salida en 2025. La familia de Pedro Rodríguez denunciaba en septiembre de **2026** que apenas ha cobrado una mínima parte de los 885.000 euros de indemnización.
 
 :::cronologia
-- 1-2 may 2017 | Pedro Rodríguez muere en la vivienda de Cubelles, según la sentencia.
+- 2 may 2017 | Pedro Rodríguez muere de madrugada en la vivienda de Cubelles, según la sentencia.
 - 4 may 2017 | Aparece un coche calcinado junto al pantano de Foix con un cuerpo en su interior.
-- May 2017 | Una pieza quirúrgica permite identificar a la víctima; se descarta la implicación del exmarido de Rosa Peral.
-- 17 may 2017 | Los Mossos d'Esquadra detienen a Rosa Peral y a Albert López.
+- May 2017 | Una placa quirúrgica permite identificar a la víctima; se descarta la implicación del exmarido de Rosa Peral.
+- 13 may 2017 | Los Mossos d'Esquadra detienen a Rosa Peral y a Albert López.
 - 2020 | Juicio con jurado en la Audiencia de Barcelona: ambos culpables; 25 y 20 años de prisión.
+- Sep 2021 | El Tribunal Supremo confirma las dos condenas.
 - 2023 | Netflix estrena «El cuerpo en llamas» y «Las cintas de Rosa Peral».
+- Jul 2025 | El Supremo rechaza revisar la condena de Rosa Peral.
 :::
 
-![Infografía con la cronología del crimen de la Guardia Urbana desde mayo de 2017 hasta el estreno de la serie en 2023](cronologia "Desde el hallazgo del coche hasta las detenciones pasaron menos de dos semanas.")
+![Infografía con la cronología del crimen de la Guardia Urbana desde mayo de 2017 hasta el rechazo del recurso de revisión en 2025](cronologia "Desde el hallazgo del coche hasta las detenciones pasaron nueve días.")
 
 ## El juicio paralelo
 
@@ -105,10 +113,10 @@ Con las series y los documentales pasó lo de siempre en el *true crime*: los fo
 ## Preguntas frecuentes
 
 ### ¿Qué condenas recibieron los acusados?
-La Audiencia de Barcelona, tras el veredicto del jurado, condenó a **Rosa Peral a 25 años** de prisión y a **Albert López a 20 años** por el asesinato de Pedro Rodríguez. Según la información publicada, las condenas fueron confirmadas en instancias superiores.
+La Audiencia de Barcelona, tras el veredicto del jurado, condenó a **Rosa Peral a 25 años** de prisión y a **Albert López a 20 años** por el asesinato de Pedro Rodríguez. El Tribunal Supremo confirmó las condenas en septiembre de 2021.
 
 ### ¿Cómo se identificó a la víctima?
-El fuego había dañado gravemente el cuerpo. La identificación fue posible gracias a una **pieza metálica de una intervención quirúrgica** anterior, que llevaba un número de serie registrado.
+El fuego había dañado gravemente el cuerpo. La identificación fue posible gracias a una **placa de titanio numerada** que llevaba en la columna tras una operación.
 
 ### ¿Qué papel tuvo el exmarido de Rosa Peral?
 Ninguno en el crimen. Fue señalado al principio por las declaraciones de Rosa Peral, pero los investigadores comprobaron que no tenía relación con los hechos.
@@ -122,10 +130,16 @@ En el término municipal de Castellet i la Gornal, en la comarca del Alt Penedè
 ### ¿Qué pruebas fueron más importantes?
 Según la información publicada sobre el juicio, tuvieron un peso decisivo los **datos de posicionamiento de los teléfonos**, los mensajes entre los acusados y la reconstrucción de los horarios de aquella noche, que contradecían las versiones ofrecidas por ambos. Junto a ello, el jurado valoró los indicios hallados en la vivienda de Cubelles y las declaraciones de testigos sobre la relación entre los tres agentes.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior fechaba las detenciones el 17 de mayo de 2017; fueron el 13. También decía que el exmarido de Rosa Peral era guardia urbano, cuando era mosso d'esquadra. Se han añadido la confirmación del Supremo y lo ocurrido entre 2024 y 2026.
+:::
+
 :::fuentes
-- Archivo de *El Periódico de Catalunya*: cobertura de la investigación y del juicio (2017-2020). [elperiodico.com](https://www.elperiodico.com)
-- Archivo de *La Vanguardia*: crónicas del juicio con jurado en la Audiencia de Barcelona (2020). [lavanguardia.com](https://www.lavanguardia.com)
-- Centro de Documentación Judicial (CENDOJ), Consejo General del Poder Judicial. [poderjudicial.es](https://www.poderjudicial.es/search/indexAN.jsp)
+- *Confilegal*: «El TS confirma 25 años de cárcel para Rosa Peral y 20 años para Albert López» (2021). [confilegal.com](https://confilegal.com/20210920-el-ts-confirma-25-anos-de-carcel-para-rosa-peral-y-20-anos-para-albert-lopez-por-el-crimen-de-la-guardia-urbana/)
+- Audiencia Provincial de Barcelona, sentencia del jurado, causa 25/2019 (publicada por la Cadena SER). [cadenaser00.epimg.net](http://cadenaser00.epimg.net/descargables/2020/04/15/c5450167f932f1878bf90a7af8eed35b.pdf)
+- *Telecinco*: «Rosa Peral y Albert López: las claves del crimen de la Guardia Urbana» (2023). [telecinco.es](https://www.telecinco.es/noticias/sociedad/20230914/rosa-peral-albert-lopez-claves-crimen-guardia-urbana_18_010453138.html)
+- *COPE*: «El Tribunal Supremo deniega a Rosa Peral la interposición del recurso de revisión» (2025). [cope.es](https://www.cope.es/emisoras/catalunya/noticias/tribunal-supremo-deniega-rosa-peral-interposicion-recurso-revision-20250717_3187197.html)
+- *Telecinco*: la confesión de Albert López ante los técnicos de prisión (2024). [telecinco.es](https://www.telecinco.es/noticias/sociedad/20240416/crimen-guardia-urbana-albert-lopez-admite-primera-vez-mato-novio-rosa-peral_18_012243161.html)
+- *Telecinco*: la indemnización pendiente a la familia de Pedro Rodríguez (2026). [telecinco.es](https://www.telecinco.es/noticias/sucesos/20260923/indemnizacion-hijo-familiares-pedro-rodriguez-rosa-peral-albert-lopez-siguen-sin-pagar_18_020234575.html)
 - Netflix (2023). *El cuerpo en llamas* (serie de ficción) y *Las cintas de Rosa Peral* (documental).
-- «Crimen de la Guardia Urbana», Wikipedia en español (punto de partida contrastado con las fuentes anteriores). [es.wikipedia.org](https://es.wikipedia.org/wiki/Crimen_de_la_Guardia_Urbana)
 :::

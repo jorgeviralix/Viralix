@@ -52,7 +52,7 @@ ARTS: list = []
 
 ANTIGUOS = [
     ("alcasser", "Caso Alcàsser: 30 años de preguntas sin respuesta", "es", "Valencia · 1992"),
-    ("wanninkhof", "Caso Wanninkhof: condenaron a una inocente", "es", "Marbella · 1999"),
+    ("wanninkhof", "Caso Wanninkhof: condenaron a una inocente", "es", "Mijas · 1999"),
     ("marta-castillo", "Marta del Castillo: 17 años buscando su cuerpo", "es", "Sevilla · 2009"),
     ("diana-quer", "Caso Diana Quer: 500 días buscándola", "es", "Galicia · 2016"),
     ("asunta", "El caso Asunta", "es", "Santiago · 2013"),
@@ -64,7 +64,7 @@ ANTIGUOS = [
     ("el-lute", "El Lute: escapó dos veces y se convirtió en leyenda", "es", "España · 1965"),
     ("crimen-cuenca", "El crimen de Cuenca: el error judicial", "es", "Cuenca · 1910"),
     ("marta-calvo", "Caso Marta Calvo", "es", "Valencia · 2019"),
-    ("wanninkhof-bis", "Wanninkhof: el asesino que mató de nuevo", "es", "Marbella · 2003"),
+    ("wanninkhof-bis", "Wanninkhof: el asesino que mató de nuevo", "es", "Coín · 2003"),
     ("aguilar", "Las niñas de Aguilar", "es", "Palencia · 1992"),
     ("arropiero", "El Arropiero", "es", "España · 1964-1971"),
     ("breton", "Caso Bretón", "es", "Córdoba · 2011"),
@@ -72,7 +72,7 @@ ANTIGUOS = [
     ("eclipse-2026", "Eclipse solar del 12 de agosto de 2026", "ciencia", "España · 2026"),
     ("super-elnino", "Super El Niño 2026", "ciencia", "Global · 2026"),
     ("marianas", "Qué hay realmente en la fosa de las Marianas", "ciencia", "Océano Pacífico"),
-    ("hantavirus", "Hantavirus: el brote del crucero Hondius", "ciencia", "Antártida"),
+    ("hantavirus", "Hantavirus: el brote del crucero Hondius", "ciencia", "Crucero MV Hondius · 2026"),
     ("falsos-recuerdos", "Falsos recuerdos: cuando recuerdas lo que nunca pasó", "ciencia", "Psicología"),
 ]
 
@@ -150,6 +150,19 @@ class Render:
         self.ficha = []
         self.fuentes_html = ""
         self.imagenes = []  # (tipo, alt, pie)
+
+    def html_crudo(self, body: str) -> str:
+        """Cuerpo ya en HTML (artículos de la primera etapa): solo añade id a los h2 y construye el índice."""
+        usados = set()
+        def h2(m):
+            txt = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+            hid = slugify(txt) or "seccion"
+            while hid in usados:
+                hid += "-2"
+            usados.add(hid)
+            self.toc.append((hid, txt))
+            return f'<h2 id="{hid}">{m.group(1)}</h2>'
+        return re.sub(r"<h2>(.*?)</h2>", h2, body, flags=re.S)
 
     def figura(self, tipo: str, alt: str, pie: str) -> str:
         src = f"images/articulos/{self.slug}-{tipo}.webp"
@@ -237,7 +250,7 @@ class Render:
                 while i < len(lines) and lines[i].strip().startswith("|"):
                     rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")]); i += 1
                 head, body_rows = rows[0], [r for r in rows[2:]]
-                t = "<div class=\"table-wrap\"><table><thead><tr>" + "".join(f"<th scope=\"col\">{inline(c)}</th>" for c in head) + "</tr></thead><tbody>"
+                t = "<div class=\"table-wrap\" tabindex=\"0\"><table><thead><tr>" + "".join(f"<th scope=\"col\">{inline(c)}</th>" for c in head) + "</tr></thead><tbody>"
                 t += "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>" for r in body_rows)
                 out.append(t + "</tbody></table></div>")
                 continue
@@ -298,6 +311,7 @@ window.adsbygoogle=window.adsbygoogle||[];window.adsbygoogle.requestNonPersonali
 THEME_INIT = "<script>try{if(localStorage.getItem('viralix_mode')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>"
 
 ICON = {
+    "audio": '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v4a2 2 0 0 0 2 2h1v-7H5a2 2 0 0 0-2 1zM21 14v4a2 2 0 0 1-2 2h-1v-7h1a2 2 0 0 1 2 1z"/><path d="M3 15v-3a9 9 0 0 1 18 0v3"/></svg>',
     "moon": '<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>',
     "sun": '<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>',
     "menu": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>',
@@ -350,9 +364,11 @@ FOOTER = f"""<footer class="site-footer">
       </div>
       <div class="footer-col"><h2>Secciones</h2><ul>
         <li><a href="/#true-crime">True crime España</a></li>
+        <li><a href="/#latinoamerica">Casos Latinoamérica</a></li>
         <li><a href="/#internacional">Casos internacionales</a></li>
         <li><a href="/#misterios">Misterios</a></li>
         <li><a href="/#criminologia">Criminología</a></li>
+        <li><a href="/#ciencia">Ciencia</a></li>
         <li><a href="/timeline.html">Timeline del crimen</a></li>
       </ul></div>
       <div class="footer-col"><h2>VIRALIX</h2><ul>
@@ -379,7 +395,8 @@ FOOTER = f"""<footer class="site-footer">
 
 
 def head(title: str, desc: str, canonical: str, og_type: str, image: str, image_alt: str,
-         extra_meta: str = "", jsonld: list | None = None, robots: str = "index, follow, max-image-preview:large") -> str:
+         extra_meta: str = "", jsonld: list | None = None, robots: str = "index, follow, max-image-preview:large",
+         og_w: int = 1200, og_h: int = 630, og_title: str = "") -> str:
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>\n' for j in (jsonld or []))
     return f"""<!DOCTYPE html>
 <html lang="es">
@@ -397,29 +414,30 @@ def head(title: str, desc: str, canonical: str, og_type: str, image: str, image_
 <meta property="og:site_name" content="VIRALIX">
 <meta property="og:locale" content="es_ES">
 <meta property="og:type" content="{og_type}">
-<meta property="og:title" content="{e(title)}">
+<meta property="og:title" content="{e(og_title or title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{image}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="{og_w}">
+<meta property="og:image:height" content="{og_h}">
 <meta property="og:image:alt" content="{e(image_alt)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{e(title)}">
+<meta name="twitter:title" content="{e(og_title or title)}">
 <meta name="twitter:description" content="{e(desc)}">
 <meta name="twitter:image" content="{image}">
 <meta name="twitter:image:alt" content="{e(image_alt)}">
 {extra_meta}{THEME_INIT}
 {CONSENT}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE}" crossorigin="anonymous"></script>
-<link rel="preload" href="/assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/fuentes.css">
-<link rel="stylesheet" href="/assets/css/viralix.css?v=20261112">
+<link rel="preload" href="/assets/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fuentes.css?v={VER}">
+<link rel="stylesheet" href="/assets/css/viralix.css?v={VER}">
 {ld}</head>"""
 
 
-SCRIPTS = '<script src="/assets/js/viralix.js" defer></script>\n<script src="/cookies-banner.js" defer></script>'
+VER = "20261222"
+SCRIPTS = f'<script src="/assets/js/viralix.js?v={VER}" defer></script>\n<script src="/cookies-banner.js?v={VER}" defer></script>'
 
 ORG = {"@type": "Organization", "name": "VIRALIX", "url": SITE + "/",
        "logo": {"@type": "ImageObject", "url": SITE + "/images/logo-viralix.png", "width": 512, "height": 512},
@@ -432,7 +450,7 @@ AMAZON_TAG = "viralixweb-21"
 def share_block(url: str, titulo: str) -> str:
     from urllib.parse import quote
     u, t = quote(url, safe=""), quote(titulo, safe="")
-    return f"""<div class="share" aria-label="Compartir este artículo">
+    return f"""<div class="share" role="group" aria-label="Compartir este artículo">
   <span class="share__label">Compartir</span>
   <a href="https://api.whatsapp.com/send?text={t}%20{u}" target="_blank" rel="noopener noreferrer">{ICON['wa']}<span>WhatsApp</span></a>
   <a href="https://twitter.com/intent/tweet?url={u}&amp;text={t}" target="_blank" rel="noopener noreferrer">{ICON['x']}<span>X</span></a>
@@ -459,13 +477,19 @@ def cargar_articulos():
         meta, body = leer_md(p)
         meta["slug"] = p.stem
         r = Render(p.stem, meta)
-        meta["_html"] = r.bloques(body)
+        meta.setdefault("entradilla", ""); meta.setdefault("lugar", "")
+        meta["_html"] = r.html_crudo(body) if meta.get("formato") == "html" else r.bloques(body)
         meta["_r"] = r
         meta["_palabras"] = palabras(meta["_html"]) + palabras(meta.get("entradilla", ""))
         arts.append(meta)
-    orden = {"es": 0, "latam": 1, "intl": 2, "mist": 3, "crim": 4}
+    orden = {"es": 0, "latam": 1, "intl": 2, "mist": 3, "crim": 4, "ciencia": 5}
     arts.sort(key=lambda a: (orden[a["categoria"]], a.get("orden", "50"), a["slug"]))
     return arts
+
+
+def separar(todos):
+    """Artículos de la plantilla (portada, feed, autor) y artículos de la primera etapa (solo se renderizan)."""
+    return [a for a in todos if not a.get("legado")], [a for a in todos if a.get("legado")]
 
 
 def card_html(slug, titulo, cat, meta_txt, img, img_w=1200, img_h=630, extra_class="") -> str:
@@ -566,25 +590,41 @@ def nota_autor_html(a) -> str:
             f'<p><em>— <a href="{AUTOR["url"]}">{AUTOR["corto"]}</a>, fundador y editor de VIRALIX</em></p></aside>')
 
 
+COVER_SIZES = "(max-width: 900px) 100vw, 1100px"
+AUTHOR_BOX_JF = '<aside class="author-box" aria-label="Sobre el autor"><div class="author-box__avatar" aria-hidden="true">JF</div><div><h2><a href="/autor/jorge-de-la-fuente.html" rel="author">Jorge de la Fuente Gutiérrez</a></h2><p>Fundador y editor de VIRALIX. Escribe sobre crímenes reales, misterios y criminología desde la provincia de Jaén siguiendo nuestra <a href="/metodologia.html">metodología editorial</a>. <a href="/autor/jorge-de-la-fuente.html">Ver perfil y artículos</a>. ¿Has visto un error? <a href="/contacto.html">Escríbenos</a> y lo revisamos.</p></div></aside>'
+
+
 def render_articulo(a, arts):
     slug, r = a["slug"], a["_r"]
     cat = CATS[a["categoria"]]
     url = f"{SITE}/articulo-{slug}.html"
-    cover_jpg = f"{SITE}/images/articulos/{slug}-portada.jpg"
+    es_leg = bool(a.get("legado"))
+    cover_jpg = f"{SITE}/images/optimizadas/img-{slug}-1200.jpg" if es_leg else f"{SITE}/images/articulos/{slug}-portada.jpg"
+    og_w, og_h = img_size(OPT_DIR / f"img-{slug}-1200.jpg") if es_leg else (1200, 630)
+    pub_iso = a.get("publicado_iso") or a["publicado"] + "T09:00:00+01:00"
+    mod_iso = a.get("actualizado_iso") or a["actualizado"] + "T09:00:00+01:00"
+    thumb = f"{SITE}/images/optimizadas/img-{slug}-800.webp" if es_leg else f"{SITE}/images/articulos/{slug}-portada.webp"
+    ld_author = ({"@type": "Organization", "name": "Equipo editorial VIRALIX", "url": SITE + "/sobre.html"} if es_leg else
+                 {"@type": "Person", "@id": SITE + AUTOR["url"] + "#persona", "name": AUTOR["nombre"],
+                  "url": SITE + AUTOR["url"], "jobTitle": "Fundador y editor de VIRALIX"})
+    pre_img = (f"/images/optimizadas/img-{slug}-800.webp 800w, /images/optimizadas/img-{slug}-1200.webp 1200w" if es_leg
+               else f"/images/articulos/{slug}-portada.webp")
     cover_alt = a.get("alt_portada", f"Portada de VIRALIX: {a['titulo_corto']}")
-    minutos = max(4, math.ceil(a["_palabras"] / 220))
-    title = f'{a["titulo_seo"]} | VIRALIX'
+    minutos = minutos_lectura(a)
+    og_title = a.get("titulo_completo") or f'{a["titulo_seo"]} | VIRALIX'
+    # <title>: Google corta hacia los 60-65 caracteres; la marca se añade solo si cabe
+    base = a.get("titulo_busqueda") or a["titulo_seo"]
+    title = a.get("titulo_completo") or (f"{base} | VIRALIX" if len(base) <= 55 else base)
     jsonld = [
         {"@context": "https://schema.org", "@type": "Article", "@id": url + "#articulo",
          "headline": a["titulo"][:110], "alternativeHeadline": a["titulo_seo"], "description": a["descripcion"],
-         "image": [{"@type": "ImageObject", "url": cover_jpg, "width": 1200, "height": 630, "caption": cover_alt}],
-         "thumbnailUrl": f"{SITE}/images/articulos/{slug}-portada.webp",
-         "datePublished": a["publicado"] + "T09:00:00+01:00", "dateModified": a["actualizado"] + "T09:00:00+01:00",
+         "image": [{"@type": "ImageObject", "url": cover_jpg, "width": og_w, "height": og_h, "caption": cover_alt}],
+         "thumbnailUrl": thumb,
+         "datePublished": pub_iso, "dateModified": mod_iso,
          "inLanguage": "es-ES", "articleSection": cat["nombre"], "keywords": a.get("palabras_clave", ""),
          "wordCount": a["_palabras"], "isAccessibleForFree": True,
          "articleBody": extracto(a["entradilla"] + " " + a["_html"], 600),
-         "author": {"@type": "Person", "@id": SITE + AUTOR["url"] + "#persona", "name": AUTOR["nombre"],
-                    "url": SITE + AUTOR["url"], "jobTitle": "Fundador y editor de VIRALIX"},
+         "author": ld_author,
          "publisher": ORG,
          "mainEntityOfPage": {"@type": "WebPage", "@id": url}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -592,14 +632,44 @@ def render_articulo(a, arts):
             {"@type": "ListItem", "position": 2, "name": cat["nombre"], "item": f"{SITE}/#{cat['ancla']}"},
             {"@type": "ListItem", "position": 3, "name": a["titulo_corto"], "item": url}]},
     ]
-    extra = (f'<meta property="article:published_time" content="{a["publicado"]}T09:00:00+01:00">\n'
-             f'<meta property="article:modified_time" content="{a["actualizado"]}T09:00:00+01:00">\n'
+    extra = (f'<meta property="article:published_time" content="{pub_iso}">\n'
+             f'<meta property="article:modified_time" content="{mod_iso}">\n'
              f'<meta property="article:section" content="{e(cat["nombre"])}">\n'
-             f'<meta name="author" content="{AUTOR["nombre"]}">\n')
+             f'<meta name="author" content="{"Equipo VIRALIX" if es_leg else AUTOR["nombre"]}">\n'
+             f'<link rel="preload" as="image" type="image/webp" imagesrcset="{pre_img}" imagesizes="{COVER_SIZES}" fetchpriority="high">\n')
     toc = "".join(f'<li><a href="#{i}">{inline(t)}</a></li>' for i, t in r.toc)
     estado = f'<span class="status-pill">{e(a["estado"])}</span>' if a.get("estado") else ""
-    w, h = img_size(IMG_DIR / f"{slug}-portada.webp")
-    page = f"""{head(title, a['descripcion'], url, 'article', cover_jpg, cover_alt, extra, jsonld)}
+    leg = bool(a.get("legado"))
+    kicker = f'<p class="kicker">{e(a["antetitulo"])}</p>' if a.get("antetitulo") else ""
+    dek = f'<p class="article-dek">{a["entradilla"] if leg else inline(a["entradilla"])}</p>' if a.get("entradilla") else ""
+    lugar_anio = " · ".join(e(x) for x in (a.get("lugar", ""), a.get("anio", "")) if x)
+    tags = [x.strip() for x in a.get("etiquetas", "").split("|") if x.strip()]
+    if tags:
+        estado += '<span class="tags">' + "".join(f'<span class="tag">{e(t)}</span>' for t in tags) + "</span>"
+    if leg:
+        webp = f"/images/optimizadas/img-{slug}-1200.webp"
+        srcset = f"/images/optimizadas/img-{slug}-800.webp 800w, {webp} 1200w"
+        w, h = img_size(ROOT / webp.lstrip("/"))
+        cover_html = (f'<figure class="cover"><picture><source type="image/webp" srcset="{srcset}" sizes="{COVER_SIZES}">'
+                      f'<img src="/images/optimizadas/img-{slug}-1200.jpg" alt="{e(cover_alt)}" width="{w}" height="{h}" fetchpriority="high" decoding="async"></picture></figure>')
+        byline = 'Por <a href="/sobre.html"><strong>Equipo VIRALIX</strong></a>'
+        apoyo = "" if "buymeacoffee" in a["_html"] else apoyo_html({})
+        author_box = ('<aside class="author-box" aria-label="Sobre la autoría"><div class="author-box__avatar" aria-hidden="true">VX</div><div>'
+                      '<h2><a href="/sobre.html">Equipo VIRALIX</a></h2><p>Artículo de la primera etapa de VIRALIX, elaborado por el equipo editorial siguiendo nuestra '
+                      '<a href="/metodologia.html">metodología</a>. ¿Has visto un error? <a href="/contacto.html">Escríbenos</a>.</p></div></aside>')
+    else:
+        srcset = f"/images/articulos/{slug}-portada.webp"
+        w, h = img_size(IMG_DIR / f"{slug}-portada.webp")
+        cover_html = (f'<figure class="cover">\n        <picture><source srcset="{srcset}" type="image/webp">'
+                      f'<img src="/images/articulos/{slug}-portada.jpg" alt="{e(cover_alt)}" width="{w}" height="{h}" fetchpriority="high" decoding="async"></picture>\n'
+                      f'        <figcaption>{inline(a.get("pie_portada", "Ilustración de portada."))}<span class="credit">Ilustración: elaboración propia de VIRALIX'
+                      f'{(". " + CREDITO_MAPA[a["mapa"]["base"]]) if a.get("mapa") else ""}.</span></figcaption>\n      </figure>')
+        byline = f'Escrito por <a href="{AUTOR["url"]}" rel="author"><strong>{AUTOR["corto"]}</strong></a>'
+        apoyo = apoyo_html(a)
+        author_box = AUTHOR_BOX_JF
+    act = "" if a.get("actualizado", a["publicado"]) == a["publicado"] else (
+        f'\n        <span>Actualizado el <time datetime="{a["actualizado"]}">{fecha_larga(a["actualizado"])}</time></span>')
+    page = f"""{head(title, a['descripcion'], url, 'article', cover_jpg, cover_alt, extra, jsonld, og_w=og_w, og_h=og_h, og_title=og_title)}
 <body class="page-articulo {cat['clase']}">
 {header()}
 <main id="contenido">
@@ -608,31 +678,30 @@ def render_articulo(a, arts):
     <header class="article-hero">
       <div class="article-hero__head">
         <a class="chip" href="/#{cat['ancla']}">{e(cat['nombre'])}</a>
+        {kicker}
         <h1 itemprop="headline">{e(a['titulo'])}</h1>
-        <p class="article-dek">{inline(a['entradilla'])}</p>
+        {dek}
       </div>
       <div class="article-meta">
-        <span>Escrito por <a href="{AUTOR['url']}" rel="author"><strong>{AUTOR['corto']}</strong></a></span>
-        <span>Publicado el <time datetime="{a['publicado']}">{fecha_larga(a['publicado'])}</time></span>
+        <span>{byline}</span>
+        <span>Publicado el <time datetime="{a['publicado']}">{fecha_larga(a['publicado'])}</time></span>{act}
         <span>{minutos} min de lectura</span>
-        <span>{e(a['lugar'])} · {e(a['anio'])}</span>
+        <span>{lugar_anio}</span>
         {estado}
+        <button class="escuchar" type="button" data-escuchar hidden>{ICON['audio']}<span>Escuchar artículo</span></button>
       </div>
-      <figure class="cover">
-        <picture><source srcset="/images/articulos/{slug}-portada.webp" type="image/webp"><img src="/images/articulos/{slug}-portada.jpg" alt="{e(cover_alt)}" width="{w}" height="{h}" fetchpriority="high" decoding="async"></picture>
-        <figcaption>{inline(a.get('pie_portada', 'Ilustración de portada.'))}<span class="credit">Ilustración: elaboración propia de VIRALIX{('. ' + CREDITO_MAPA[a['mapa']['base']]) if a.get('mapa') else ''}.</span></figcaption>
-      </figure>
+      {cover_html}
     </header>
     <div class="article-layout">
       <nav class="toc" aria-label="Índice del artículo"><div class="toc__box"><p class="toc__title">En este artículo</p><ol>{toc}</ol></div></nav>
       <div class="prose" itemprop="articleBody">
 {a['_html']}
 {r.fuentes_html}
-{apoyo_html(a)}
+{apoyo}
 {relacionados_bloque(a, arts)}
 {nota_autor_html(a)}
 {share_block(url, a['titulo_seo'])}
-        <aside class="author-box" aria-label="Sobre el autor"><div class="author-box__avatar" aria-hidden="true">JF</div><div><h2><a href="{AUTOR['url']}" rel="author">{AUTOR['nombre']}</a></h2><p>Fundador y editor de VIRALIX. Escribe sobre crímenes reales, misterios y criminología desde la provincia de Jaén siguiendo nuestra <a href="/metodologia.html">metodología editorial</a>. <a href="{AUTOR['url']}">Ver perfil y artículos</a>. ¿Has visto un error? <a href="/contacto.html">Escríbenos</a> y lo revisamos.</p></div></aside>
+        {author_box}
         <p class="updated">Última revisión: <time datetime="{a['actualizado']}">{fecha_larga(a['actualizado'])}</time>.</p>
       </div>
     </div>
@@ -675,6 +744,10 @@ def render_paginas():
         jsonld = [{"@context": "https://schema.org", "@type": meta.get("schema", "WebPage"), "name": meta["titulo_seo"],
                    "description": meta["descripcion"], "url": url, "inLanguage": "es-ES", "isPartOf": {"@type": "WebSite", "name": "VIRALIX", "url": SITE + "/"},
                    "publisher": ORG}]
+        if "noindex" not in robots and archivo not in ("aviso-legal.html", "privacidad.html"):
+            jsonld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITE + "/"},
+                {"@type": "ListItem", "position": 2, "name": meta["miga"], "item": url}]})
         actualizado = f'<p class="updated">Última actualización: <time datetime="{meta["actualizado"]}">{fecha_larga(meta["actualizado"])}</time></p>' if meta.get("actualizado") else ""
         page = f"""{head(title, meta['descripcion'], url, 'website', img, 'VIRALIX — true crime y misterios', '', jsonld, robots)}
 <body class="page-institucional">
@@ -806,6 +879,10 @@ def optimizar_antiguas():
             im = Image.open(png).convert("RGB")
             h = round(im.height * wdt / im.width)
             im.resize((wdt, h), Image.LANCZOS).save(out, "WEBP", quality=78, method=6)
+        jpg = OPT_DIR / f"{png.stem}-1200.jpg"  # respaldo ligero para navegadores sin WebP
+        if not jpg.exists():
+            im = Image.open(png).convert("RGB")
+            im.resize((1200, round(im.height * 1200 / im.width)), Image.LANCZOS).save(jpg, "JPEG", quality=80, optimize=True, progressive=True)
 
 
 # ---------------------------------------------------------------------------
@@ -823,8 +900,9 @@ def sitemap(arts, paginas):
         urls.append((f"{SITE}/articulo-{a['slug']}.html", a["actualizado"], "monthly", "0.9",
                      (f"{SITE}/images/articulos/{a['slug']}-portada.jpg", a["titulo_corto"])))
     for s, t, c, _ in ANTIGUOS:
-        lm = "2026-11-04" if s == "eclipse-2026" else "2026-09-22" if s in ("aguilar", "arropiero", "breton", "envenenadora") else "2026-06-14"
-        urls.append((f"{SITE}/articulo-{s}.html", lm, "monthly", "0.8", (f"{SITE}/img-{s}.png", t)))
+        # La fecha de revisión sale de la cabecera del artículo, para no mantenerla en dos sitios
+        lm = re.search(r"^actualizado_iso: (\d{4}-\d{2}-\d{2})", (ROOT / f"contenido/articulos/{s}.md").read_text(encoding="utf-8"), re.M).group(1)
+        urls.append((f"{SITE}/articulo-{s}.html", lm, "monthly", "0.8", (f"{SITE}/images/optimizadas/img-{s}-1200.jpg", t)))
     x = ['<?xml version="1.0" encoding="UTF-8"?>',
          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
     for loc, lm, cf, pr, img in urls:
@@ -861,10 +939,101 @@ def feed(arts):
     (ROOT / "feed.xml").write_text(out, encoding="utf-8")
 
 
-def portada(arts):
+def casos_espana():
+    return json.loads((CONT / "casos-espana.json").read_text(encoding="utf-8"))
+
+
+def mapa_html() -> str:
+    """Mapa del crimen: contornos de contenido/mapa-portada.json (scripts/generar_mapa.cjs) y lista equivalente de enlaces."""
+    m = json.loads((CONT / "mapa-portada.json").read_text(encoding="utf-8"))
+    casos = {c["slug"]: c for c in casos_espana()}
+    puntos = ""
+    for p in m["puntos"]:
+        c = casos[p["slug"]]
+        x, y, t = p["x"], p["y"], c["titulo"]
+        an = round(len(t) * 7.9 + 24)
+        rx = min(max(x - an / 2, 4), m["w"] - an - 4)
+        ry = y - 48 if y > 60 else y + 18
+        puntos += (f'<a class="mapa__punto" href="/articulo-{c["slug"]}.html" aria-label="{e(t)} ({e(c["lugar"])}, {c["anio"]})">'
+                   f'<circle class="mapa__toque" cx="{x}" cy="{y}" r="17"/><circle class="mapa__halo" cx="{x}" cy="{y}" r="11"/><circle class="mapa__centro" cx="{x}" cy="{y}" r="5.5"/>'
+                   f'<g class="mapa__rotulo" aria-hidden="true"><rect x="{rx:.0f}" y="{ry}" width="{an}" height="30" rx="4"/><text x="{rx + an / 2:.0f}" y="{ry + 20}" text-anchor="middle">{e(t)}</text></g></a>')
+    lista = "".join(f'<li><a href="/articulo-{c["slug"]}.html"><b>{c["anio"]}</b><strong>{e(c["titulo"])}</strong><small>{e(c["lugar"])}</small></a></li>' for c in casos_espana())
+    return f"""<section id="mapa" class="mapa" aria-labelledby="mapa-titulo">
+  <div class="section-header reveal">
+    <div><div class="section-label">Explora por ubicación</div><h2 class="section-title" id="mapa-titulo">MAPA DEL<br>CRIMEN</h2></div>
+    <span class="mapa__ayuda">Haz clic en un punto para leer el caso</span>
+  </div>
+  <div class="mapa__cuerpo">
+    <div>
+      <svg class="mapa__svg" viewBox="0 0 {m['w']} {m['h']}" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Mapa de España con los {len(m['puntos'])} casos publicados en VIRALIX">
+        <path class="mapa__tierra" d="{m['tierra']}"/><path class="mapa__provincias" d="{m['provincias']}"/>
+        <rect class="mapa__marco" x="12" y="{m['h'] - 116}" width="224" height="106" rx="4"/><path class="mapa__tierra" d="{m['canarias']}"/>
+        {puntos}
+      </svg>
+      <p class="mapa__credito">Contornos: © Instituto Geográfico Nacional (CC BY 4.0). Los puntos muy próximos se separan ligeramente para poder pulsarlos.</p>
+    </div>
+    <ul class="mapa__lista" aria-label="Casos del mapa, por año" tabindex="0">{lista}</ul>
+  </div>
+</section>"""
+
+
+def render_timeline():
+    """timeline.html: casos españoles por orden cronológico, desde contenido/casos-espana.json."""
+    url = f"{SITE}/timeline.html"
+    title = "Timeline del Crimen en España | VIRALIX"
+    desc = "Todos los casos de true crime en España publicados en VIRALIX, ordenados en el tiempo: de los crímenes del siglo XIX a los casos más recientes de este siglo."
+    casos = casos_espana()
+    jsonld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Timeline del crimen en España", "url": url, "description": desc,
+               "inLanguage": "es-ES", "isPartOf": {"@type": "WebSite", "name": "VIRALIX", "url": SITE + "/"},
+               "mainEntity": {"@type": "ItemList", "numberOfItems": len(casos), "itemListElement": [
+                   {"@type": "ListItem", "position": i, "url": f"{SITE}/articulo-{c['slug']}.html", "name": c["titulo"]} for i, c in enumerate(casos, 1)]}},
+              {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                  {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITE + "/"},
+                  {"@type": "ListItem", "position": 2, "name": "Timeline del crimen", "item": url}]}]
+    items = "\n".join(
+        f'      <li class="linea__item fx-fade"><time class="linea__anio" datetime="{c["anio"]}">{c["anio"]}</time>'
+        f'<article class="linea__caso"><h2><a href="/articulo-{c["slug"]}.html">{e(c["titulo"])}</a></h2><p>{e(c["texto"])}</p>'
+        f'<p class="linea__lugar">{e(c["lugar"])}</p></article></li>' for c in casos)
+    page = f"""{head(title, desc, url, 'website', SITE + '/images/og-viralix.jpg', 'VIRALIX — true crime y misterios', '', jsonld)}
+<body class="page-institucional page-timeline">
+{header('timeline.html')}
+<main id="contenido">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Migas de pan"><ol><li><a href="/">Inicio</a></li><li aria-current="page">Timeline del crimen</li></ol></nav>
+    <header class="page-hero">
+      <span class="chip">Todos los casos</span>
+      <h1>TIMELINE DEL <span>CRIMEN</span></h1>
+      <p>Todos los casos de España cubiertos por VIRALIX, ordenados cronológicamente.</p>
+    </header>
+    <ol class="linea">
+{items}
+    </ol>
+  </div>
+</main>
+{FOOTER}
+{SCRIPTS}
+</body>
+</html>
+"""
+    (ROOT / "timeline.html").write_text(page, encoding="utf-8")
+
+
+def minutos_lectura(a):
+    return max(4, math.ceil(a["_palabras"] / 220))
+
+
+def portada(arts, legado):
     """Rellena las secciones automáticas de index.html entre marcadores."""
     idx = ROOT / "index.html"
     s = idx.read_text(encoding="utf-8")
+    estilos = f'''{THEME_INIT}
+<link rel="stylesheet" href="/assets/css/fuentes.css?v={VER}">
+<link rel="stylesheet" href="/assets/css/viralix.css?v={VER}">
+<link rel="stylesheet" href="/assets/css/portada.css?v={VER}">'''
+    for clave, contenido in (("ESTILOS", estilos), ("CABECERA", header()), ("MAPA", mapa_html()), ("PIE", FOOTER + "\n" + SCRIPTS)):
+        s, n = re.subn(rf"<!-- VX:{clave}:INICIO -->.*?<!-- VX:{clave}:FIN -->",
+                       lambda _: f"<!-- VX:{clave}:INICIO -->\n{contenido}\n<!-- VX:{clave}:FIN -->", s, flags=re.S)
+        assert n == 1, f"index.html: falta el marcador VX:{clave}"
     secciones = []
     titulos = {"es": ("Nuevos expedientes", "MÁS CASOS DE <span>ESPAÑA</span>", "true-crime-nuevos"),
                "latam": ("Crónica negra de América Latina", "CASOS DE <span>LATINOAMÉRICA</span>", "latinoamerica"),
@@ -882,17 +1051,22 @@ def portada(arts):
         <span class="vx-chip">{e(CATS[cat]['corto'])}</span>
         <h3 class="vx-card__title"><a href="articulo-{a['slug']}.html">{e(a['titulo_corto'])}</a></h3>
         <p class="vx-card__desc">{e(a['descripcion'])}</p>
-        <span class="vx-card__meta">{e(a['lugar'])} · {e(a['anio'])} · {max(4, math.ceil(a['_palabras'] / 220))} min</span>
+        <span class="vx-card__meta">{e(a['lugar'])} · {e(a['anio'])} · {minutos_lectura(a)} min</span>
       </div>
     </article>''' for a in grupo)
         secciones.append(f'''  <div id="{ancla}" class="section-header reveal" style="margin-top:80px">
-    <div><div class="section-label">{label}</div><div class="section-title">{tit}</div></div>
+    <div><div class="section-label">{label}</div><h2 class="section-title">{tit}</h2></div>
   </div>
   <div class="vx-grid">
 {cards}
   </div>''')
     bloque = "<!-- VX:NUEVOS:INICIO (generado por scripts/construir.py) -->\n" + "\n".join(secciones) + "\n  <!-- VX:NUEVOS:FIN -->"
     s = re.sub(r"<!-- VX:NUEVOS:INICIO.*?<!-- VX:NUEVOS:FIN -->", lambda m: bloque, s, flags=re.S)
+    # Las tarjetas de los artículos antiguos se editan a mano, salvo los minutos: salen del propio artículo.
+    for a in legado:
+        s, n = re.subn(rf"""(location\.href='articulo-{re.escape(a['slug'])}\.html'(?:(?!location\.href=).)*?class="hp-meta">(?:(?!</div>).)*?<span>)\d+(?= min)""",
+                       lambda m: f"{m.group(1)}{minutos_lectura(a)}", s, flags=re.S)
+        assert n, f"index.html: sin tarjeta con minutos para {a['slug']}"
     # Buscador y artículo aleatorio
     busc = ",\n".join(
         f'  {{ title: {json.dumps(a["titulo_corto"], ensure_ascii=False)}, url: "articulo-{a["slug"]}.html", cat: {json.dumps(CATS[a["categoria"]]["corto"], ensure_ascii=False)}, tags: {json.dumps((a.get("palabras_clave", "") + " " + a["lugar"] + " " + a["anio"]).lower(), ensure_ascii=False)} }}'
@@ -928,23 +1102,27 @@ def portada(arts):
 
 
 def main():
-    arts = cargar_articulos()
+    arts, legado = separar(cargar_articulos())
     datos_imagenes(arts)
     if "--imagenes" in sys.argv:
         slugs = [x for x in sys.argv[1:] if not x.startswith("--")]
         subprocess.run(["node", str(ROOT / "scripts" / "generar_imagenes.cjs"), *slugs], check=True)
         convertir_imagenes()
     optimizar_antiguas()
-    arts = cargar_articulos()  # re-render con tamaños reales de imagen
+    arts, legado = separar(cargar_articulos())  # re-render con tamaños reales de imagen
     global ARTS
     ARTS = arts
-    for a in arts:
+    for a in arts + legado:
         render_articulo(a, arts)
     paginas = render_paginas() if (CONT / "paginas").exists() else []
     render_autor(arts)
+    render_timeline()
     sitemap(arts, paginas)
     feed(arts)
-    total = portada(arts)
+    total = portada(arts, legado)
+    faltan = {a["slug"] for a in arts + legado if a["categoria"] == "es"} ^ {c["slug"] for c in casos_espana()}
+    if faltan:
+        print("AVISO: contenido/casos-espana.json (mapa y timeline) no coincide con los artículos de España:", ", ".join(sorted(faltan)))
     print(f"OK: {len(arts)} artículos, {len(paginas)} páginas, {total} artículos en total")
 
 

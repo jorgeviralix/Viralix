@@ -11,7 +11,7 @@ anio: 1959
 lugar: Montes Urales, Rusia
 estado: Explicación probable
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: paso Diátlov, Dyatlov Pass, Kholat Syakhl, Urales 1959, Ígor Diátlov, avalancha, infrasonido, misterio soviético, Yuri Yudin
 alt_portada: Ilustración editorial con el mapa de los montes Urales y un marcador en el paso Diátlov, junto al año 1959
 pie_portada: El paso se encuentra en el norte de los Urales, en la frontera natural entre Europa y Asia.
@@ -74,9 +74,10 @@ La falta de explicaciones, unida al secretismo propio de la Unión Soviética, f
 - May 1959 | Hallazgo de los cuatro últimos cuerpos; cierre de la investigación.
 - 2019-2020 | La Fiscalía rusa reabre el caso y concluye que hubo una avalancha.
 - 2021 | Un estudio científico modela una avalancha de placa compatible con las lesiones.
+- 2022 | Nuevas expediciones documentan avalanchas en la zona del paso.
 :::
 
-![Infografía con la cronología del incidente del paso Diátlov entre 1959 y 2021](cronologia "Las fechas proceden de los diarios del grupo, del expediente oficial y de la revisión de 2019-2020.")
+![Infografía con la cronología del incidente del paso Diátlov entre 1959 y 2022](cronologia "Las fechas proceden de los diarios del grupo, del expediente oficial y de la revisión de 2019-2020.")
 
 ## Las teorías
 
@@ -100,13 +101,15 @@ Se han propuesto también un ataque de habitantes mansi (descartado por falta de
 
 ## La explicación de la ciencia
 
-En **2019**, la Fiscalía General de Rusia reabrió el caso. En julio de **2020** concluyó que la causa más probable fue **una avalancha de placa** combinada con la mala visibilidad, que obligó a los montañeros a buscar refugio en el bosque, donde murieron de frío.
+En **2019**, la Fiscalía General de Rusia reabrió el caso. En julio de **2020**, el fiscal **Andréi Kuriakov**, de la fiscalía regional, anunció que la causa más probable fue **una avalancha de placa** combinada con la mala visibilidad, que obligó a los montañeros a buscar refugio en el bosque, donde murieron de frío.
 
 En **2021**, los investigadores **Johan Gaume** (Escuela Politécnica Federal de Lausana) y **Alexander Puzrin** (Escuela Politécnica Federal de Zúrich) publicaron en la revista *Communications Earth & Environment* un estudio que respondía a las objeciones clásicas. Sus modelos mostraban que:
 
 1. El corte que el grupo hizo en la ladera para montar la tienda pudo **desestabilizar la nieve**.
 2. Los **vientos catabáticos** pudieron acumular nieve sobre la tienda durante horas, hasta provocar el desprendimiento de una placa pequeña pero pesada.
 3. Una placa así, aunque no dejara grandes restos visibles semanas después, pudo causar **lesiones graves por compresión** a quienes estaban tumbados.
+
+En **2022**, los mismos autores informaron de que tres expediciones posteriores habían observado avalanchas en esa zona, donde muchos sostenían que no podían producirse.
 
 Un detalle que me encanta: para modelar el impacto usaron simulaciones de nieve desarrolladas originalmente para el cine de animación.
 
@@ -136,7 +139,13 @@ Se detectaron trazas en algunas prendas. Una explicación propuesta es que uno d
 ### ¿Quién era Yuri Yudin?
 El décimo miembro de la expedición, que abandonó la ruta por enfermedad antes de la tragedia. Fue el único superviviente y participó en la identificación de los objetos del grupo. Murió en 2013.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+Se ha precisado quién anunció la conclusión oficial de 2020 y se ha añadido el trabajo de 2022 que documenta avalanchas en la zona. El resto de los datos comprobados se mantiene.
+:::
+
 :::fuentes
+- Gaume, J.; Puzrin, A. M. (2022). «Post-publication careers: follow-up expeditions reveal avalanches at Dyatlov Pass». *Communications Earth & Environment*, 3. [nature.com](https://www.nature.com/articles/s43247-022-00393-x)
+- ETH Zúrich (marzo de 2022). «The Dyatlov Pass mystery and what a research article can trigger». [ethz.ch](https://ethz.ch/en/news-and-events/eth-news/news/2022/03/the-dyatlov-pass-mystery-and-what-a-research-article-can-trigger.html)
 - Gaume, J.; Puzrin, A. M. (2021). «Mechanisms of slab avalanche release and impact in the Dyatlov Pass incident in 1959». *Communications Earth & Environment*, 2, 10. [nature.com](https://www.nature.com/articles/s43247-020-00081-8)
 - Fiscalía General de la Federación de Rusia (2020). Conclusiones de la revisión del caso del paso Diátlov, recogidas por las agencias TASS e Interfax.
 - Eichar, Donnie (2013). *Dead Mountain: The Untold True Story of the Dyatlov Pass Incident*. San Francisco: Chronicle Books.

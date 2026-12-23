@@ -1,6 +1,7 @@
 ---
 titulo: La perfilación criminal: qué hay de ciencia y qué de mito en los «cazadores de mentes»
 titulo_seo: Perfilación criminal: ciencia, mito y límites del perfil del asesino
+titulo_busqueda: Perfilación criminal: ciencia, mito y límites del perfil
 titulo_corto: La perfilación criminal
 titulo_portada: Perfilación criminal: ciencia y mito
 descripcion: Las series han convertido al «profiler» en un adivino que lee la mente del asesino. Cómo nació la perfilación criminal, cómo funciona y qué dicen los estudios.
@@ -11,7 +12,7 @@ anio: Análisis
 lugar: Criminología
 estado: Análisis
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: perfil criminal, perfilación criminal, profiler, FBI, Unidad de Ciencias del Comportamiento, Mindhunter, organizado desorganizado, perfil geográfico, psicología investigativa, criminología
 alt_portada: Ilustración editorial abstracta con líneas concéntricas que evocan una huella dactilar sobre fondo oscuro, junto al título del artículo
 pie_portada: La perfilación busca inferir características del autor a partir de su conducta en el crimen.
@@ -49,7 +50,7 @@ Evidencia: Útil como herramienta auxiliar; precisión limitada en los estudios
 
 ### 1888: el informe del doctor Bond
 
-Uno de los primeros antecedentes documentados está en los crímenes de [Jack el Destripador](articulo-jack-el-destripador.html). En noviembre de 1888, el cirujano de la policía **Thomas Bond** envió a Scotland Yard un informe con un retrato del probable autor: un hombre solitario, de aspecto inofensivo y respetable, de costumbres regulares. Nunca sabremos si acertó. Pero el razonamiento, deducir cómo es alguien a partir de lo que hizo, ya era exactamente el de la técnica moderna.
+Uno de los primeros antecedentes documentados está en los crímenes de [Jack el Destripador](articulo-jack-el-destripador.html). En noviembre de 1888, el cirujano de la policía **Thomas Bond** envió a Scotland Yard un informe con un retrato del probable autor: un hombre solitario, de aspecto inofensivo y respetable, excéntrico en sus costumbres y probablemente sin ocupación fija. Nunca sabremos si acertó. Pero el razonamiento, deducir cómo es alguien a partir de lo que hizo, ya era exactamente el de la técnica moderna.
 
 ### 1956: el «Mad Bomber» de Nueva York
 
@@ -92,7 +93,7 @@ Si tuviera que quedarme con una sola aportación de las últimas décadas, serí
 
 ## La perfilación en España
 
-En España, el análisis de la conducta criminal se ha consolidado en las últimas décadas dentro de los cuerpos policiales. Tanto la **Policía Nacional**, a través de su Sección de Análisis de la Conducta, como la **Guardia Civil**, en la Unidad Central Operativa, cuentan con equipos especializados que colaboran en investigaciones de homicidios, agresiones sexuales en serie, secuestros o desapariciones.
+En España, el análisis de la conducta criminal se ha consolidado en las últimas décadas dentro de los cuerpos policiales. Tanto la **Policía Nacional**, a través de su Sección de Análisis de la Conducta, como la **Guardia Civil**, con la Sección de Análisis del Comportamiento Delictivo de su Unidad Técnica de Policía Judicial, cuentan con equipos especializados que colaboran en investigaciones de homicidios, agresiones sexuales en serie, secuestros o desapariciones.
 
 Su trabajo, más discreto que el de los personajes de ficción, incluye tareas como el **análisis de vinculación** (determinar si varios delitos los cometió la misma persona), el asesoramiento en interrogatorios, la evaluación de amenazas o la priorización de sospechosos. Criminólogos españoles como **Vicente Garrido** han contribuido a divulgar y desarrollar estas técnicas en el ámbito académico.
 
@@ -100,7 +101,7 @@ Su trabajo, más discreto que el de los personajes de ficción, incluye tareas c
 
 ¿Funcionan? La respuesta honesta es: a veces, y menos de lo que se cree.
 
-- Una revisión publicada en 2007 por **Brent Snook** y sus colaboradores concluyó que la base empírica de la perfilación tradicional era **escasa** y que muchos de sus defensores se apoyaban en anécdotas más que en datos.
+- Una revisión publicada en 2007 por **Brent Snook** y sus colaboradores concluyó que la base empírica de la perfilación tradicional era **escasa** y que muchos de sus defensores se apoyaban en anécdotas más que en datos. Otros investigadores, como Richard Kocsis, discutieron el método y sostuvieron que los perfiladores sí acertaban más que el resto.
 - Los estudios que comparan perfiladores con otros grupos muestran ventajas **modestas** en algunas tareas y ninguna en otras.
 - Los enfoques basados en **datos y estadística** —como el perfil geográfico o los estudios sobre vinculación de delitos— tienen un respaldo científico mayor que los perfiles basados en la intuición clínica.
 
@@ -141,7 +142,13 @@ Sí. La Policía Nacional y la Guardia Civil cuentan con unidades especializadas
 ### ¿Qué es el perfil geográfico?
 Una técnica que estima la zona más probable de residencia de un delincuente a partir de la ubicación de varios delitos conectados. Es uno de los enfoques con mejor respaldo empírico.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior situaba a los perfiladores de la Guardia Civil en la Unidad Central Operativa (UCO). Pertenecen a la Unidad Técnica de Policía Judicial. También se ha corregido la descripción del informe de Thomas Bond y se ha añadido la réplica al estudio de 2007.
+:::
+
 :::fuentes
+- «Criminal Profiling Works and EVERYONE Agrees». *Journal of Forensic Psychology Practice*, 10(3), dentro del debate sobre el estudio de Snook. [tandfonline.com](https://www.tandfonline.com/doi/abs/10.1080/15228930903550574)
+- «Psicología Criminalista en España: presente y futuro», sobre las unidades de la Guardia Civil y la Policía Nacional. [researchgate.net](https://www.researchgate.net/publication/284179206_Psicologia_Criminalista_en_Espana_presente_y_futuro)
 - Douglas, J. E.; Ressler, R. K.; Burgess, A. W.; Hartman, C. R. (1986). «Criminal profiling from crime scene analysis». *Behavioral Sciences & the Law*, 4(4), 401-421.
 - Ressler, R. K.; Burgess, A. W.; Douglas, J. E. (1988). *Sexual Homicide: Patterns and Motives*. Lexington Books.
 - Snook, B.; Eastwood, J.; Gendreau, P.; Goggin, C.; Cullen, R. M. (2007). «Taking stock of criminal profiling: A narrative review and meta-analysis». *Criminal Justice and Behavior*, 34(4), 437-453.

@@ -11,7 +11,7 @@ anio: Análisis
 lugar: Criminología
 estado: Análisis
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: psicopatía, psicópata, escala de Hare, PCL-R, Cleckley, trastorno antisocial de la personalidad, empatía, criminología, Vicente Garrido, mitos psicopatía
 alt_portada: Ilustración editorial abstracta con líneas concéntricas violetas sobre fondo oscuro, junto al título del artículo sobre la psicopatía
 pie_portada: La psicopatía se define por un conjunto de rasgos de personalidad, no por un tipo de delito.
@@ -37,8 +37,8 @@ La clave está en que **no basta con un rasgo**: lo que define la psicopatía es
 :::ficha Psicopatía: datos clave
 Qué es: Constelación estable de rasgos interpersonales, afectivos y conductuales
 Instrumento de referencia: Escala PCL-R de Robert Hare (20 ítems, uso profesional)
-Población general: En torno al 1 % o menos, según los estudios
-Población penitenciaria: Notablemente más alta: entre el 15 % y el 25 % en estudios clásicos
+Población general: En torno al 1 % con la escala PCL-R; hasta el 4,5 % si se suman otros instrumentos
+Población penitenciaria: Entre el 15 % y el 25 % en estudios clásicos norteamericanos; más baja en Europa
 Diagnóstico oficial: No figura como tal en el DSM-5; se relaciona con el trastorno antisocial de la personalidad
 Mito frecuente: «Todos los psicópatas son asesinos», falso
 Diferencia clave: No es una psicosis: no implica pérdida de contacto con la realidad
@@ -135,7 +135,12 @@ Se considera un patrón de personalidad, no una enfermedad en el sentido de la p
 ### ¿Tienen los psicópatas emociones?
 Sí, aunque la investigación describe en ellos una **experiencia emocional más superficial**, especialmente en emociones como el miedo, la culpa o la empatía hacia el sufrimiento ajeno. Pueden entender intelectualmente lo que otros sienten —a veces muy bien, lo que facilita la manipulación— sin que esa comprensión vaya acompañada de la respuesta afectiva habitual. Esa disociación entre «saber» y «sentir» es uno de los rasgos más estudiados.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+Se ha actualizado la cifra de población general con un metaanálisis de 2021 (4,5 % con todos los instrumentos y 1,2 % con la escala PCL-R) y se aclara que en las cárceles europeas la proporción es menor que en las norteamericanas.
+:::
+
 :::fuentes
+- Sanz-García, A.; Gesteira, C.; Sanz, J.; García-Vera, M. P. (2021). «Prevalence of Psychopathy in the General Adult Population: A Systematic Review and Meta-Analysis». *Frontiers in Psychology*, 12, 661044. [frontiersin.org](https://www.frontiersin.org/articles/10.3389/fpsyg.2021.661044/full)
 - Cleckley, H. (1941). *The Mask of Sanity*. St. Louis: Mosby.
 - Hare, R. D. (1993). *Without Conscience: The Disturbing World of the Psychopaths Among Us*. Nueva York: Pocket Books. (Ed. en español: *Sin conciencia*, Paidós).
 - Hare, R. D. (2003). *Manual for the Hare Psychopathy Checklist-Revised* (2.ª ed.). Toronto: Multi-Health Systems.

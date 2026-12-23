@@ -4,14 +4,14 @@ titulo_seo: El crimen de Los Galindos (1975): cinco muertos y ningún culpable
 titulo_corto: El crimen de Los Galindos
 titulo_portada: El crimen de Los Galindos
 descripcion: Julio de 1975: cinco personas mueren de forma violenta en el cortijo de Los Galindos, en Paradas (Sevilla). Medio siglo después, el caso sigue sin culpables.
-entradilla: El 22 de julio de 1975, una columna de humo en el cortijo de Los Galindos, en Paradas (Sevilla), destapó el crimen múltiple más enigmático de la España contemporánea. Cinco trabajadores de la finca murieron de forma violenta. Medio siglo después, nadie ha sido juzgado y el delito prescribió hace décadas.
+entradilla: El 22 de julio de 1975, una columna de humo en el cortijo de Los Galindos, en Paradas (Sevilla), destapó el crimen múltiple más enigmático de la España contemporánea. Cinco personas murieron de forma violenta. Medio siglo después, nadie ha sido juzgado y el delito prescribió hace décadas.
 categoria: es
 orden: 60
 anio: 1975
 lugar: Paradas, Sevilla
 estado: Sin resolver
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: crimen de Los Galindos, cortijo Los Galindos, Paradas, Sevilla, 1975, crimen sin resolver, prescripción, Guardia Civil, Transición
 alt_portada: Ilustración editorial con el mapa de la provincia de Sevilla y un marcador sobre Paradas, junto al año 1975 y el sello «sin resolver»
 pie_portada: El cortijo de Los Galindos se encuentra en la campiña sevillana, en el término municipal de Paradas.
@@ -32,7 +32,7 @@ Era el último verano del franquismo. Franco moriría en noviembre y el país es
 :::ficha Ficha del caso
 Lugar: Cortijo de Los Galindos, Paradas (Sevilla)
 Fecha: 22 de julio de 1975
-Víctimas: Cinco personas: el capataz y su esposa, dos tractoristas y la esposa de uno de ellos
+Víctimas: Manuel Zapata, Juana Martín, José González, Asunción Peralta y Ramón Parrilla
 Investigación: Guardia Civil y juzgado de instrucción
 Detenidos: Ninguno condenado
 Situación judicial: Delito prescrito
@@ -41,7 +41,7 @@ Estado: Sin resolver
 
 ## Las víctimas
 
-Murieron el capataz de la finca, **Manuel Zapata**, y su esposa, **Juana Martín**; el tractorista **José González** y su esposa, **Ramona Romero**; y otro trabajador, **Mariano Castro**. Gente de la comarca que trabajaba o vivía en el cortijo.
+Murieron el capataz de la finca, **Manuel Zapata Villanueva**, de 59 años, y su esposa, **Juana Martín Macías**, de 53; el tractorista **José González Jiménez**, de 27, y su esposa, **Asunción Peralta Montero**, de 34; y otro tractorista, **Ramón Parrilla González**, de 40. Gente de la comarca que trabajaba o vivía en el cortijo.
 
 Las cinco murieron de forma violenta. El fuego que se vio desde lejos se había provocado en un pajar. No hace falta más detalle que ese, y la prensa de sucesos de la época ya se recreó bastante en él.
 
@@ -58,11 +58,11 @@ Quienes han estudiado el caso suelen coincidir en algo: **las primeras horas se 
 
 ### La primera sospecha: el capataz
 
-El capataz no aparecía, así que la primera sospecha cayó sobre él: ¿había matado a los demás y había huido? Duró poco. Su cuerpo apareció en la propia finca. **También era una víctima**.
+El capataz no aparecía, así que la primera sospecha cayó sobre él: ¿había matado a los demás y había huido? Duró unos días, hasta que su cuerpo apareció en la propia finca. **También era una víctima** y, según la autopsia, probablemente la primera en morir.
 
 ### La segunda sospecha: uno de los tractoristas
 
-Durante un tiempo circuló otra hipótesis: que uno de los trabajadores habría causado las muertes y después habría perdido la vida en el incendio. Los análisis posteriores la descartaron, al concluir que esa persona también había sido asesinada. Con ello, la investigación se quedó sin explicación sencilla: **las cinco personas eran víctimas y el autor o autores procedían de fuera del grupo**.
+Durante un tiempo circuló otra hipótesis: que uno de los trabajadores habría causado las muertes y después habría perdido la vida en el incendio. En 1983, el informe del forense **Luis Frontela**, tras una segunda autopsia, la descartó: esa persona también había sido asesinada. Con ello, la investigación se quedó sin explicación sencilla: **las cinco personas eran víctimas y el autor o autores procedían de fuera del grupo**.
 
 ## Las teorías
 
@@ -77,11 +77,11 @@ Ninguna se ha probado. Por eso no reproducimos aquí los nombres que han circula
 :::cronologia
 - 22 jul 1975 | Una columna de humo alerta del incendio en un pajar del cortijo de Los Galindos.
 - 22 jul 1975 | La Guardia Civil encuentra a varias de las víctimas; el capataz no aparece.
-- Jul 1975 | El cuerpo del capataz aparece en la finca: también era una víctima.
+- Días después | El cuerpo del capataz aparece en la finca: también era una víctima.
 - 20 nov 1975 | Muere Franco; comienza la Transición y el caso pierde atención pública.
-- Años 70 | La instrucción judicial se cierra sin identificar a ningún culpable.
-- Décadas siguientes | Periodistas e investigadores vuelven sobre el caso sin resultados judiciales.
-- 1995 | El delito prescribe: ya nadie podrá ser juzgado por estas muertes.
+- Oct 1983 | El informe del forense Luis Frontela descarta que uno de los muertos fuera el autor.
+- 1988 | La Audiencia de Sevilla cierra definitivamente el caso sin culpables.
+- Jul 1995 | El delito prescribe: ya nadie podrá ser juzgado por estas muertes.
 :::
 
 ![Infografía con la cronología del crimen de Los Galindos desde julio de 1975 hasta la prescripción en 1995](cronologia "En 1995 se cumplieron los veinte años que el Código Penal de la época fijaba para la prescripción de estos delitos.")
@@ -98,9 +98,9 @@ El crimen ocurrió en los últimos meses de una dictadura, con una prensa someti
 
 ## Cincuenta años después
 
-El crimen sigue muy presente en la campiña sevillana y ha generado reportajes, libros, documentales y horas de radio. Y deja una lección que cualquier investigador reconocería: lo que se pierde en la escena del crimen durante las primeras horas no se recupera nunca. Ni con más medios, ni con más tiempo. El tiempo, de hecho, solo ha jugado a favor de quien lo hizo.
+El crimen sigue muy presente en la campiña sevillana y ha generado reportajes, libros, documentales, horas de radio y hasta una serie de televisión, *El Marqués* (2024). Del sumario original, en cambio, no se sabe dónde está desde 2014. Y deja una lección que cualquier investigador reconocería: lo que se pierde en la escena del crimen durante las primeras horas no se recupera nunca. Ni con más medios, ni con más tiempo. El tiempo, de hecho, solo ha jugado a favor de quien lo hizo.
 
-Queda también una deuda con cinco familias que nunca supieron quién acabó con la vida de los suyos ni por qué. Manuel, Juana, José, Ramona y Mariano.
+Queda también una deuda con cinco familias que nunca supieron quién acabó con la vida de los suyos ni por qué. Manuel, Juana, José, Asunción y Ramón.
 
 ![Ficha del caso del crimen de Los Galindos con lugar, fecha, víctimas, investigación, detenidos, situación judicial y estado](ficha "La ficha del caso en formato tarjeta, pensada para guardar o compartir.")
 
@@ -124,10 +124,15 @@ Aunque se identificara a un autor con técnicas modernas, el delito está prescr
 ### ¿Qué relación tiene el caso con la Transición?
 El crimen se cometió cuatro meses antes de la muerte de Franco. En los años siguientes la atención pública se desplazó hacia la transformación política del país, y hay quien cree que eso contribuyó a que la investigación perdiera impulso.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior daba mal el nombre de dos de las cinco víctimas. Son Asunción Peralta Montero y Ramón Parrilla González. Pedimos disculpas a sus familias y a los lectores. También se han corregido las fechas de la investigación: el caso se cerró en 1988, no en los años setenta.
+:::
+
 :::fuentes
-- Hemeroteca de *ABC* (edición de Sevilla): cobertura de julio y agosto de 1975 y aniversarios posteriores. [abc.es/archivo](https://www.abc.es/archivo/)
-- Archivo de *El País*: reportajes sobre el caso con motivo de sus aniversarios. [elpais.com](https://elpais.com)
-- *Diario de Sevilla*: reportajes sobre el caso publicados con motivo de sus aniversarios. [diariodesevilla.es](https://www.diariodesevilla.es)
+- *elDiario.es* Sevilla: «'Aquí mataron a cinco': Los Galindos, 50 años de una chapuza que los silencios y la suerte convirtieron en el crimen perfecto» (2025). [eldiario.es](https://www.eldiario.es/sevilla/mataron-cinco-galindos-50-anos-chapuza-silencios-suerte-convirtieron-crimen-perfecto_1_12473621.html)
+- *Sevilla Actualidad*: «Los Galindos: 50 años del crimen que estremeció a Sevilla y sigue sin resolver». [sevillaactualidad.com](https://www.sevillaactualidad.com/provincia/574518-los-galindos-50-anos-del-crimen-que-estremecio-a-sevilla-y-sigue-sin-resolver/)
+- *El Español*: «Los Galindos: cinco muertos siguen clamando justicia 40 años después» (26-10-2016). [elespanol.com](https://www.elespanol.com/reportajes/grandes-historias/20161026/165984248_0.html)
+- *Diario16+*: «'Manu militari' en el sumario del caso Los Galindos». [diario16plus.com](https://diario16plus.com/sociedad/manu-militari-en-el-sumario-del-caso-los-galindos_107442_102.html)
 - Código Penal español: régimen de prescripción de los delitos (texto refundido de 1973 vigente en 1975 y reforma de la Ley Orgánica 5/2010). [boe.es](https://www.boe.es)
 - «Crimen de Los Galindos», Wikipedia en español (punto de partida contrastado con las fuentes anteriores). [es.wikipedia.org](https://es.wikipedia.org/wiki/Crimen_de_Los_Galindos)
 :::

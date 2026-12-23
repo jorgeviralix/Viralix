@@ -11,7 +11,7 @@ anio: 1892
 lugar: Fall River, Massachusetts (EE. UU.)
 estado: Sin culpable
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: Lizzie Borden, Fall River, Massachusetts, 1892, Andrew Borden, Abby Borden, Bridget Sullivan, juicio New Bedford, absolución, misterio sin resolver
 alt_portada: Ilustración editorial con el mapa del sureste de Massachusetts y un marcador sobre Fall River, junto al año 1892
 pie_portada: Fall River era en 1892 una próspera ciudad textil del sureste de Massachusetts.
@@ -132,6 +132,8 @@ Sí. La casa de Second Street, en Fall River, funciona como museo y alojamiento 
 Por la combinación de una familia rica, una acusada respetable, un juicio seguido por todo el país, una absolución polémica y una cancioncilla popular que fijó en la memoria colectiva una versión de los hechos.
 
 :::fuentes
+- *National Geographic*: el juicio de Lizzie Borden. [nationalgeographic.com](https://www.nationalgeographic.com/premium/article/lizzie-borden-trial-axe-murder)
+- *History*: la absolución de Lizzie Borden, el 20 de junio de 1893. [history.com](https://www.history.com/this-day-in-history/june-20/lizzie-borden-acquitted)
 - Robertson, Cara (2019). *The Trial of Lizzie Borden*. Nueva York: Simon & Schuster.
 - Fall River Historical Society: colección documental sobre el caso Borden. [fallriverhistorical.org](https://fallriverhistorical.org)
 - *The Trial of Lizzie Andrew Borden* (transcripción oficial del juicio, 1893), conservada en la Fall River Historical Society y digitalizada parcialmente.

@@ -11,7 +11,7 @@ anio: 2011
 lugar: Santiago de Compostela, A Coruña
 estado: Resuelto con condena
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: Códice Calixtino, robo catedral de Santiago, Manuel Fernández Castiñeiras, Liber Sancti Jacobi, Milladoiro, patrimonio histórico, Vázquez Taín, robo con fuerza, blanqueo de capitales
 alt_portada: Ilustración editorial con el mapa de Galicia y un marcador sobre Santiago de Compostela junto al año 2011
 pie_portada: Santiago de Compostela, final del Camino y sede del archivo catedralicio.
@@ -46,7 +46,7 @@ Desaparición: Detectada el 5 de julio de 2011
 Recuperación: 4 de julio de 2012, en un garaje de O Milladoiro (Ames)
 Autor: Manuel Fernández Castiñeiras, electricista
 Instrucción: Juzgado de Instrucción n.º 2 de Santiago
-Condena: 10 años en la Audiencia Provincial; revisada por el Tribunal Supremo
+Condena: 10 años en la Audiencia Provincial, rebajados a 8 años y 2 meses por el Tribunal Supremo
 Estado: Resuelto; el manuscrito volvió a la catedral sin daños
 :::
 
@@ -90,7 +90,7 @@ Al día siguiente, en un garaje de **O Milladoiro**, en el municipio vecino de A
 
 No era lo único. En los inmuebles había **más de un millón y medio de euros en efectivo**, repartido en bolsas y maletines, además de otros documentos del archivo, facsímiles y llaves de dependencias de la catedral.
 
-El electricista llevaba años sustrayendo dinero de la caja fuerte del templo. Nadie lo había advertido.
+El electricista llevaba años sustrayendo dinero de la caja fuerte del templo. La sentencia dio por probado que se llevó al menos **2.447.560 euros**, además de divisas. Nadie lo había advertido.
 
 ![Diagrama con las cuatro claves del robo del Códice Calixtino: el objeto, el fallo de custodia, el autor y el botín](diagrama "El robo del manuscrito fue el episodio más llamativo de un saqueo que duró años.")
 
@@ -108,9 +108,13 @@ Que el robo más famoso de la década se castigara como hurto sorprendió al pú
 
 ### El Supremo corrige
 
-En noviembre de 2015, la Sala Segunda del **Tribunal Supremo** revisó esa calificación. Entendió que sí hubo **robo con fuerza**, porque el Código Penal equipara a las llaves falsas las legítimas obtenidas de manera ilícita (artículo 239), y fijó una pena conjunta de nueve años por robo continuado y blanqueo, que un auto de aclaración posterior ajustó a la baja para corregir un error de cálculo.
+En noviembre de 2015, la Sala Segunda del **Tribunal Supremo** revisó esa calificación. Entendió que sí hubo **robo con fuerza**, porque el Código Penal equipara a las llaves falsas las legítimas obtenidas de manera ilícita (artículo 239), y fijó una pena conjunta de nueve años por robo continuado y blanqueo, que un auto de aclaración de enero de 2016 dejó en **ocho años y dos meses** para corregir un error de cálculo.
 
-Quedó pendiente una pieza separada, casi tan reveladora como la principal: durante años, el condenado había sustraído **correspondencia de los buzones de sus vecinos**. Fue juzgado por ello aparte, por delitos contra la intimidad.
+Quedó pendiente una pieza separada, casi tan reveladora como la principal: durante años, el condenado había sustraído **correspondencia de los buzones de sus vecinos**. En marzo de 2015 un juzgado de Santiago lo condenó por ello a 190 años de prisión, uno por cada carta, que en la práctica equivalían a un máximo de tres.
+
+### El final de Castiñeiras
+
+El antiguo electricista no llegó a cumplir la pena entera. Sufrió varios ictus en prisión, quedó en libertad en **2019** por enfermedad incurable y murió en **2024**, según la prensa.
 
 :::cronologia
 - Siglo XII | Se elabora el *Liber Sancti Jacobi*, conservado desde entonces en Santiago.
@@ -121,16 +125,19 @@ Quedó pendiente una pieza separada, casi tan reveladora como la principal: dura
 - 4 jul 2012 | El Códice aparece en un garaje de O Milladoiro, junto a una gran suma en efectivo.
 - 8 jul 2012 | El manuscrito regresa a la catedral.
 - Feb 2015 | La Audiencia Provincial de A Coruña lo condena a diez años de prisión.
-- Nov 2015 | El Tribunal Supremo recalifica la sustracción como robo con fuerza y revisa la pena.
+- 19 nov 2015 | El Tribunal Supremo recalifica la sustracción como robo con fuerza y fija nueve años.
+- Ene 2016 | Un auto de aclaración deja la pena en ocho años y dos meses.
+- 2019 | Castiñeiras sale de prisión por enfermedad.
+- 2024 | Muere Manuel Fernández Castiñeiras.
 :::
 
-![Infografía con la cronología del robo del Códice Calixtino desde julio de 2011 hasta noviembre de 2015](cronologia "El Códice estuvo exactamente un año fuera de la catedral.")
+![Infografía con la cronología del robo del Códice Calixtino desde julio de 2011 hasta la muerte de su autor en 2024](cronologia "El Códice estuvo exactamente un año fuera de la catedral.")
 
 ## Las dudas y el legado
 
 **¿Por qué se lo llevó?** Castiñeiras nunca dio una explicación coherente. La hipótesis más repetida es la **venganza**: quitarle al deán lo que más apreciaba. No consta ningún intento de venta ni contacto con compradores.
 
-**¿Cómo pudo robar dinero durante años?** Es la pregunta más incómoda, y la sentencia la deja flotando. Una institución que maneja grandes cantidades en efectivo procedentes de donativos y no detecta la falta de cientos de miles de euros tiene un problema de control anterior a cualquier ladrón.
+**¿Cómo pudo robar dinero durante años?** Es la pregunta más incómoda, y la sentencia la deja flotando. Una institución que maneja grandes cantidades en efectivo procedentes de donativos y no detecta la falta de más de dos millones de euros tiene un problema de control anterior a cualquier ladrón.
 
 **¿Qué cambió después?** La catedral revisó por completo sus medidas de seguridad. El original permanece custodiado con controles modernos y solo se expone de forma excepcional.
 
@@ -152,7 +159,7 @@ La historia tuvo, por una vez, final feliz: el manuscrito volvió intacto. Fue e
 
 ### ¿Quién robó el Códice Calixtino?
 
-Manuel Fernández Castiñeiras, un electricista que trabajó para la catedral de Santiago durante más de veinte años. Fue condenado por la sustracción del manuscrito, por el robo continuado de dinero y por blanqueo de capitales.
+Manuel Fernández Castiñeiras, un electricista que trabajó para la catedral de Santiago durante más de veinte años. Fue condenado por la sustracción del manuscrito, por el robo continuado de dinero y por blanqueo de capitales. Murió en 2024.
 
 ### ¿Dónde estuvo el Códice durante el año que faltó?
 
@@ -168,7 +175,16 @@ Solo de forma excepcional. La catedral lo conserva bajo medidas de seguridad ref
 
 ![Ficha del caso del robo del Códice Calixtino con objeto, lugar, fechas, autor y condena](ficha "La ficha del caso.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior no indicaba la pena definitiva (ocho años y dos meses), la cantidad que la sentencia dio por robada ni la muerte de Manuel Fernández Castiñeiras en 2024.
+:::
+
 :::fuentes
+- *Confilegal*: «El Supremo reduce de 10 a 8 años y 2 meses la condena al ladrón del Códice Calixtino» (2016). [confilegal.com](https://confilegal.com/20160118-supremo-reduce-condena-ladron-codigo-calixtino/)
+- *Confilegal*: «El Supremo rebaja a nueve años la condena para el ladrón del Códice Calixtino» (2015). [confilegal.com](https://confilegal.com/20151203-supremo-rebaja-nueve-anos-condena-ladron-codice-calixtino-03122015-1846/)
+- *Público*: «El ladrón del Códice, condenado a 190 años de cárcel por robar las cartas de sus vecinos» (2015). [publico.es](https://www.publico.es/sociedad/ladron-codice-condenado-190-anos-carcel-robar-cartas-vecinos.html)
+- *El Progreso*: «La discreta muerte del ladrón confeso del Códice Calixtino» (2024). [elprogreso.es](https://www.elprogreso.es/articulo/galicia/discreta-muerte-ladron-confeso-codice-calixtino/202410170851111795230.html)
+- *Infobae*: reportaje a los 15 años del robo (2026). [infobae.com](https://www.infobae.com/espana/2026/07/05/fui-yo-quien-robo-el-libro-se-cumplen-15-anos-del-robo-del-codice-calixtino-de-la-catedral-de-santiago-que-disparo-las-replicas-de-esta-guia-de-peregrinos/)
 - Consejo General del Poder Judicial: «La Audiencia Provincial de A Coruña condena al ladrón del Códice Calixtino a diez años de prisión». [poderjudicial.es](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Provincial-de-A-Coruna-condena-al-ladron-del-Codice-Calixtino-a-diez-anos-de-prision)
 - Consejo General del Poder Judicial, TSJ de Galicia: «El Supremo condena a nueve años de cárcel al ladrón del Códice Calixtino». [poderjudicial.es](https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Galicia/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Supremo-condena-a-nueve-anos-de-carcel-al-ladron-del-Codice-Calixtino)
 - *Público*: «El ladrón del Códice Calixtino, condenado». [publico.es](https://www.publico.es/politica/tribunales/ladron-del-codigo-calixtino-condenado.html)

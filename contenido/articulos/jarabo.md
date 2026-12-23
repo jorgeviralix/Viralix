@@ -11,7 +11,7 @@ anio: 1958
 lugar: Madrid, España
 estado: Resuelto
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: caso Jarabo, José María Jarabo, crimen Lope de Rueda, Madrid 1958, El Caso, franquismo, garrote vil, Carabanchel
 alt_portada: Ilustración editorial con el mapa de la Comunidad de Madrid y un marcador sobre la capital, junto al año 1958
 pie_portada: Los crímenes se cometieron en el Madrid de finales de los años cincuenta.
@@ -21,9 +21,9 @@ nota_autor: Lo que más me llama la atención de las crónicas de 1958 es la fas
 ---
 En el verano de 1958 Madrid empezaba a dejar atrás la posguerra más dura: más coches, más cafeterías, más noche. **José María Jarabo** se movía en ese ambiente como pez en el agua. Tenía treinta y cinco años, venía de una familia acomodada, había vivido fuera de España, vestía bien y conocía los locales de moda.
 
-Entre el **19 y el 20 de julio** mató a **cuatro personas**.
+Entre el **19 y el 21 de julio** mató a **cuatro personas**.
 
-Lo detuvieron a los pocos días, lo juzgaron meses después y lo ejecutaron en 1959. La prensa de sucesos, con el semanario *El Caso* a la cabeza, lo convirtió en el «señorito» que lo tenía todo y acabó en el patíbulo.
+Lo detuvieron al día siguiente, lo juzgaron a principios de 1959 y lo ejecutaron en julio de ese año. La prensa de sucesos, con el semanario *El Caso* a la cabeza, lo convirtió en el «señorito» que lo tenía todo y acabó en el patíbulo.
 
 ## Un hombre de buena familia
 
@@ -34,11 +34,11 @@ El dinero, a finales de los cincuenta, ya no le llegaba. Según las crónicas de
 :::ficha Ficha del caso
 Autor: José María Jarabo Pérez-Morris
 Nacimiento: 1923, Madrid
-Fecha de los crímenes: 19 y 20 de julio de 1958
-Víctimas: Cuatro personas
+Fecha de los crímenes: 19 y 21 de julio de 1958
+Víctimas: Emilio Fernández, Amparo Alonso, Paulina Ramos y Félix López Robledo
 Lugar: Madrid (vivienda de la calle Lope de Rueda y negocio de compraventa)
 Móvil: Recuperar una joya empeñada y obtener dinero, según la sentencia
-Condena: Pena de muerte
+Condena: Cuatro penas de muerte, una por asesinato
 Ejecución: 4 de julio de 1959, prisión de Carabanchel
 :::
 
@@ -46,7 +46,7 @@ Ejecución: 4 de julio de 1959, prisión de Carabanchel
 
 Todo empezó con **una joya**. Pertenecía a una mujer con la que Jarabo mantenía una relación sentimental, y él la había empeñado en un negocio de compraventa madrileño. Según la sentencia, Jarabo quería recuperarla y, sin dinero para hacerlo, acudió al domicilio de uno de los dueños del negocio, en la **calle Lope de Rueda**, en el barrio de Retiro.
 
-Allí mató al propietario y a las dos mujeres que estaban en la vivienda o llegaron después: su esposa y la empleada doméstica. Poco más tarde mató también al **socio del negocio**.
+Allí, el sábado 19 de julio, mató al propietario, **Emilio Fernández**, a su esposa, **Amparo Alonso**, que estaba embarazada, y a la empleada doméstica, **Paulina Ramos**. El lunes 21 mató en la tienda al **socio del negocio**, **Félix López Robledo**.
 
 Cuatro vidas por una joya y algo de dinero. Es difícil encontrar un móvil más desproporcionado, y quizá por eso el caso impresionó tanto.
 
@@ -56,11 +56,11 @@ Cuatro vidas por una joya y algo de dinero. Es difícil encontrar un móvil más
 
 La policía empezó por lo obvio: el negocio de compraventa y sus clientes. Según la reconstrucción periodística del caso, una de las pistas decisivas fue mucho más prosaica: **ropa que Jarabo había dejado en una tintorería**, con unas manchas que llamaron la atención de los empleados cuando la noticia se difundió.
 
-Con esa pista y su relación con el negocio, lo localizaron y lo detuvieron a los pocos días. Terminó reconociendo los hechos.
+Con esa pista y su relación con el negocio, lo detuvieron el martes **22 de julio**, cuando fue a recoger el traje. Terminó reconociendo los hechos.
 
 ## Un juicio con toda España pendiente
 
-El proceso se celebró a finales de **1958**. La prensa, censurada en lo político pero con bastante margen en los sucesos, llenó páginas con la figura del acusado y, según las crónicas, con su elegancia y su actitud en la sala.
+El juicio empezó el **29 de enero de 1959** en la Audiencia Provincial de Madrid. La prensa, censurada en lo político pero con bastante margen en los sucesos, llenó páginas con la figura del acusado y, según las crónicas, con su elegancia y su actitud en la sala.
 
 ### La defensa: ¿un hombre enfermo?
 
@@ -68,15 +68,16 @@ La defensa intentó demostrar que Jarabo no era plenamente responsable de sus ac
 
 ### La sentencia
 
-Fue condenado a **muerte**. En aquellos años la pena capital seguía vigente en España para los delitos más graves y se aplicaba con el garrote vil.
+El **10 de febrero de 1959** el tribunal le impuso **cuatro penas de muerte**, una por cada asesinato, y el Supremo las confirmó en mayo. En aquellos años la pena capital seguía vigente en España para los delitos más graves y se aplicaba con el garrote vil.
 
 :::cronologia
-- 1923 | Nace José María Jarabo en Madrid, en una familia acomodada.
+- 28 abr 1923 | Nace José María Jarabo en Madrid, en una familia acomodada.
 - Años 50 | Vida de lujo, juego y deudas; empeña objetos de valor para conseguir dinero.
 - 19 jul 1958 | Asesinatos en la vivienda de la calle Lope de Rueda.
-- 20 jul 1958 | Asesinato del socio del negocio de compraventa.
-- Jul 1958 | Detención de Jarabo, al que delata, entre otras pistas, la ropa dejada en una tintorería.
-- Finales de 1958 | Juicio y condena a muerte; se rechaza la eximente de trastorno mental.
+- 21 jul 1958 | Asesinato del socio del negocio de compraventa.
+- 22 jul 1958 | Detención de Jarabo, al que delata, entre otras pistas, la ropa dejada en una tintorería.
+- 29 ene-10 feb 1959 | Juicio y cuatro penas de muerte; se rechaza la eximente de trastorno mental.
+- May 1959 | El Tribunal Supremo confirma la sentencia.
 - 4 jul 1959 | Ejecución en la prisión de Carabanchel.
 :::
 
@@ -92,7 +93,7 @@ En la España de los cincuenta el crimen tenía cara de pobre. Jarabo rompía es
 
 También es un buen ejemplo de lo que fue la crónica negra bajo la dictadura. Publicaciones como ***El Caso***, fundado en 1952, contaban crímenes «comunes» con una libertad que la información política no tenía. Los sucesos se convirtieron en una válvula de escape y en un fenómeno de masas.
 
-Y deja una pregunta que sigue viva: ¿hasta qué punto el consumo de sustancias reduce la responsabilidad de quien mata? El tribunal de 1958 lo tuvo claro. El Código Penal actual contempla atenuantes y eximentes relacionadas con las adicciones, y probablemente el debate jurídico de hoy sería bastante más fino que entonces.
+Y deja una pregunta que sigue viva: ¿hasta qué punto el consumo de sustancias reduce la responsabilidad de quien mata? El tribunal de 1959 lo tuvo claro. El Código Penal actual contempla atenuantes y eximentes relacionadas con las adicciones, y probablemente el debate jurídico de hoy sería bastante más fino que entonces.
 
 :::nota Sobre las fuentes
 Buena parte de lo que se sabe del caso procede de la prensa de la época, sometida a censura, y de reconstrucciones periodísticas posteriores. Algunos detalles —como el orden exacto de los hechos o las circunstancias de la detención— varían según la fuente. En este artículo recogemos los datos en los que coinciden las fuentes más fiables.
@@ -100,14 +101,14 @@ Buena parte de lo que se sabe del caso procede de la prensa de la época, someti
 
 ## Las cuatro personas que faltan en el relato
 
-Más de sesenta años después, el caso lleva el apellido del asesino. Los periódicos de 1958 se fascinaron con el «playboy» y dejaron en segundo plano a un comerciante, su esposa, su socio y una trabajadora doméstica que no tenían nada que ver con sus deudas ni con sus excesos. Si algo hay que corregir en cómo se ha contado esta historia, es eso.
+Más de sesenta años después, el caso lleva el apellido del asesino. Los periódicos de 1958 se fascinaron con el «playboy» y dejaron en segundo plano a Emilio Fernández, Amparo Alonso, Paulina Ramos y Félix López Robledo, que no tenían nada que ver con sus deudas ni con sus excesos. Si algo hay que corregir en cómo se ha contado esta historia, es eso.
 
 ![Ficha del caso Jarabo con autor, nacimiento, fecha de los crímenes, víctimas, lugar, móvil, condena y ejecución](ficha "La ficha del caso en formato tarjeta, pensada para guardar o compartir.")
 
 ## Preguntas frecuentes
 
 ### ¿Cuántas personas mató José María Jarabo?
-Cuatro: el dueño de un negocio de compraventa, su esposa, su empleada doméstica y su socio. Los crímenes se cometieron entre el 19 y el 20 de julio de 1958 en Madrid.
+Cuatro: el dueño de un negocio de compraventa, su esposa, su empleada doméstica y su socio. Los crímenes se cometieron los días 19 y 21 de julio de 1958 en Madrid.
 
 ### ¿Por qué se le recuerda como «el playboy»?
 Porque procedía de una familia acomodada, había vivido en el extranjero y llevaba una vida de lujos y vida nocturna que contrastaba con el estereotipo del criminal de la época. La prensa explotó esa imagen.
@@ -124,9 +125,14 @@ La antigua prisión dejó de funcionar en 1998 y fue demolida en 2008. En su lug
 ### ¿Qué papel tuvo la prensa de sucesos?
 Un papel enorme. Semanarios como *El Caso* y los diarios generalistas siguieron la investigación y el juicio. En una España con la información política muy controlada, los sucesos eran uno de los pocos espacios con cierta libertad informativa, y el perfil social del acusado los hacía especialmente atractivos para los lectores.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior fechaba el último asesinato el 20 de julio y el juicio a finales de 1958. El socio del negocio murió el lunes 21 de julio y el juicio se celebró entre el 29 de enero y el 10 de febrero de 1959. También se han añadido los nombres de las cuatro víctimas, que no aparecían.
+:::
+
 :::fuentes
-- Hemeroteca de *ABC*: crónicas de julio de 1958 a julio de 1959. [abc.es/archivo](https://www.abc.es/archivo/)
-- Hemeroteca de *La Vanguardia*: información de agencia sobre la detención, el juicio y la ejecución. [hemeroteca.lavanguardia.com](https://hemeroteca.lavanguardia.com)
+- «Cobertura de *El Caso* al proceso judicial El Jarabo, el primer juicio mediático del siglo XX en España». Artículo académico en Redalyc. [redalyc.org](https://www.redalyc.org/journal/5698/569886078010/html/)
+- *Madridiario*: «De dandi a asesino en serie por el anillo de su amante». [madridiario.es](https://www.madridiario.es/464907/condenado-a-cuatro-penas-de-muerte-jarabo-el-dandi-asesino)
+- Criminalia: ficha y documentación sobre José María Jarabo. [criminalia.es](https://criminalia.es/asesino/jose-maria-jarabo/)
 - Constitución Española de 1978, artículo 15 (abolición de la pena de muerte, salvo lo que dispusieran las leyes militares para tiempos de guerra; suprimida también en ese ámbito en 1995). [boe.es](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229)
 - «José María Jarabo», Wikipedia en español (punto de partida contrastado con las fuentes anteriores). [es.wikipedia.org](https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Jarabo)
 :::

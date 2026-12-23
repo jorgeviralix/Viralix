@@ -11,7 +11,7 @@ anio: 1970
 lugar: Bergen, Noruega
 estado: Sin identificar
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: mujer de Isdal, Isdal Woman, Isdalen, Bergen 1970, Noruega, Guerra Fría, identidades falsas, isótopos, NRK, Death in Ice Valley, persona sin identificar
 alt_portada: Ilustración editorial con el mapa del sur de Noruega y un marcador sobre Bergen junto al año 1970
 pie_portada: Bergen, en la costa occidental de Noruega, rodeada de montañas y valles.
@@ -44,7 +44,7 @@ Identidad: Desconocida
 Lugar: Isdalen, Bergen (Noruega)
 Hallazgo: 29 de noviembre de 1970
 Causa de la muerte: Intoxicación por monóxido de carbono y barbitúricos
-Edad estimada: Entre 30 y 45 años en 1970; nacida hacia 1930
+Edad estimada: Entre 36 y 44 años en 1970; nacida hacia 1930
 Identidades usadas: Al menos ocho nombres falsos
 Conclusión policial: Probable suicidio (1970)
 Estado: Sin identificar; caso revisado desde 2016
@@ -60,7 +60,7 @@ Las prendas no tenían **etiquetas**: las habían cortado. Las marcas de los fra
 
 ### La autopsia
 
-El examen forense determinó que la mujer había muerto por la combinación de **monóxido de carbono**, procedente del fuego, y una dosis elevada de **barbitúricos**. Había tomado varias decenas de comprimidos de un somnífero.
+El examen forense determinó que la mujer había muerto por la combinación de **monóxido de carbono**, procedente del fuego, y una dosis elevada de **barbitúricos**. Había tomado más de cuarenta comprimidos de un somnífero, según el cálculo más bajo. Junto al cuerpo quedaban otros doce.
 
 Tenía hollín en las vías respiratorias: estaba viva cuando empezó el incendio. Presentaba también un hematoma en el cuello, que podía deberse a un golpe o a una caída.
 
@@ -145,7 +145,7 @@ El avance más llamativo vino de la geoquímica. El esmalte de los dientes se fo
 
 El análisis, hecho público en **2017**, concluyó que la mujer había pasado sus primeros años en el este o el centro de Europa, con mucha probabilidad en la zona de **Núremberg**, en el sur de Alemania, y que durante la niñez se trasladó hacia el oeste, a la frontera franco-alemana o a Francia.
 
-El estudio de los dientes permitió también afinar la edad: habría nacido en torno a **1930**. Tenía, por tanto, unos cuarenta años.
+El estudio de los dientes permitió también afinar la edad: habría nacido en torno a **1930**. Tenía, por tanto, entre 36 y 44 años.
 
 Una niña nacida en Alemania hacia 1930 que se desplaza hacia Francia antes o durante la guerra. No es un nombre, pero es por primera vez una biografía posible.
 
@@ -197,10 +197,15 @@ Que nació hacia 1930, que pasó su primera infancia en el sur de Alemania, prob
 
 ![Ficha del caso de la mujer de Isdal con lugar, hallazgo, causa de la muerte, edad estimada e identidades usadas](ficha "La ficha del caso.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+Se han ajustado la edad estimada y la cantidad de somníferos a las fuentes consultadas, y se han sustituido los enlaces generales por los artículos concretos.
+:::
+
 :::fuentes
-- NRK (radiotelevisión pública de Noruega): investigación *Isdalskvinnen* (2016-2019). [nrk.no](https://www.nrk.no/)
+- NRK (radiotelevisión pública de Noruega): «Do you remember this woman?». [nrk.no](https://www.nrk.no/dokumentar/do-you-remember-this-woman_-1.13215629)
+- *The Local* (Noruega): el llamamiento internacional de 2017. [thelocal.no](https://www.thelocal.no/20170515/norway-makes-international-appeal-to-solve-46-year-old-mystery)
+- *The Norwegian American*: los análisis de los dientes. [norwegianamerican.com](https://www.norwegianamerican.com/bergens-cold-case-isdal-woman/)
+- *Mental Floss*: las pruebas nuevas del caso. [mentalfloss.com](https://www.mentalfloss.com/crime/new-evidence-emerges-isdal-woman-case-norways-most-famous-unsolved-murder-mystery)
 - BBC World Service y NRK: pódcast *Death in Ice Valley* (2018). [bbc.co.uk](https://www.bbc.co.uk/programmes/p060ms2h)
-- BBC News: reportajes sobre los análisis de isótopos y el perfil genético. [bbc.com/news](https://www.bbc.com/news)
-- Interpol: avisos sobre personas fallecidas sin identificar. [interpol.int](https://www.interpol.int/es/Como-trabajamos/Notificaciones)
-- Kripos (Policía Nacional de Investigación Criminal de Noruega). [politiet.no](https://www.politiet.no/)
+- Wikipedia: Isdal Woman. [en.wikipedia.org](https://en.wikipedia.org/wiki/Isdal_Woman)
 :::

@@ -11,7 +11,7 @@ anio: 1991-1992
 lugar: Quito, Ecuador
 estado: Medida cumplida; fallecido en 1996
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: Juan Fernando Hermosa, Niño del Terror, Banda del Terror, Quito 1992, taxistas, justicia juvenil, menores infractores, Ecuador, Sucumbíos, crímenes de odio
 alt_portada: Ilustración editorial con el mapa de Ecuador y un marcador sobre Quito junto a los años 1991-1992
 pie_portada: Quito, capital de Ecuador, escenario de los crímenes entre noviembre de 1991 y enero de 1992.
@@ -33,7 +33,7 @@ Se llamaba **Juan Fernando Hermosa** y le faltaban semanas para cumplir 16 años
 
 Ecuador atravesaba a comienzos de los noventa una crisis económica profunda. Quito crecía deprisa y de forma desigual, con barrios enteros de familias llegadas del campo y una juventud sin demasiadas salidas.
 
-Hermosa había nacido el **28 de febrero de 1976** en la provincia costera de Los Ríos. Fue **adoptado** de pequeño por un matrimonio que lo crio en la capital. No constan carencias materiales graves en su infancia: sus padres adoptivos tenían una posición modesta pero estable.
+Hermosa había nacido el **28 de febrero de 1976** en la provincia costera de Los Ríos, según la versión más extendida; otras fuentes dan 1975 o la provincia de Sucumbíos. Fue **adoptado** de pequeño por un matrimonio que lo crio en la capital. No constan carencias materiales graves en su infancia: sus padres adoptivos tenían una posición modesta pero estable.
 
 En la adolescencia dejó los estudios y empezó a frecuentar bares, billares y discotecas del norte de la ciudad. Allí se convirtió en el centro de un grupo de una decena de chicos de su edad. Todos lo describieron después como el líder indiscutible.
 
@@ -50,7 +50,7 @@ Medida: 4 años de internamiento, el máximo para un menor
 Muerte: 28 de febrero de 1996, en Sucumbíos; sin esclarecer
 :::
 
-## Los hechos: cuatro meses
+## Los hechos: menos de dos meses
 
 ### El primer crimen
 
@@ -64,7 +64,7 @@ En las semanas posteriores, la banda repitió el esquema una y otra vez. Buena p
 
 El otro gran grupo fueron **hombres homosexuales**. Según la investigación, miembros de la banda entablaban contacto con ellos, lograban que los llevaran a su domicilio y allí los mataban y les robaban.
 
-El recuento más repetido atribuye a la banda **22 muertes** en unos cuatro meses: ocho taxistas, once hombres homosexuales y otras tres personas, entre ellas un camionero. Otras fuentes hablan de una veintena. La imprecisión es en sí misma reveladora: nadie llevó la cuenta con cuidado.
+El recuento más repetido atribuye a la banda **22 muertes** en menos de dos meses: ocho taxistas, once hombres homosexuales y otras tres personas, entre ellas un camionero. Otras fuentes hablan de una veintena. La imprecisión es en sí misma reveladora: nadie llevó la cuenta con cuidado.
 
 En casi todos los casos se usó la misma arma, una pistola de 9 milímetros. Ese dato permitió a la policía entender que no eran asaltos aislados.
 
@@ -78,7 +78,7 @@ La pista decisiva llegó por un delito menor. La policía detuvo a un joven dura
 
 ### La madrugada de la detención
 
-El operativo se montó de madrugada en la casa familiar. Las fuentes difieren sobre la fecha exacta, entre el 9 y el 16 de enero de 1992, y también sobre el desarrollo.
+El operativo se montó de madrugada en la casa familiar. La mayoría de las fuentes lo sitúa en el **9 de enero de 1992**; alguna da el 16.
 
 Lo que no se discute es el resultado. Hubo un **intercambio de disparos**. La madre adoptiva de Hermosa, **Zoila Amada Suárez**, murió alcanzada por las balas policiales. Él fue capturado cuando intentaba escapar.
 
@@ -98,7 +98,7 @@ Ecuador entero dio por hecho que pasaría el resto de su vida entre rejas. No er
 
 Hermosa era menor. La ley ecuatoriana de la época establecía para un adolescente infractor, fuera cual fuera el delito y el número de víctimas, una medida máxima de **cuatro años de internamiento** en un centro de menores.
 
-Fue enviado a un centro de rehabilitación de Quito. No se trataba de una prisión. Meses después protagonizó una **fuga** junto a otros internos, en la que murió un policía. Huyó a Colombia, fue localizado allí y devuelto a Ecuador para terminar la medida.
+Fue enviado a un centro de rehabilitación de Quito. No se trataba de una prisión. El **17 de junio de 1993** protagonizó una **fuga** junto a otros internos, en la que murió un policía. Huyó a Colombia, fue localizado allí y devuelto a Ecuador para terminar la medida.
 
 A comienzos de **1996**, cumplidos los cuatro años, quedó en libertad. Tenía 19 años.
 
@@ -122,9 +122,9 @@ Nunca se identificó a los autores. Se habló de venganza de familiares de las v
 - 28 feb 1976 | Nace en la provincia de Los Ríos. Es adoptado y crece en Quito.
 - 22 nov 1991 | Primer crimen atribuido a la banda: un taxista, a la salida de una discoteca.
 - Nov 1991 – ene 1992 | Una veintena de asesinatos de taxistas y hombres homosexuales en Quito.
-- Ene 1992 | La policía asalta la casa familiar. Muere su madre adoptiva. Hermosa es detenido con 15 años.
+- 9 ene 1992 | La policía asalta la casa familiar. Muere su madre adoptiva. Hermosa es detenido con 15 años.
 - 1992 | Se le impone la medida máxima para un menor: cuatro años de internamiento.
-- 1993 | Se fuga del centro; en la evasión muere un policía. Es capturado en Colombia.
+- 17 jun 1993 | Se fuga del centro; en la evasión muere un policía. Es capturado en Colombia.
 - Inicios de 1996 | Queda en libertad tras cumplir la medida.
 - 28 feb 1996 | Aparece muerto junto al río Aguarico, en Sucumbíos.
 :::
@@ -177,7 +177,13 @@ Sí. Ecuador reformó su legislación de menores y hoy contempla internamientos 
 
 ![Ficha del caso de Juan Fernando Hermosa con lugar, periodo, víctimas atribuidas, detención, medida y muerte](ficha "La ficha del caso.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior hablaba de «cuatro meses» de crímenes, pero entre el primer asesinato y la detención pasaron menos de dos. También se ha precisado la fecha de la detención y la de la fuga.
+:::
+
 :::fuentes
+- *Infobae*: «La historia de Juan Fernando Hermosa, el “Niño del terror”» (2021). [infobae.com](https://www.infobae.com/america/america-latina/2021/06/27/la-historia-de-juan-fernando-hermosa-el-nino-del-terror-que-mataba-taxistas-y-homosexuales-en-ecuador/)
+- *Criminalia*: «Juan Fernando Hermosa», con prensa ecuatoriana de la época. [criminalia.es](https://criminalia.es/asesino/juan-fernando-hermosa/)
 - *Extra* (Ecuador): «¿Quién era el "Niño del Terror"? La historia de Juan Fernando Hermosa». [extra.ec](https://www.extra.ec/noticia/actualidad/quien-era-el-nino-del-terror-la-historia-de-juan-fernando-hermosa-136188.html)
 - *El Telégrafo* (Ecuador): «El "Niño del terror" mataba a balazos». [eltelegrafo.com.ec](https://www.eltelegrafo.com.ec/noticias/judicial/1/el-nino-del-terror-mataba-a-balazos-video)
 - *El Tiempo* (Colombia): reconstrucción de su fuga y captura en Colombia. [eltiempo.com](https://www.eltiempo.com/mundo/latinoamerica/juan-hermosa-nino-del-terror-asesino-serial-que-se-escondio-en-colombia-684014)

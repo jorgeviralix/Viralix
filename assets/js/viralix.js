@@ -97,6 +97,37 @@
     });
   });
 
+  /* ---- Escuchar el artículo con la voz del navegador (párrafo a párrafo, con pausa) ---- */
+  var escuchar = document.querySelector('[data-escuchar]');
+  if (escuchar && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window) {
+    var voz = window.speechSynthesis, estadoVoz = 'parado', rotulo = escuchar.querySelector('span');
+    var ponVoz = function (e) {
+      estadoVoz = e;
+      rotulo.textContent = e === 'leyendo' ? 'Pausar lectura' : e === 'pausa' ? 'Seguir escuchando' : 'Escuchar artículo';
+      escuchar.classList.toggle('is-active', e === 'leyendo');
+    };
+    escuchar.hidden = false;
+    escuchar.addEventListener('click', function () {
+      if (estadoVoz === 'leyendo') { voz.pause(); ponVoz('pausa'); return; }
+      if (estadoVoz === 'pausa') { voz.resume(); ponVoz('leyendo'); return; }
+      var fuera = '.libro,.cafe,.share,.relacionados,.author-box,.fuentes,.ad-slot,.updated,figure';
+      var textos = [document.querySelector('.article-hero h1'), document.querySelector('.article-dek')]
+        .concat(Array.prototype.slice.call(document.querySelectorAll('.prose h2, .prose h3, .prose p, .prose li')))
+        .filter(function (n) { return n && !n.closest(fuera) && n.textContent.trim().length > 1 && !(n.tagName === 'LI' && n.querySelector('p')); })
+        .map(function (n) { return n.textContent.replace(/\s+/g, ' ').trim(); });
+      var esp = voz.getVoices().filter(function (v) { return /^es/i.test(v.lang); });
+      var mejor = esp.filter(function (v) { return /^es[-_]ES/i.test(v.lang); })[0] || esp[0];
+      voz.cancel();
+      textos.forEach(function (t, i) {
+        var u = new SpeechSynthesisUtterance(t); u.lang = 'es-ES'; u.rate = 0.97; if (mejor) u.voice = mejor;
+        if (i === textos.length - 1) u.onend = function () { ponVoz('parado'); };
+        voz.speak(u);
+      });
+      ponVoz('leyendo');
+    });
+    window.addEventListener('pagehide', function () { voz.cancel(); });
+  }
+
   /* ---- Formulario de contacto: compone un correo (no envía datos a terceros) ---- */
   var form = document.getElementById('contact-form');
   if (form) {

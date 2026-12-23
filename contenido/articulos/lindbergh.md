@@ -11,7 +11,7 @@ anio: 1932
 lugar: Hopewell, Nueva Jersey (EE. UU.)
 estado: Resuelto con dudas
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: secuestro Lindbergh, Charles Lindbergh, Bruno Richard Hauptmann, Hopewell, Flemington, juicio del siglo, Ley Lindbergh, certificados de oro, John Condon
 alt_portada: Ilustración editorial con el mapa de Nueva Jersey y Nueva York y un marcador cerca de Hopewell, junto al año 1932
 pie_portada: La casa de los Lindbergh, conocida como Highfields, estaba en una zona rural de Nueva Jersey cerca de Hopewell.
@@ -21,7 +21,7 @@ nota_autor: El caso Lindbergh me deja una incomodidad que no consigo resolver: c
 ---
 Cinco años antes, **Charles Lindbergh** había cruzado el Atlántico en solitario y sin escalas, de Nueva York a París. En 1932 era probablemente el hombre más admirado del planeta, y por eso vivía con su esposa, la escritora **Anne Morrow Lindbergh**, y su primer hijo en una casa aislada de Nueva Jersey, lejos de los fotógrafos.
 
-No sirvió de nada. La noche del **1 de marzo de 1932**, el pequeño **Charles Augustus Lindbergh Jr.**, de 20 meses, desapareció de su habitación. Bajo la ventana había una escalera de madera rota; en el alféizar, una nota pidiendo un rescate. La prensa no tardó en bautizarlo como **«el crimen del siglo»**.
+No sirvió de nada. La noche del **1 de marzo de 1932**, el pequeño **Charles Augustus Lindbergh Jr.**, de 20 meses, desapareció de su habitación. En el alféizar había una nota pidiendo un rescate; en el exterior, no lejos de la casa, una escalera de madera rota. La prensa no tardó en bautizarlo como **«el crimen del siglo»**.
 
 ## La noche del secuestro
 
@@ -76,9 +76,10 @@ Otra prueba central fue la **escalera** abandonada en Highfields. El experto en 
 - Sep 1934 | Un certificado de oro lleva a la detención de Bruno Richard Hauptmann.
 - Ene-feb 1935 | Juicio en Flemington: culpable y condenado a muerte.
 - 3 abr 1936 | Hauptmann es ejecutado en la prisión estatal de Trenton.
+- Abr 2025 | Tres investigadores demandan a Nueva Jersey para que se analice el ADN de las cartas.
 :::
 
-![Infografía con la cronología del caso Lindbergh entre 1932 y 1936](cronologia "Del secuestro a la ejecución pasaron cuatro años.")
+![Infografía con la cronología del caso Lindbergh entre 1932 y 2025](cronologia "Del secuestro a la ejecución pasaron cuatro años.")
 
 ## El «juicio del siglo»
 
@@ -96,6 +97,8 @@ Casi un siglo después, la sentencia sigue teniendo detractores. Sus argumentos:
 - La posibilidad de que Hauptmann no actuara solo, ya que el secuestro parecía requerir conocimiento de la casa y de las rutinas familiares.
 
 Los que la defienden tienen un argumento difícil de esquivar: **el dinero del rescate estaba en su garaje**. A eso suman la escalera y la caligrafía, que según los peritos coincidía con la de las notas. Mi impresión, después de leer a unos y a otros, es que la culpabilidad de Hauptmann en alguna parte del crimen es muy probable, y que lo que de verdad sigue abierto es si actuó solo. Su viuda, **Anna Hauptmann**, pasó décadas intentando limpiar su nombre, sin éxito judicial.
+
+La discusión sigue viva. En abril de **2025**, tres investigadores demandaron al estado de Nueva Jersey para que permita analizar el **ADN** de los sobres de las cartas de rescate. No nos consta que haya una resolución.
 
 :::nota Lo que cambió el caso
 Además de la «Ley Lindbergh», el caso dio protagonismo a peritos como los de caligrafía o el de maderas, y puso sobre la mesa la necesidad de coordinar a las agencias estatales y federales en este tipo de delitos.
@@ -123,7 +126,13 @@ Gracias a los **certificados de oro** del rescate, cuyos números de serie se ha
 ### ¿Por qué hay dudas sobre la sentencia?
 Por la contaminación de la escena, la presión mediática sobre el juicio, las críticas a algunas pruebas periciales y la sospecha de que el secuestrador pudo contar con ayuda. Quienes defienden el veredicto recuerdan que el dinero del rescate estaba en su garaje.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+Se ha corregido el lugar donde apareció la escalera (en el exterior, a cierta distancia de la casa, no bajo la ventana) y se ha añadido la demanda presentada en 2025 para analizar el ADN de las cartas de rescate.
+:::
+
 :::fuentes
+- *The Jersey Vindicator*: «Researchers sue New Jersey over access to Lindbergh kidnapping records» (28-4-2025). [jerseyvindicator.org](https://jerseyvindicator.org/2025/04/28/researchers-sue-new-jersey-over-access-to-lindbergh-kidnapping-records/)
+- KCUR: «KU professor wants Charles Lindbergh Jr. kidnapping evidence released for DNA testing» (19-6-2025). [kcur.org](https://www.kcur.org/2025-06-19/ku-professor-joins-lawsuit-over-lindbergh-baby-case)
 - FBI. «Lindbergh Kidnapping», serie *Famous Cases & Criminals*. [fbi.gov/history/famous-cases](https://www.fbi.gov/history/famous-cases/lindbergh-kidnapping)
 - New Jersey State Police Museum: archivo y colección del caso Lindbergh. [njspmuseum.org](https://www.njspmuseum.org)
 - *State v. Hauptmann*, 115 N.J.L. 412 (Tribunal de Errores y Apelaciones de Nueva Jersey, 1935).
