@@ -11,7 +11,7 @@ anio: 1997
 lugar: Cornellà de Llobregat, Barcelona
 estado: Sin resolver
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: Cristina Bergua, desaparición Cornellà, Juan Bergua, Luisa Vera, Inter-SOS, 9 de marzo, personas desaparecidas, vertedero del Garraf, declaración de fallecimiento, prescripción
 alt_portada: Ilustración editorial con el mapa del área de Barcelona y un marcador sobre Cornellà de Llobregat junto al año 1997
 pie_portada: Cornellà de Llobregat, en el Baix Llobregat, pegada a Barcelona.
@@ -78,19 +78,19 @@ La Policía Nacional se centró pronto en la pareja de Cristina. Era la última 
 
 Fue interrogado en varias ocasiones y su entorno, investigado. **Nunca se formuló acusación contra él.** Siempre negó tener relación con la desaparición y, a ojos de la ley, es inocente. Por esa razón VIRALIX no publica su nombre completo.
 
-Durante un tiempo incluso participó en las búsquedas junto a la familia. Después se distanció y se marchó de la ciudad.
+La familia ha contado que nunca les ayudó a buscarla. Su padre decía en 2026 que no ha llegado a hablar con él.
 
 ### El anónimo
 
-Semanas después llegó una **carta anónima**. Su autor aseguraba que el cuerpo de Cristina había sido arrojado a un contenedor y que había terminado en el vertedero del Garraf, el gran depósito de residuos del área metropolitana, entre Gavà y Begues.
+En **1998**, casi un año después, la investigación siguió la pista de una **carta anónima**. Su autor aseguraba que el cuerpo de Cristina había sido arrojado a un contenedor y que había terminado en el vertedero del Garraf, el gran depósito de residuos del área metropolitana, entre Gavà y Begues.
 
-La policía organizó una búsqueda sin precedentes: durante semanas se removieron toneladas de basura. No se encontró nada.
+La policía organizó una búsqueda sin precedentes: durante unos treinta días se removieron toneladas de basura. No se encontró nada.
 
-Con los años se supo un detalle amargo. Según publicó la prensa, la zona que se excavó no era la que correspondía a los residuos de aquellas fechas, por un error en la información que facilitaron los responsables del vertedero. Cuando se advirtió, el volumen acumulado hacía ya inviable repetir el trabajo.
+Con los años se supo un detalle amargo. Según se ha publicado, el registro no llegó a alcanzar el tramo donde estaban las basuras de la semana de la desaparición.
 
 ### Un expediente que se enfría
 
-Sin cuerpo, sin escenario, sin testigos y sin confesión, la investigación fue quedándose sin recorrido. El caso pasó de unas manos a otras a medida que cambiaba el mapa policial de Cataluña, se revisó en varias ocasiones y nunca llegó a un juzgado con un acusado.
+Sin cuerpo, sin escenario, sin testigos y sin confesión, la investigación fue quedándose sin recorrido. El caso pasó de unas manos a otras a medida que cambiaba el mapa policial de Cataluña, se reabrió en 2007 a petición de la familia y nunca llegó a un juzgado con un acusado. En marzo de 2026 los Mossos d'Esquadra lo mantenían abierto, pendientes de cualquier coincidencia en las bases de datos de ADN.
 
 ![Diagrama que compara cómo se denunciaba y se buscaba a una persona desaparecida en 1997 y cómo se hace hoy](diagrama "Buena parte de los cambios de la columna «Hoy» se deben a la presión de las familias de desaparecidos.")
 
@@ -108,8 +108,9 @@ Para unos padres, firmar esa solicitud equivale a escribir que su hija ha muerto
 - 9 mar 1997 | Cristina sale de casa en Cornellà. Debe volver a las diez de la noche.
 - 9 mar 1997 | Su pareja declara haberla acompañado parte del camino de vuelta.
 - Mar 1997 | La familia denuncia y empapela la ciudad con carteles.
-- 1997 | Una carta anónima señala el vertedero del Garraf. La búsqueda dura semanas y no da resultado.
+- 1998 | Una carta anónima lleva a buscar en el vertedero del Garraf durante unos treinta días, sin resultado.
 - 1998 | Los Bergua impulsan, con otras familias, la asociación Inter-SOS.
+- 2007 | El caso se reabre a petición de la familia.
 - 2010 | El Congreso declara el 9 de marzo Día de las personas desaparecidas sin causa aparente.
 - Mar 2017 | Se cumplen veinte años: el posible delito alcanza el plazo de prescripción.
 - 2017 | El BOE publica el edicto del expediente de declaración de fallecimiento.
@@ -122,6 +123,8 @@ Para unos padres, firmar esa solicitud equivale a escribir que su hija ha muerto
 Lo que distingue este caso es lo que sus padres hicieron con él.
 
 En 1998, Juan Bergua y Luisa Vera fundaron con otras familias **Inter-SOS**, la Asociación de Familiares de Personas Desaparecidas sin Causa Aparente. Hasta entonces, cada familia afrontaba sola la burocracia, el silencio policial y el paso de los meses. La asociación les dio una voz común.
+
+La asociación cerró su etapa en **2024** y se integró en otra entidad, según contó la familia.
 
 Sus reivindicaciones parecían elementales y no lo eran: que las denuncias se recogieran **de inmediato**, que existiera un registro único, que hubiera unidades especializadas, que las familias tuvieran un interlocutor y apoyo psicológico y jurídico.
 
@@ -139,7 +142,7 @@ La inmensa mayoría de las denuncias por desaparición se resuelven en pocos dí
 
 **¿Quién escribió el anónimo?** Quien lo hizo decía saber dónde estaba el cuerpo. Nunca fue identificado. Pudo ser alguien implicado, alguien que oyó algo o un simple desaprensivo.
 
-**¿Se buscó donde había que buscar?** El error en el vertedero es, probablemente, la oportunidad perdida más grave. Si el cuerpo estuvo allí, no hay forma de recuperarlo.
+**¿Se buscó donde había que buscar?** El registro incompleto del vertedero es, probablemente, la oportunidad perdida más grave. Si el cuerpo estuvo allí, no hay forma de recuperarlo.
 
 **¿Sirve de algo investigar un delito prescrito?** Penalmente, apenas. Para la familia, saber dónde está Cristina es un fin en sí mismo: el derecho a enterrarla no prescribe.
 
@@ -175,7 +178,15 @@ No. Es un mito. La denuncia debe presentarse cuanto antes ante la Policía Nacio
 
 ![Ficha del caso Cristina Bergua con lugar, fecha, investigación, búsquedas y estado](ficha "La ficha del caso. Cualquier información puede comunicarse a las fuerzas de seguridad.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior decía que la pareja de Cristina participó en las búsquedas junto a la familia. La familia sostiene lo contrario. También se ha corregido la fecha de la búsqueda en el vertedero, que fue en 1998.
+:::
+
 :::fuentes
+- *Telecinco*: entrevista con el padre de Cristina Bergua, 29 años después (2026). [telecinco.es](https://www.telecinco.es/noticias/testimonios/20260309/padre-cristina-bergua-menor-desaparecida-cornella-llobregat-barcelona-romper-novio_18_018561096.html)
+- *COPE*: «Cristina Bergua cumple 29 años desaparecida: la lucha de sus padres que cambió la ley en España» (2026). [cope.es](https://www.cope.es/programas/la-tarde/noticias/cristina-bergua-cumple-29-anos-desaparecida-lucha-padres-cambio-ley-espana-20260309_3322918.html)
+- *Criminalia*: «La desaparición de Cristina Bergua». [criminalia.es](https://criminalia.es/material/desaparicion-de-cristina-bergua-fotos)
+- *El Caso*: «La angustiosa búsqueda de Cristina Bergua revive 27 años después». [elcaso.elnacional.cat](https://elcaso.elnacional.cat/es/noticias/angustiosa-busqueda-cristina-bergua-27-anos-falsas-pistas-lucha-cambio-todo_1173266102.html)
 - *El Salto*: «Un cuarto de siglo sin "Pitu"». [elsaltodiario.com](https://www.elsaltodiario.com/violencia-machista/desaparicion-cristina-bergua-un-cuarto-de-siglo-sin-pitu)
 - *Público*: «Diez casos sin resolver que mantienen en jaque a la policía». [publico.es](https://www.publico.es/sociedad/diez-casos-resolver-mantienen-jaque.html)
 - *Boletín Oficial del Estado*, 11 de agosto de 2017: edicto del expediente de declaración de fallecimiento. [boe.es](https://www.boe.es/boe/dias/2017/08/11/pdfs/BOE-B-2017-48172.pdf)
