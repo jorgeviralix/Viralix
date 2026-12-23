@@ -42,8 +42,6 @@ legado: si
 <p>En enero de 2012, la Audiencia Provincial de Sevilla condenó a Miguel Carcaño a 20 años de prisión por asesinato. El Tribunal Supremo revisó el caso y añadió un año y tres meses.</p>
 <p>Junto a él fueron juzgados tres adultos acusados de ayudar a ocultar el crimen: su hermano, la novia de este y un amigo, Samuel Benítez. <strong>Los tres fueron absueltos.</strong> El Supremo ordenó dictar una nueva sentencia sobre Benítez, la Audiencia volvió a absolverlo y el propio Supremo confirmó después esa absolución.</p>
 <p>Un menor de edad, conocido como «el Cuco», fue juzgado aparte, en la jurisdicción de menores. Lo absolvieron del asesinato y de la violación y lo condenaron por encubrimiento.</p>
-<blockquote><p>"Mi hija no se merece estar tirada en cualquier sitio. Se merece descansar en paz."</p>
-<cite>Antonio del Castillo, padre de Marta — 2019</cite></blockquote>
 <h2>2026: ¿dónde está Marta?</h2>
 <p>Sus padres, Antonio del Castillo y Eva Casanueva, no han dejado de pedir que se la busque. En 2015, el padre confirmó que había llegado a ofrecer dinero a Carcaño a cambio de que dijera dónde está el cuerpo. En marzo de 2026 volvió a reclamar una nueva búsqueda.</p>
 <p>Hay una condena firme y un culpable. Falta lo que la familia pide desde el primer día.</p>
