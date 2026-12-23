@@ -610,7 +610,7 @@ def render_articulo(a, arts):
     pre_img = (f"/images/optimizadas/img-{slug}-800.webp 800w, /images/optimizadas/img-{slug}-1200.webp 1200w" if es_leg
                else f"/images/articulos/{slug}-portada.webp")
     cover_alt = a.get("alt_portada", f"Portada de VIRALIX: {a['titulo_corto']}")
-    minutos = max(4, math.ceil(a["_palabras"] / 220))
+    minutos = minutos_lectura(a)
     og_title = a.get("titulo_completo") or f'{a["titulo_seo"]} | VIRALIX'
     # <title>: Google corta hacia los 60-65 caracteres; la marca se añade solo si cabe
     base = a.get("titulo_busqueda") or a["titulo_seo"]
@@ -1018,7 +1018,11 @@ def render_timeline():
     (ROOT / "timeline.html").write_text(page, encoding="utf-8")
 
 
-def portada(arts):
+def minutos_lectura(a):
+    return max(4, math.ceil(a["_palabras"] / 220))
+
+
+def portada(arts, legado):
     """Rellena las secciones automáticas de index.html entre marcadores."""
     idx = ROOT / "index.html"
     s = idx.read_text(encoding="utf-8")
@@ -1047,7 +1051,7 @@ def portada(arts):
         <span class="vx-chip">{e(CATS[cat]['corto'])}</span>
         <h3 class="vx-card__title"><a href="articulo-{a['slug']}.html">{e(a['titulo_corto'])}</a></h3>
         <p class="vx-card__desc">{e(a['descripcion'])}</p>
-        <span class="vx-card__meta">{e(a['lugar'])} · {e(a['anio'])} · {max(4, math.ceil(a['_palabras'] / 220))} min</span>
+        <span class="vx-card__meta">{e(a['lugar'])} · {e(a['anio'])} · {minutos_lectura(a)} min</span>
       </div>
     </article>''' for a in grupo)
         secciones.append(f'''  <div id="{ancla}" class="section-header reveal" style="margin-top:80px">
@@ -1058,6 +1062,11 @@ def portada(arts):
   </div>''')
     bloque = "<!-- VX:NUEVOS:INICIO (generado por scripts/construir.py) -->\n" + "\n".join(secciones) + "\n  <!-- VX:NUEVOS:FIN -->"
     s = re.sub(r"<!-- VX:NUEVOS:INICIO.*?<!-- VX:NUEVOS:FIN -->", lambda m: bloque, s, flags=re.S)
+    # Las tarjetas de los artículos antiguos se editan a mano, salvo los minutos: salen del propio artículo.
+    for a in legado:
+        s, n = re.subn(rf"""(location\.href='articulo-{re.escape(a['slug'])}\.html'(?:(?!location\.href=).)*?class="hp-meta">(?:(?!</div>).)*?<span>)\d+(?= min)""",
+                       lambda m: f"{m.group(1)}{minutos_lectura(a)}", s, flags=re.S)
+        assert n, f"index.html: sin tarjeta con minutos para {a['slug']}"
     # Buscador y artículo aleatorio
     busc = ",\n".join(
         f'  {{ title: {json.dumps(a["titulo_corto"], ensure_ascii=False)}, url: "articulo-{a["slug"]}.html", cat: {json.dumps(CATS[a["categoria"]]["corto"], ensure_ascii=False)}, tags: {json.dumps((a.get("palabras_clave", "") + " " + a["lugar"] + " " + a["anio"]).lower(), ensure_ascii=False)} }}'
@@ -1110,7 +1119,7 @@ def main():
     render_timeline()
     sitemap(arts, paginas)
     feed(arts)
-    total = portada(arts)
+    total = portada(arts, legado)
     faltan = {a["slug"] for a in arts + legado if a["categoria"] == "es"} ^ {c["slug"] for c in casos_espana()}
     if faltan:
         print("AVISO: contenido/casos-espana.json (mapa y timeline) no coincide con los artículos de España:", ", ".join(sorted(faltan)))
