@@ -142,3 +142,10 @@ Sin contenido nuevo ni cambios de URL. Código de AdSense, enlaces de Amazon y t
 - **Accesibilidad**: contraste AA en modo claro y oscuro, foco visible, un `h1` por página, mapa y quiz utilizables con teclado.
 - **Escuchar artículo**: disponible en los 55, con pausa (`assets/js/viralix.js`).
 - **Eliminado**: `article-features.js`, `audio-reader.js` y 13 archivos de fuentes sin uso.
+
+## Contraste de artículos (22 y 23-dic-2026, rama `claude/gracious-fermi-e3haxn`)
+- **30 artículos contrastados**: los 23 antiguos y siete de noviembre (María Soledad Morales, Pedro Alonso López, Elisa Lam, mujer de Isdal, hombre de Somerton, Monstruo de Florencia y museo Gardner). Cada uno lleva sus fuentes y una nota de corrección fechada.
+- **Retirado**: citas sin fuente, porcentajes sin origen y detalles forenses que no aparecían en ninguna parte.
+- **Actualizado a diciembre de 2026**: El Niño, el brote de hantavirus del MV Hondius y el eclipse de agosto.
+- **Infografías de cronología**: muestran todos los hechos (antes se cortaban en ocho) y ya no enseñan asteriscos de formato.
+- **Plantilla**: los artículos revisados muestran «Actualizado el…» junto a la fecha de publicación.
