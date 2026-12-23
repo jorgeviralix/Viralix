@@ -11,7 +11,7 @@ anio: 1971
 lugar: Bélmez de la Moraleda, Jaén
 estado: Polémica abierta
 publicado: 2026-11-03
-actualizado: 2026-11-04
+actualizado: 2026-12-23
 palabras_clave: caras de Bélmez, Bélmez de la Moraleda, María Gómez Cámara, fenómeno paranormal, pareidolia, parapsicología, Jaén, escepticismo, pensamiento crítico
 alt_portada: Ilustración editorial con el mapa de la provincia de Jaén y un marcador sobre Bélmez de la Moraleda, junto al año 1971
 pie_portada: Bélmez de la Moraleda es un pequeño municipio de la sierra Mágina, en la provincia de Jaén.
@@ -58,10 +58,11 @@ Las caras atrajeron a investigadores de lo paranormal, entre ellos el parapsicó
 Ha habido varios intentos de analizar las manchas con métodos científicos desde los años setenta. Ninguno ha zanjado la cuestión:
 
 - Algunos **análisis químicos** detectaron en las manchas sustancias compatibles con pigmentos o con agentes oxidantes capaces de oscurecer el cemento, lo que apuntaría a una intervención humana.
+- Los trabajos firmados por un investigador del **CSIC** no llegaron a determinar cómo se formaron las manchas, y se ha criticado que no se sepa cómo se tomaron las muestras.
 - Otros estudios no fueron concluyentes o se realizaron sin condiciones de control suficientes como para descartar manipulaciones.
 - Los defensores del fenómeno citan experimentos en los que se sellaron zonas del suelo ante notario y, según su versión, aparecieron caras; los críticos responden que esos controles no fueron rigurosos.
 
-En **2004**, poco después de la muerte de María Gómez, aparecieron nuevas caras en otra vivienda vinculada a la familia. Una investigación periodística publicada entonces en el diario *El Mundo* apuntó a indicios de **montaje**, lo que reavivó la polémica con enorme intensidad.
+En **2004**, tras la muerte de María Gómez en febrero, aparecieron nuevas caras en **otra casa del pueblo**. En noviembre, el diario *El Mundo* publicó que eran un **montaje**, y varios medios señalaron al ayuntamiento, que no había conseguido comprar la casa original. El grupo que las estudió, dirigido por Pedro Amorós, lo negó y aseguró haber tomado precauciones contra el fraude.
 
 :::cronologia
 - 23 ago 1971 | Aparece la primera «cara» en el suelo de la cocina de María Gómez Cámara.
@@ -69,7 +70,7 @@ En **2004**, poco después de la muerte de María Gómez, aparecieron nuevas car
 - 1972 | Los reportajes del diario Pueblo convierten las caras en un fenómeno nacional.
 - Años 70 | Visitas de parapsicólogos como Germán de Argumosa y Hans Bender.
 - Feb 2004 | Muere María Gómez Cámara.
-- 2004 | Nuevas caras en otra vivienda e investigación periodística que apunta a un montaje.
+- Nov 2004 | *El Mundo* publica que las nuevas caras, en otra casa, son un montaje.
 - Hoy | La Casa de las Caras se puede visitar y el fenómeno sigue dividiendo opiniones.
 :::
 
@@ -103,7 +104,7 @@ Si visita Bélmez, vaya con curiosidad y con respeto. Pero intente separar tres 
 Las manchas existen y pueden verse. La cuestión es su origen: **no hay pruebas científicas de un origen paranormal**, y distintos análisis y la investigación periodística han apuntado a intervención humana. La pareidolia explica por qué las vemos como rostros.
 
 ### ¿Se puede visitar la Casa de las Caras?
-Sí. La vivienda de Bélmez de la Moraleda recibe visitantes y forma parte de la oferta turística de la comarca de Sierra Mágina.
+Sí. Los descendientes de María Gómez enseñan la vivienda, en la calle que hoy lleva su nombre, y conviene llamar antes de ir. El pueblo tiene además un **centro de visitantes** dedicado a las caras, con visitas guiadas los fines de semana.
 
 ### ¿Qué es la pareidolia?
 Es la tendencia del cerebro a percibir formas con significado, especialmente caras, en estímulos ambiguos como manchas, nubes o texturas. Es un fenómeno normal y universal.
@@ -114,9 +115,14 @@ La vecina de Bélmez en cuya casa aparecieron las primeras caras en 1971. Fallec
 ### ¿Hubo restos humanos bajo la casa?
 Según los testimonios de la época, en las excavaciones bajo la cocina aparecieron huesos. Que en el subsuelo de un casco antiguo aparezcan restos de enterramientos no es extraordinario, pero el hallazgo alimentó la dimensión misteriosa del caso.
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior decía que las caras de 2004 aparecieron en una casa vinculada a la familia. Las fuentes consultadas hablan solo de otra casa del pueblo. Se han añadido la respuesta de quienes las estudiaron, los trabajos del CSIC y la información sobre las visitas.
+:::
+
 :::fuentes
+- Diputación de Jaén, *Jaén, paraíso interior*: visitas guiadas al centro de visitantes de las Caras de Bélmez. [jaenparaisointerior.es](https://jaenparaisointerior.es/en/experiences/guided-tours-visitor-centre-faces-belmez-caras-de-belmez)
+- *Pensar*, revista del Center for Inquiry: «Las caras de Bélmez: ¿adiós al mayor misterio español?». [archives.centerforinquiry.org](https://archives.centerforinquiry.org/pensar/las-caras-de-belmez-adios-al-mayor-misterio-espanol/)
 - Hemeroteca de *Pueblo* (1972), disponible en la Hemeroteca Digital de la Biblioteca Nacional de España. [hemerotecadigital.bne.es](https://hemerotecadigital.bne.es)
-- Archivo de *El Mundo*: cobertura de la polémica de 2004. [elmundo.es](https://www.elmundo.es)
 - Liu, J. et al. (2014). «Seeing Jesus in toast: Neural and behavioral correlates of face pareidolia». *Cortex*, 53, 60-77.
 - Sociedad para el Avance del Pensamiento Crítico (ARP-SAPC): artículos sobre el caso de Bélmez. [arp-sapc.org](https://www.arp-sapc.org)
 - «Caras de Bélmez», Wikipedia en español (punto de partida contrastado con las fuentes anteriores). [es.wikipedia.org](https://es.wikipedia.org/wiki/Caras_de_B%C3%A9lmez)
