@@ -11,7 +11,7 @@ anio: 1986
 lugar: Puerto de Somosierra, Madrid
 estado: Sin resolver
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: niño de Somosierra, Juan Pedro Martínez, Somosierra 1986, camión cisterna, ácido sulfúrico, tacógrafo, Fuente Álamo, desaparición, Guardia Civil, furgoneta blanca
 alt_portada: Ilustración editorial con el mapa del centro y este de España y la ruta de un camión entre Murcia y el puerto de Somosierra junto al año 1986
 pie_portada: La familia salió de Fuente Álamo (Murcia) con destino a Bilbao. El viaje terminó en el kilómetro 95 de la N-I.
@@ -94,7 +94,7 @@ La Guardia Civil trató de localizar ese vehículo y revisó miles de furgonetas
 
 ### La pista de la droga
 
-El elemento más inquietante llegó con el análisis del vehículo. Según publicaron los medios, en el camión se hallaron **restos de heroína**.
+El elemento más inquietante llegó con el análisis del vehículo. Según publicaron los medios, unos trapos hallados en la cisterna dieron **positivo a heroína** en un laboratorio de Murcia.
 
 A partir de ahí tomó forma una teoría: que unos traficantes hubieran obligado a Andrés a transportar droga y retenido al niño como garantía. Las paradas de la subida corresponderían a un vehículo que lo acompañaba; la bajada desbocada, a una persecución.
 
@@ -175,11 +175,16 @@ No hay una investigación judicial activa y cualquier posible delito estaría pr
 
 ![Ficha del caso del niño de Somosierra con desaparecido, fallecidos, lugar, fecha y estado](ficha "La ficha del caso.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+Se ha precisado el origen del dato sobre la heroína (unos trapos hallados en la cisterna, según la prensa) y se han sustituido los enlaces genéricos a hemerotecas por reportajes concretos. Las fuentes no coinciden en la edad del niño: unas dan nueve años y otras, diez.
+:::
+
 :::fuentes
+- *Diario de León*: «El niño de Somosierra: cuarenta años de la desaparición más extraña y misteriosa» (25-6-2026). [diariodeleon.es](https://www.diariodeleon.es/nacional/260625/2089381/nino-somosierra-cuarenta-anos-desaparicion-extrana-misteriosa.html)
+- *Libertad Digital*: «El misterio del 'niño de Somosierra': 40 años sin rastro del menor y la pista de la furgoneta blanca» (28-6-2026). [libertaddigital.com](https://www.libertaddigital.com/madrid/2026-06-28/el-misterio-del-nino-de-somosierra-40-anos-sin-rastro-del-menor-y-la-pista-de-la-furgoneta-blanca-7427373/)
+- COPE: el caso del niño de Somosierra, años después (30-8-2021). [cope.es](https://www.cope.es/noticias/caso-del-nino-somosierra-anos-despues-desaparicion-sigue-siendo-misterio-20210830_1379317)
 - *Vozpópuli*: «El niño de Somosierra, desaparecido hace 33 años». [vozpopuli.com](https://www.vozpopuli.com/espana/nino-somosierra-desaparecido-33-anos_0_1269773080.html)
 - *Xataka Magnet*: análisis de las teorías más extendidas sobre el caso. [xataka.com](https://www.xataka.com/magnet/asi-cuatro-conspiranoias-extendidas-espana-negra)
-- Hemeroteca de *ABC*: ediciones de junio y julio de 1986. [abc.es/archivo](https://www.abc.es/archivo/)
-- Hemeroteca de *El País*: cobertura del accidente y de la búsqueda (1986-1987). [elpais.com/hemeroteca](https://elpais.com/hemeroteca/)
 - Centro Nacional de Desaparecidos (Ministerio del Interior). [cndes-web.ses.mir.es](https://cndes-web.ses.mir.es/)
 - «Disappearance of Juan Pedro Martínez», Wikipedia en inglés (punto de partida contrastado con las fuentes anteriores). [en.wikipedia.org](https://en.wikipedia.org/wiki/Disappearance_of_Juan_Pedro_Mart%C3%ADnez)
 :::
