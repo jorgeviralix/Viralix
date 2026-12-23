@@ -2,76 +2,60 @@
 titulo: Qué hay realmente en la Fosa de las Marianas
 titulo_seo: Qué hay realmente en la Fosa de las Marianas
 titulo_corto: Qué hay realmente en la fosa de las Marianas
-descripcion: Qué hay realmente en la Fosa de las Marianas: los misterios, criaturas y secretos del lugar más profundo del océano. Todo lo que la ciencia ha descubierto.
-antetitulo: 11.034 metros de profundidad
+descripcion: Qué hay en la fosa de las Marianas: cuánto mide, qué animales viven a casi 11 kilómetros de profundidad, quién ha bajado y qué contaminación se ha encontrado.
+antetitulo: Casi 11 kilómetros bajo el agua
 etiquetas: Océanos | Misterios
 categoria: ciencia
 anio: Océano Pacífico
 publicado: 2026-05-01
-actualizado: 2026-06-14
+actualizado: 2026-12-23
 publicado_iso: 2026-05-01T10:00:00+02:00
-actualizado_iso: 2026-06-14T10:00:00+02:00
+actualizado_iso: 2026-12-23T00:30:00+01:00
 palabras_clave: fosa de las marianas misterios, fosa de las marianas profundidad, qué hay en la fosa de las marianas, fosa de las marianas criaturas
 alt_portada: Qué encontraron realmente en el fondo del Pacífico
 relacionados: eclipse-2026, super-elnino, hantavirus, crimen-cuenca
 formato: html
 legado: si
 ---
-<p class="lead">Hay un lugar en el fondo del Pacífico donde el peso del océano aplasta el acero, donde la luz solar nunca ha llegado, y donde los humanos hemos estado exactamente cuatro veces. La Fosa de las Marianas es el punto más profundo del planeta, y lo que vive allí desafía todo lo que creíamos saber sobre los límites de la vida.</p>
-<aside class="nota nota--ok"><span class="nota__title">✓ Datos verificados</span><p>Todos los datos de este artículo proceden de expediciones científicas documentadas: la expedición Challenger II (1951), James Cameron Deep Sea Challenge (2012), Limiting Factor (Victor Vescovo, 2019) y publicaciones de la NOAA y el Woods Hole Oceanographic Institution.</p>
-</aside>
+<p class="lead">El punto más profundo del océano está en el Pacífico, a casi once kilómetros bajo el agua. No llega la luz del sol y la presión es más de mil veces la de la superficie. Durante medio siglo solo bajaron dos personas. Hoy han bajado más de veinte, y todas las expediciones han encontrado vida.</p>
+<aside class="nota nota--ok"><span class="nota__title">Fuentes consultadas</span><p><a href="https://en.wikipedia.org/wiki/List_of_people_who_descended_to_Challenger_Deep" target="_blank" rel="noopener noreferrer">lista de personas que han bajado al Abismo Challenger</a>, <a href="https://www.usni.org/magazines/proceedings/2020/january/first-deepest-dive" target="_blank" rel="noopener noreferrer">U.S. Naval Institute</a>, <a href="https://www.nhm.ac.uk/discover/news/2023/april/deepest-ever-fish-filmed-depth-8336-metres.html" target="_blank" rel="noopener noreferrer">Museo de Historia Natural de Londres</a>, <a href="https://www.uwa.edu.au/news/Article/2023/April/Scientists-break-new-record-after-finding-worlds-deepest-fish" target="_blank" rel="noopener noreferrer">Universidad de Australia Occidental</a>, <a href="https://scripps.ucsd.edu/news/scientists-id-giant-amoebas-extreme-deep" target="_blank" rel="noopener noreferrer">Instituto Scripps</a> y <a href="https://www.nationalgeographic.com/science/article/mariana-trench-pollution-pacific-ocean-chemicals" target="_blank" rel="noopener noreferrer">National Geographic</a>. Última revisión: 23 de diciembre de 2026.</p></aside>
 <h2>El lugar más profundo de la Tierra</h2>
-<p>La Fosa de las Marianas se extiende unos 2.500 kilómetros al suroeste de las Islas Marianas, en el océano Pacífico occidental. Es el resultado de la subducción de la placa del Pacífico bajo la placa de las Marianas, un proceso que lleva ocurriendo desde hace 180 millones de años y que ha excavado en el fondo oceánico una grieta tan profunda que si depositásemos allí el monte Everest, su cima quedaría más de 2 kilómetros bajo el agua.</p>
-<p>El punto más bajo de la fosa se llama el Abismo Challenger, y en 2019 el explorador Victor Vescovo estableció la profundidad exacta: 10.928 metros. Una cifra que entra poco en el cerebro humano hasta que la comparas: un avión de pasajeros vuela habitualmente a unos 10.000 metros de altura. La Fosa de las Marianas es más profunda que eso.</p>
-<h3>📊 La escala del abismo — comparativa de profundidades</h3>
+<p>La <strong>fosa de las Marianas</strong> es una grieta con forma de media luna de unos 2.500 kilómetros de largo, al este y al sur de las islas Marianas. Se formó porque una placa de la corteza terrestre, la del Pacífico, se hunde poco a poco debajo de otra.</p>
+<p>Su punto más bajo se llama <strong>Abismo Challenger</strong>. Las medidas modernas lo sitúan en torno a los 10.935 metros. No todas coinciden: medir a esa profundidad tiene un margen de error de varios metros.</p>
 <div class="datos"><div class="dato"><span class="dato__num">0 m</span><span class="dato__label">Superficie del océano</span></div>
-<div class="dato"><span class="dato__num">-200 m</span><span class="dato__label">Zona fótica (llega la luz solar)</span></div>
-<div class="dato"><span class="dato__num">-1.000 m</span><span class="dato__label">Zona batipelágica (oscuridad total)</span></div>
-<div class="dato"><span class="dato__num">-3.800 m</span><span class="dato__label">Profundidad media del océano</span></div>
-<div class="dato"><span class="dato__num">-8.849 m</span><span class="dato__label">Monte Everest (si estuviese invertido)</span></div>
-<div class="dato"><span class="dato__num">-10.928 m</span><span class="dato__label">Abismo Challenger — el fondo</span></div>
+<div class="dato"><span class="dato__num">200 m</span><span class="dato__label">Hasta aquí llega luz suficiente para las algas</span></div>
+<div class="dato"><span class="dato__num">1.000 m</span><span class="dato__label">A partir de aquí, oscuridad total</span></div>
+<div class="dato"><span class="dato__num">3.700 m</span><span class="dato__label">Profundidad media del océano</span></div>
+<div class="dato"><span class="dato__num">8.849 m</span><span class="dato__label">Lo que mide el Everest</span></div>
+<div class="dato"><span class="dato__num">10.935 m</span><span class="dato__label">Abismo Challenger, aproximadamente</span></div>
 </div>
-<h2>¿Qué condiciones hay en el fondo?</h2>
-<p>A esa profundidad, las condiciones son tan extremas que resultan difíciles de imaginar. La presión es 1.086 veces mayor que en la superficie: equivale a tener 50 jumbo jets apilados sobre tu cuerpo. La temperatura ronda los 1-4 grados centígrados. La oscuridad es absoluta: ningún fotón de luz solar ha llegado allí nunca.</p>
-<p>Y sin embargo, hay vida.</p>
-<aside class="nota"><span class="nota__title">⚗️ Condiciones en el Abismo Challenger</span><ul><li>Presión: 1.086 atmósferas (equivale a 108,6 megapascales)</li><li>Temperatura del agua: entre 1°C y 4°C en el fondo</li><li>Luz solar: cero. La zona fótica termina a -200 metros</li><li>Concentración de oxígeno: presente pero en concentraciones muy bajas</li><li>El suelo está formado principalmente por sedimentos de foraminíferos y diatomeas acumulados durante millones de años</li></ul>
-</aside>
-<h2>Las criaturas que viven allí</h2>
-<p>La vida en la Fosa de las Marianas no es solo posible: es abundante. Las expediciones han encontrado comunidades de organismos adaptados a condiciones que matarían instantáneamente a cualquier animal de superficie. Estos son algunos de los más sorprendentes:</p>
-<div class="tarjetas"><div class="tarjeta"><p class="tarjeta__titulo">Anfípodo Hirondellea gigas</p>
-<p>Un crustáceo parecido a una gamba que puede medir hasta 3 centímetros y existe en cantidades masivas en el fondo de la fosa. Se han capturado miles de ejemplares en una sola trampa. Son carroñeros eficientes: si cae un cadáver al fondo, estos animales pueden devorar un pez entero en pocas horas.</p>
+<p>Si pusiéramos el Everest dentro de la fosa, quedarían unos dos kilómetros de agua por encima de la cima.</p>
+<aside class="nota"><span class="nota__title">Cómo es el fondo</span><ul><li>Presión: más de mil veces la de la superficie.</li><li>Temperatura del agua: entre 1 y 4 grados.</li><li>Luz del sol: ninguna.</li><li>Suelo: un barro muy fino, formado en gran parte por restos de seres microscópicos que caen desde arriba.</li></ul></aside>
+<h2>Los animales que viven allí</h2>
+<div class="tarjetas"><div class="tarjeta"><p class="tarjeta__titulo">Anfípodos</p>
+<p>Parecen gambas pequeñas. El más conocido es Hirondellea gigas. Son carroñeros: acuden en grupo en cuanto cae comida al fondo.</p>
 </div>
-<div class="tarjeta"><p class="tarjeta__titulo">Liparidae (peces caracol de las hadales)</p>
-<p>En 2023, una expedición de la Universidad de Western Australia capturó imágenes de un pez caracol a 8.336 metros de profundidad, el vertebrado más profundo jamás filmado. Son pálidos, translúcidos, y su cuerpo está adaptado para soportar la presión gracias a niveles extraordinariamente altos de óxido de trimetilamina (TMAO) en sus tejidos.</p>
+<div class="tarjeta"><p class="tarjeta__titulo">Peces caracol</p>
+<p>Son blandos, pálidos y sin escamas. En las Marianas vive Pseudoliparis swirei, capturado a 7.966 metros y filmado a 8.178. El récord mundial es de otra fosa, la de Izu-Ogasawara, cerca de Japón: 8.336 metros en 2022. Los científicos creen que ningún pez puede vivir mucho más abajo.</p>
 </div>
-<div class="tarjeta"><p class="tarjeta__titulo">Microorganismos barófilos</p>
-<p>Bacterias y arqueas que no solo sobreviven a esa presión: la necesitan para vivir. Muchas son incapaces de funcionar a la presión normal de la superficie. Han sido encontradas en los sedimentos del fondo formando comunidades densas, y su estudio ha abierto la posibilidad de que exista vida similar en lunas heladas como Europa o Encélado.</p>
+<div class="tarjeta"><p class="tarjeta__titulo">Xenofióforos</p>
+<p>Son seres de una sola célula que pueden medir más de 10 centímetros. En 2011, cámaras del Instituto Scripps los grabaron en la fosa a 10.641 metros.</p>
 </div>
-<div class="tarjeta"><p class="tarjeta__titulo">Foraminíferos gigantes (xenofóforos)</p>
-<p>Organismos unicelulares que en la fosa alcanzan dimensiones imposibles para su tipo: hasta 20 centímetros de diámetro. Son los organismos unicelulares más grandes conocidos. Se alimentan de partículas orgánicas que caen desde las capas superiores del océano, el llamado "snow marino" o nieve marina.</p>
+<div class="tarjeta"><p class="tarjeta__titulo">Microbios</p>
+<p>En el barro viven bacterias adaptadas a la presión. Algunas no pueden crecer en la superficie.</p>
 </div>
 </div>
-<p class="separador">— verificado por la ciencia —</p>
-<h2>Las veces que el ser humano ha bajado</h2>
-<p>Hemos enviado sondas a Marte. Hemos puesto humanos en la Luna. Y sin embargo, el fondo de la Fosa de las Marianas ha sido visitado por personas en apenas cuatro ocasiones a lo largo de la historia.</p>
-<aside class="nota"><span class="nota__title">🚀 Inmersiones tripuladas al Abismo Challenger</span><ul><li><strong>1960 — Jacques Piccard y Don Walsh</strong> — Primera inmersión tripulada a bordo del batiscafo Trieste. Llegaron a 10.916 metros. Duraron 20 minutos en el fondo y vieron un lenguado, lo que demostró que había vertebrados a esa profundidad.</li><li><strong>2012 — James Cameron</strong> — El director de Titanic y Avatar realizó el primer descenso en solitario en el submersible Deepsea Challenger. Recopiló muestras y filmó el fondo en alta definición por primera vez.</li><li><strong>2019 — Victor Vescovo</strong> — Realizó cuatro inmersiones en el Limiting Factor y estableció el récord de profundidad actual. En sus descensos encontró bolsas de plástico y envolturas de caramelos en el fondo.</li><li><strong>2023 — Expedición Five Deeps</strong> — Continuación de la misión con nuevos objetivos científicos y toma de muestras biológicas avanzada.</li></ul>
-</aside>
-<blockquote><p>"Cuando llegué al fondo, lo primero que vi fue una bolsa de plástico. En el lugar más remoto del planeta, la huella humana ya había llegado antes que yo."</p>
-<cite>Victor Vescovo, explorador — inmersión de 2019</cite></blockquote>
-<h2>La contaminación que ya llegó al fondo</h2>
-<p>Uno de los hallazgos más perturbadores de las expediciones recientes es el nivel de contaminación encontrado en el lugar más inaccesible de la Tierra. En 2019, Victor Vescovo encontró una bolsa de plástico y envoltorios de caramelos en el Abismo Challenger. No fue una anomalía.</p>
-<p>Un estudio publicado en la revista <em>Nature Ecology &amp; Evolution</em> analizó crustáceos recogidos en las fosas oceánicas más profundas del Pacífico y encontró contaminantes orgánicos persistentes, como PCBs y PBDEs, en concentraciones entre 50 y 100 veces superiores a las de los ríos más contaminados de China. Estos contaminantes se producen en superficie, entran al océano, se adhieren a partículas que se hunden, y terminan concentrándose en el fondo durante décadas.</p>
-<aside class="nota nota--ok"><span class="nota__title">✓ Fuente verificada</span><p>Estudio: "Bioaccumulation of persistent organic pollutants in the deepest ocean fauna" — Nature Ecology &amp; Evolution, 2017. Autores: Jamieson et al. Disponible en Nature.com.</p>
-</aside>
-<h2>Lo que aún no sabemos</h2>
-<p>A pesar de todo lo que hemos descubierto, la realidad es que conocemos la Fosa de las Marianas peor que la superficie de la Luna. El fondo oceánico en general, incluyendo la fosa, está cartografiado con menos detalle que Marte. Solo hemos explorado de forma directa una fracción minúscula de su superficie total.</p>
-<p>¿Existen especies de gran tamaño que nunca hemos visto? ¿Hay ecosistemas en torno a fumarolas hidrotermales aún sin descubrir? ¿Qué microorganismos viven en los sedimentos a decenas de metros bajo el propio fondo de la fosa? Preguntas abiertas, todas ellas.</p>
-<aside class="nota"><span class="nota__title">❓ Preguntas sin respuesta hoy</span><ul><li>¿Existen formas de vida macroscópicas aún no descubiertas en la fosa?</li><li>¿Qué hay en los sedimentos profundos bajo el suelo del Abismo Challenger?</li><li>¿Cómo exactamente las bacterias barófilas sintetizan proteínas funcionales bajo esa presión?</li><li>¿La fosa alberga microorganismos con mecanismos metabólicos completamente nuevos para la ciencia?</li><li>¿Cuántos contaminantes industriales llevan décadas acumulándose sin que lo supiéramos?</li></ul>
-</aside>
-<h2>En el fondo del fondo</h2>
-<p>La Fosa de las Marianas es el recordatorio más brutal de lo pequeños que somos. Hemos llegado a la Luna 12 veces. Al Abismo Challenger, cuatro. Y en cada una de esas cuatro visitas, encontramos algo que no esperábamos: más vida, más contaminación, más preguntas.</p>
-<p>El misterio más profundo del planeta no está en el espacio. Está a 11 kilómetros bajo las olas del Pacífico, en un silencio oscuro y aplastante donde la vida, contra todo pronóstico, encontró la manera de existir.</p>
-<p><strong>¿Qué más oculta el fondo del océano? Esa es la pregunta que la ciencia del siglo XXI tiene pendiente de responder.</strong></p>
+<h2>Quién ha bajado hasta el fondo</h2>
+<aside class="nota"><span class="nota__title">Las inmersiones que hicieron historia</span><ul><li><strong>23 de enero de 1960.</strong> Jacques Piccard y Don Walsh bajan en el batiscafo Trieste. Pasan unos 20 minutos en el fondo. Piccard dijo haber visto un pez plano, pero hoy los biólogos creen que se confundió, porque a esa profundidad no puede vivir ningún pez.</li><li><strong>Marzo de 2012.</strong> El director de cine James Cameron baja solo, en el Deepsea Challenger.</li><li><strong>2019.</strong> Victor Vescovo llega con el Limiting Factor, el primer submarino capaz de repetir el viaje muchas veces. Para agosto de 2022 había bajado 15 veces.</li><li><strong>2020.</strong> Kathy Sullivan y Vanessa O'Brien son las primeras mujeres en llegar. En noviembre bajan tres personas en el submarino chino Fendouzhe.</li></ul></aside>
+<p>En julio de 2022 ya habían estado allí <strong>27 personas</strong>.</p>
+<h2>La basura llegó antes</h2>
+<p>En su inmersión de 2019, el equipo de Vescovo contó que había visto en el fondo lo que parecía una bolsa de plástico y envoltorios.</p>
+<p>Dos años antes, un estudio dirigido por Alan Jamieson y publicado en Nature Ecology &amp; Evolution había analizado anfípodos de la fosa. Tenían en el cuerpo restos de PCB, unos productos industriales prohibidos desde hace décadas. En algunos casos, el nivel era unas <strong>50 veces mayor</strong> que el de cangrejos criados en arrozales regados por uno de los ríos más contaminados de China.</p>
+<p class="separador">— lo que sigue sin saberse —</p>
+<h2>Lo que falta por descubrir</h2>
+<p>Solo se ha visto de cerca una parte muy pequeña de la fosa. Los científicos siguen buscando especies nuevas y quieren saber qué vive dentro del barro, a varios metros bajo el suelo. También estudian cómo consiguen esos microbios que sus proteínas funcionen con tanta presión.</p>
+<p>No hay monstruos ni ruidos misteriosos demostrados. Hay algo más interesante: animales que viven donde nosotros no duraríamos ni un segundo.</p>
+<aside class="nota"><span class="nota__title">Nota de corrección (23 de diciembre de 2026)</span><p>Una versión anterior de este artículo decía que solo se había bajado cuatro veces, situaba en las Marianas el récord del pez más profundo, que es de una fosa cercana a Japón, e incluía una frase de Victor Vescovo que no hemos podido comprobar. También exageraba la comparación con los ríos de China. Todo eso se ha corregido.</p></aside>
 <aside class="libro" aria-label="Libro recomendado"><p class="libro__kicker">📚 LIBRO RECOMENDADO</p>
 <p class="libro__titulo">Territorio Negro — Manuel Marlasca</p>
 <p class="libro__sub">13 crímenes reales del siglo XXI en España</p>
