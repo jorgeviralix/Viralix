@@ -145,6 +145,8 @@ Sin contenido nuevo ni cambios de URL. Código de AdSense, enlaces de Amazon y t
 
 ## Contraste de artículos (22 y 23-dic-2026, rama `claude/gracious-fermi-e3haxn`)
 - **30 artículos contrastados**: los 23 antiguos y siete de noviembre (María Soledad Morales, Pedro Alonso López, Elisa Lam, mujer de Isdal, hombre de Somerton, Monstruo de Florencia y museo Gardner). Cada uno lleva sus fuentes y una nota de corrección fechada.
+- **Los otros 25, contrastados el 23-dic-2026**: con ellos, los 55 artículos tienen fuentes concretas y, si algo cambió, una nota de corrección. Lo más grave: Fago y Fuencarral no los juzgó un jurado; dos víctimas de Los Galindos tenían mal el nombre; un dato falso sobre la búsqueda de Cristina Bergua; fechas de la Guardia Urbana, Jarabo y el Sacamantecas. Lizzie Borden no necesitó cambios de contenido.
+- **Método y límites**: búsquedas en prensa, enciclopedias y artículos académicos, casi siempre a partir de resúmenes; no se han leído las sentencias completas.
 - **Retirado**: citas sin fuente, porcentajes sin origen y detalles forenses que no aparecían en ninguna parte.
 - **Actualizado a diciembre de 2026**: El Niño, el brote de hantavirus del MV Hondius y el eclipse de agosto.
 - **Infografías de cronología**: muestran todos los hechos (antes se cortaban en ocho) y ya no enseñan asteriscos de formato.
