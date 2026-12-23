@@ -148,6 +148,8 @@ Sin contenido nuevo ni cambios de URL. Código de AdSense, enlaces de Amazon y t
 - **Los otros 25, contrastados el 23-dic-2026**: con ellos, los 55 artículos tienen fuentes concretas y, si algo cambió, una nota de corrección. Lo más grave: Fago y Fuencarral no los juzgó un jurado; dos víctimas de Los Galindos tenían mal el nombre; un dato falso sobre la búsqueda de Cristina Bergua; fechas de la Guardia Urbana, Jarabo y el Sacamantecas. Lizzie Borden no necesitó cambios de contenido.
 - **Método y límites**: búsquedas en prensa, enciclopedias y artículos académicos, casi siempre a partir de resúmenes; no se han leído las sentencias completas.
 - **Portada**: «100 % fuentes verificadas» pasa a «Fuentes citadas en cada artículo» (comprobado en los 55). El caso del mes deja de llevar fecha y Alcàsser pasa al 1 de mayo, como en su artículo.
+- **Minutos de lectura**: 22 artículos antiguos anunciaban en la portada más tiempo que en su página. `construir.py` los toma ahora del propio artículo.
+- **RSS**: 23 fechas decían jueves 1 de mayo de 2026; era viernes.
 - **Retirado**: citas sin fuente, porcentajes sin origen y detalles forenses que no aparecían en ninguna parte.
 - **Actualizado a diciembre de 2026**: El Niño, el brote de hantavirus del MV Hondius y el eclipse de agosto.
 - **Infografías de cronología**: muestran todos los hechos (antes se cortaban en ocho) y ya no enseñan asteriscos de formato.
