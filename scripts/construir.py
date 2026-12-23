@@ -72,7 +72,7 @@ ANTIGUOS = [
     ("eclipse-2026", "Eclipse solar del 12 de agosto de 2026", "ciencia", "España · 2026"),
     ("super-elnino", "Super El Niño 2026", "ciencia", "Global · 2026"),
     ("marianas", "Qué hay realmente en la fosa de las Marianas", "ciencia", "Océano Pacífico"),
-    ("hantavirus", "Hantavirus: el brote del crucero Hondius", "ciencia", "Antártida"),
+    ("hantavirus", "Hantavirus: el brote del crucero Hondius", "ciencia", "Crucero MV Hondius · 2026"),
     ("falsos-recuerdos", "Falsos recuerdos: cuando recuerdas lo que nunca pasó", "ciencia", "Psicología"),
 ]
 
