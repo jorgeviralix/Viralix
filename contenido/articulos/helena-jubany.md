@@ -4,20 +4,20 @@ titulo_seo: Crimen de Helena Jubany: el caso de Sabadell, 2001
 titulo_corto: El crimen de Helena Jubany
 titulo_portada: El crimen de Helena Jubany
 descripcion: Helena Jubany murió en Sabadell en 2001 tras recibir anónimos con bebidas adulteradas. Cronología del caso, la reapertura, el ADN y el proceso pendiente.
-entradilla: En diciembre de 2001, una bibliotecaria de 27 años apareció muerta en un patio interior de Sabadell. Semanas antes había recibido dos anónimos con comida y bebida; una de las bebidas llevaba somníferos. El caso se archivó, se reabrió a punto de prescribir y, un cuarto de siglo después, sigue esperando juicio.
+entradilla: En diciembre de 2001, una bibliotecaria de 27 años apareció muerta en un patio interior de Sabadell. Semanas antes había recibido dos anónimos con comida y bebida; una de las bebidas llevaba somníferos. El caso se archivó, se reabrió a punto de prescribir y, un cuarto de siglo después, tiene por fin fecha de juicio: septiembre de 2027.
 categoria: es
 orden: 60
 anio: 2001
 lugar: Sabadell, Barcelona
-estado: Pendiente de juicio
+estado: Juicio fijado para septiembre de 2027
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: Helena Jubany, crimen de Sabadell, Unió Excursionista de Sabadell, Montse Careta, Santi Laiglesia, anónimos, benzodiacepinas, prescripción, ADN, jurado popular
 alt_portada: Ilustración editorial con el mapa de la provincia de Barcelona y un marcador sobre Sabadell junto al año 2001
 pie_portada: Sabadell, en el Vallès Occidental, a unos veinte kilómetros de Barcelona.
 relacionados: wanninkhof, wanninkhof-bis, guardia-urbana, aguilar
 mapa: {"base":"es","extent":[[1.55,41.2],[2.85,41.85]],"resaltar":{"provincias":["Barcelona"]},"localizador":[[-9.6,35.8],[4.5,43.9]],"titulo":"El Vallès Occidental, otoño de 2001","marcadores":[{"lon":2.1089,"lat":41.5463,"texto":"Sabadell","sub":"Domicilio de Helena y lugar del hallazgo","lado":"izq"},{"lon":2.1356,"lat":41.6103,"texto":"Sentmenat","sub":"Biblioteca donde trabajaba","dy":-8},{"lon":2.4445,"lat":41.5381,"texto":"Mataró","sub":"Ciudad natal"},{"lon":2.1734,"lat":41.3851,"texto":"Barcelona","sub":"Audiencia Provincial"}],"etiquetas":[{"lon":2.55,"lat":41.3,"texto":"Mar Mediterráneo","tipo":"mar"}]}
-diagrama: {"tipo":"flujo","kicker":"Recorrido judicial","titulo":"De la azotea al jurado: 25 años de procedimiento","nota":"Elaboración propia de VIRALIX a partir de la información judicial publicada. Ninguna persona ha sido condenada.","pasos":[["2001 · El crimen","Dos anónimos en otoño y el hallazgo del cuerpo el 2 de diciembre."],["2002 · Detenciones","Dos mujeres del entorno excursionista son detenidas; una muere en prisión preventiva."],["2005 · Archivo","La causa se sobresee de forma provisional sin acusados."],["2021 · Reapertura","La familia logra reabrirla semanas antes de la prescripción."],["2024 · ADN","Un informe policial halla coincidencias genéticas en el jersey de la víctima."],["2026 · Ante el juicio","La Fiscalía pide jurado popular; la defensa, el archivo."]]}
+diagrama: {"tipo":"flujo","kicker":"Recorrido judicial","titulo":"De la azotea al jurado: 25 años de procedimiento","nota":"Elaboración propia de VIRALIX a partir de la información judicial publicada. Ninguna persona ha sido condenada.","pasos":[["2001 · El crimen","Dos anónimos en otoño y el hallazgo del cuerpo el 2 de diciembre."],["2002 · Detenciones","Dos mujeres del entorno excursionista son detenidas; una muere en prisión preventiva."],["2005 · Archivo","La causa se sobresee de forma provisional sin acusados."],["2021 · Reapertura","Con nuevas pruebas de la familia, se reabre antes de la prescripción."],["2024 · ADN","Un informe policial halla coincidencias genéticas en el jersey de la víctima."],["2026 · A juicio","La jueza abre juicio oral con jurado, previsto para septiembre de 2027."]]}
 libro: Territorio negro: crímenes reales del siglo XXI
 libro_sub: Luis Rendueles y Manu Marlasca repasan los casos que han marcado la crónica de sucesos española reciente.
 libro_busqueda: Territorio negro Luis Rendueles Manu Marlasca
@@ -47,7 +47,7 @@ Hechos previos: Dos anónimos con comida y bebida en septiembre y octubre de 200
 Instrucción: Juzgado de Sabadell; archivo provisional en 2005 y reapertura en 2021
 Investigados: Varias personas del entorno excursionista; hoy, un único investigado
 Condenas: Ninguna
-Estado: Pendiente de decidir la apertura de juicio con jurado
+Estado: Juicio con jurado previsto del 20 de septiembre al 15 de octubre de 2027
 :::
 
 ## Los hechos: dos anónimos y una caída
@@ -84,7 +84,7 @@ La primera pista la dio el propio escenario. En el edificio desde el que cayó H
 
 La policía registró la vivienda y encontró elementos que consideró indicios: entre ellos, un envase del mismo somnífero y cerillas compatibles con las halladas en la azotea. En **febrero de 2002** Careta fue detenida e ingresó en prisión preventiva.
 
-Poco después fue arrestada otra socia del club, **Ana Echaguibel**, a la que un informe caligráfico atribuía uno de los anónimos. Quedó en libertad al cabo de unas semanas.
+Poco después fue arrestada otra socia del club, **Ana Echaguibel**, a la que un informe caligráfico atribuía uno de los anónimos. Salió en libertad bajo fianza a finales de junio de 2002.
 
 El tercer nombre era el de **Santi Laiglesia**, pareja de Careta y también vinculado a la entidad. Fue investigado, pero el juzgado no llegó a enviarlo a prisión.
 
@@ -106,7 +106,7 @@ En España, un delito castigado con quince años de prisión o más prescribe a 
 
 El plazo solo se interrumpe cuando el procedimiento se dirige de forma motivada contra una persona concreta (artículo 132.2). Con la causa archivada y sin investigados, el reloj seguía corriendo.
 
-La familia, con el hermano de Helena, **Joan Jubany**, al frente, encargó una revisión completa del sumario. Sus abogados presentaron nuevos informes y pidieron la reapertura. El juzgado de Sabadell la acordó en **2021**, a pocas semanas del límite.
+La familia, con el hermano de Helena, **Joan Jubany**, al frente, encargó una revisión completa del sumario. El camino no fue recto: un juzgado de Sabadell reabrió la causa en julio de **2020** y la Audiencia de Barcelona la volvió a cerrar en marzo de **2021**. Dos meses después, con nuevas pruebas aportadas por la familia, se reabrió por segunda vez, a tiempo de evitar la prescripción.
 
 En esa segunda etapa se investigó a otro socio del club, **Xavi Jiménez**, a raíz de un nuevo cotejo caligráfico de los anónimos, y se volvió a citar a Laiglesia. También se ordenó algo que en 2001 era inviable: reanalizar con técnicas actuales las prendas de la víctima.
 
@@ -124,7 +124,9 @@ En **noviembre de 2025**, la jueza envió a Laiglesia a prisión provisional sin
 
 En marzo de 2026 llegó otro dato relevante: las nuevas pruebas caligráficas **descartaron** que Laiglesia escribiera los anónimos. La instrucción dio por practicadas todas las diligencias.
 
-La Fiscalía y la acusación particular han pedido para él **26 años de prisión**. En octubre de 2026, el ministerio público solicitó que sea juzgado por un **jurado popular**; su defensa reclama el archivo y cuestiona la validez de la prueba genética.
+La Fiscalía y la acusación particular han pedido para él **26 años de prisión**. Su defensa reclamó el archivo y cuestiona la validez de la prueba genética.
+
+El **16 de octubre de 2026** la jueza abrió **juicio oral** contra él por asesinato y detención ilegal. Lo juzgará un **jurado popular** en la Audiencia de Barcelona, que ha reservado del **20 de septiembre al 15 de octubre de 2027**. Hasta entonces sigue en libertad provisional, sin pasaporte y sin poder salir de España.
 
 Conviene decirlo sin rodeos: a día de hoy **Santi Laiglesia es inocente** a todos los efectos. No ha sido juzgado, niega los hechos y la única decisión que cuenta, la de un tribunal, no se ha tomado.
 
@@ -136,14 +138,17 @@ Conviene decirlo sin rodeos: a día de hoy **Santi Laiglesia es inocente** a tod
 - Feb 2002 | Detención de Montse Careta y, después, de Ana Echaguibel.
 - 7 may 2002 | Careta muere en la prisión de Wad-Ras. Deja escrito que es inocente.
 - 2005 | Sobreseimiento provisional de la causa.
-- 2021 | El juzgado reabre el caso semanas antes de la prescripción.
+- Jul 2020 | Un juzgado de Sabadell reabre el caso.
+- Mar 2021 | La Audiencia de Barcelona ordena archivarlo de nuevo.
+- May 2021 | Segunda reapertura, con nuevas pruebas de la familia.
 - Nov 2024 | Informe de ADN sobre el jersey de la víctima.
 - Nov 2025 | Prisión provisional para el único investigado.
 - Ene 2026 | La Audiencia de Barcelona lo deja en libertad provisional.
-- Oct 2026 | La Fiscalía pide juicio con jurado; la defensa, el archivo.
+- 16 oct 2026 | La jueza abre juicio oral con jurado.
+- Sep 2027 | Fecha prevista para el juicio en la Audiencia de Barcelona.
 :::
 
-![Infografía con la cronología del caso Helena Jubany desde septiembre de 2001 hasta octubre de 2026](cronologia "Entre el archivo de 2005 y la reapertura de 2021 pasaron dieciséis años sin actividad judicial.")
+![Infografía con la cronología del caso Helena Jubany desde septiembre de 2001 hasta el juicio previsto en septiembre de 2027](cronologia "Entre el archivo de 2005 y la primera reapertura, en 2020, pasaron quince años.")
 
 ## Las dudas que siguen abiertas
 
@@ -179,19 +184,27 @@ No. El plazo de veinte años vencía en diciembre de 2021, pero la causa se reab
 
 ### ¿Hay algún condenado?
 
-Ninguno. En 25 años no se ha celebrado juicio. Las dos mujeres detenidas en 2002 nunca fueron acusadas formalmente: una murió en prisión preventiva y la otra quedó en libertad; el ADN la ha descartado después.
+Ninguno. El juicio está previsto para septiembre y octubre de 2027. Las dos mujeres detenidas en 2002 nunca fueron acusadas formalmente: una murió en prisión preventiva y la otra quedó en libertad; el ADN la ha descartado después.
 
 ### ¿Qué prueba hay contra el único investigado?
 
 Sobre todo, un informe genético que aprecia coincidencias entre su perfil y los restos hallados en el jersey de la víctima, con una probabilidad que la defensa considera insuficiente. Las pruebas caligráficas, en cambio, descartan que escribiera los anónimos.
 
-### ¿Por qué lo juzgaría un jurado popular?
+### ¿Por qué lo juzgará un jurado popular?
 
-Porque en España los delitos contra la vida consumados, como el homicidio y el asesinato, son competencia del Tribunal del Jurado (Ley Orgánica 5/1995). Nueve ciudadanos decidirían si los hechos están probados.
+Porque en España los delitos contra la vida consumados, como el homicidio y el asesinato, son competencia del Tribunal del Jurado (Ley Orgánica 5/1995). Nueve ciudadanos decidirán si los hechos están probados.
 
 ![Ficha del caso Helena Jubany con víctima, lugar, fecha, instrucción, investigados y estado](ficha "La ficha del caso, actualizada a noviembre de 2026.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior no recogía el primer intento de reapertura, en 2020, ni que Ana Echaguibel salió en libertad bajo fianza en junio de 2002. Se ha añadido la apertura de juicio oral de octubre de 2026 y la fecha prevista para el juicio.
+:::
+
 :::fuentes
+- *Crónica Global*: «El 'caso Helena Jubany' llega a juicio 25 años después» (16-10-2026). [cronicaglobal.elespanol.com](https://cronicaglobal.elespanol.com/vida/20261016/jueza-caso-jubany-abre-juicio-santi-laiglesia/1003742803451_0.html)
+- *Segre*: «El juicio por el caso Jubany se celebrará en septiembre» (16-12-2026). [segre.com](https://www.segre.com/es/nacional-internacional/261216/juicio-caso-jubany-celebrara-septiembre_1430925.html)
+- *El Independiente*: «El crimen sin resolver de Helena Jubany: pruebas perdidas y una sospechosa muerta en prisión» (20-10-2026). [elindependiente.com](https://www.elindependiente.com/espana/2026/10/20/helena-jubany-juicio-sesinato-sospechosa-muerta-prision-pruebas-perdidas/)
+- *Segre*: la puesta en libertad de Santi Laiglesia (enero de 2026). [segre.com](https://www.segre.com/es/sociedad/260108/santi-laiglesia-principal-sospechoso-caso-helena-jubany-libertad-nuevas-pruebas-justifican-riesgo-huida_1072004.html)
 - *Ara* (edición en castellano): «El ADN hallado en el jersey de Helena es compatible con el principal sospechoso». [es.ara.cat](https://es.ara.cat/sociedad/justicia/caso-jubano-adn-hallado-jersey-helena-compatible-principal-sospechoso_1_5195073.html)
 - *Ara*: «La Fiscalía pide juzgar a Laiglesia por el asesinato de Jubany». [es.ara.cat](https://es.ara.cat/sociedad/justicia/fiscalia-pide-juzgar-laiglesia-asesinato-jubany-jueza-decidira-tres-dias_1_5881027.html)
 - *Ara*: «La investigación del caso Jubany descarta que Santi Laiglesia sea autor de los mensajes anónimos». [es.ara.cat](https://es.ara.cat/sociedad/justicia/investigacion-caso-jubany-descarta-santi-laiglesia-sea-autor-mensajes-anonimos_1_5667602.html)
