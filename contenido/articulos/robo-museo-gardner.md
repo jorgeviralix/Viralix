@@ -11,7 +11,7 @@ anio: 1990
 lugar: Boston, Estados Unidos
 estado: Sin resolver
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: robo museo Gardner, Isabella Stewart Gardner Museum, Boston 1990, Vermeer El concierto, Rembrandt Tormenta en el mar de Galilea, robo de arte, FBI, recompensa 10 millones, marcos vacíos
 alt_portada: Ilustración editorial con el mapa del noreste de Estados Unidos y un marcador sobre Boston junto al año 1990
 pie_portada: Boston, capital de Massachusetts. El museo está en el barrio de Fenway.
@@ -102,7 +102,7 @@ La atención recayó primero en el vigilante que abrió la puerta. Había incump
 
 En 2015, la fiscalía difundió un vídeo de la noche anterior al robo: en él, ese mismo vigilante dejaba entrar a un desconocido por la misma puerta.
 
-Siempre negó cualquier participación. **Nunca fue acusado.** Murió en 2024.
+Siempre negó cualquier participación. **Nunca fue acusado.** Murió en febrero de 2024, a los 57 años.
 
 ### El crimen organizado
 
@@ -110,7 +110,7 @@ Con los años, el FBI se centró en las redes mafiosas de Nueva Inglaterra. Bost
 
 En marzo de **2013**, el FBI hizo un anuncio poco habitual. Afirmó conocer la **identidad de los ladrones**, miembros de una organización criminal del noreste. Sostuvo que las obras se trasladaron a Connecticut y a la zona de Filadelfia, donde alguien intentó venderlas hacia 2002. Ahí se perdía el rastro.
 
-No dio nombres. Más tarde añadió que los dos autores materiales **habían muerto**.
+No dio nombres. En 2015 añadió que los dos autores materiales **habían muerto**.
 
 ### El hombre de Connecticut
 
@@ -137,12 +137,13 @@ La pregunta ha dejado de ser quién lo hizo. Es dónde están.
 - 18 mar 1990, 2:45 | Se marchan con trece obras.
 - 1995 | Prescribe el delito de robo.
 - 2013 | El FBI anuncia que ha identificado a los autores, sin dar nombres.
-- 2015 | Se difunde un vídeo de la noche anterior al robo.
+- 2015 | Se difunde un vídeo de la noche anterior al robo. El FBI dice que los dos ladrones han muerto.
 - 2017 | El museo eleva la recompensa a 10 millones de dólares.
 - 2021 | Muere Robert Gentile, último gran sospechoso de conocer el paradero.
+- Feb 2024 | Muere el vigilante que abrió la puerta.
 :::
 
-![Infografía con la cronología del robo del museo Gardner desde 1903 hasta 2021](cronologia "El delito prescribió cinco años después del robo; la búsqueda continúa.")
+![Infografía con la cronología del robo del museo Gardner desde 1903 hasta 2024](cronologia "El delito prescribió cinco años después del robo; la búsqueda continúa.")
 
 ## Las dudas abiertas
 
@@ -190,10 +191,16 @@ Porque el testamento de la fundadora prohíbe alterar la disposición de la cole
 
 ![Ficha del caso del robo del museo Gardner con lugar, fecha, autores, botín, valor, recompensa y estado](ficha "La ficha del caso.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+Los datos principales coincidían con las fuentes. Se han añadido las fechas de la muerte del vigilante y del anuncio del FBI sobre los ladrones, y se han sustituido los enlaces generales por páginas concretas.
+:::
+
 :::fuentes
-- Isabella Stewart Gardner Museum: información oficial sobre el robo y las obras. [gardnermuseum.org](https://www.gardnermuseum.org/about/theft-story)
-- FBI: programa de delitos contra el arte y avisos sobre el caso. [fbi.gov](https://www.fbi.gov/investigate/violent-crime/art-theft)
-- *The Boston Globe*: archivo de la investigación (1990-2024). [bostonglobe.com](https://www.bostonglobe.com/)
-- WBUR y *The Boston Globe*: pódcast *Last Seen* (2018). [wbur.org](https://www.wbur.org/podcasts/lastseen)
-- *The New York Times*: cobertura del anuncio del FBI de 2013 y de la muerte de Robert Gentile. [nytimes.com](https://www.nytimes.com/)
+- Isabella Stewart Gardner Museum: información oficial sobre el robo. [gardnermuseum.org](https://www.gardnermuseum.org/organization/theft)
+- Isabella Stewart Gardner Museum: la recompensa de 10 millones. [gardnermuseum.org](https://www.gardnermuseum.org/isabella-stewart-gardner-museums-board-trustees-extends-10-million-reward-return-13-works-stolen)
+- FBI: historia del robo. [fbi.gov](https://www.fbi.gov/history/cases-and-criminals/isabella-stewart-gardner-museum-heist)
+- *Boston.com*: qué se sabe 35 años después. [boston.com](https://www.boston.com/news/local-news/2025/03/18/what-to-know-about-the-gardner-museum-heist-35-years-later/)
+- CBS News: la muerte del vigilante Richard Abath. [cbsnews.com](https://www.cbsnews.com/boston/news/gardner-art-heist-richard-abath-security-guard/)
+- NPR: la recompensa y la prescripción del delito. [npr.org](https://www.npr.org/sections/thetwo-way/2017/05/24/529848502/hot-tip-on-old-heist-could-be-worth-10-million-gardner-museum-says)
+- *The Art Newspaper*: cuánto valen hoy las obras. [theartnewspaper.com](https://www.theartnewspaper.com/2025/03/18/how-much-is-the-art-stolen-from-the-isabella-stewart-gardner-museum-35-years-ago-worth-today)
 :::
