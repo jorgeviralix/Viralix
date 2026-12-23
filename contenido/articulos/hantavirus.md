@@ -6,7 +6,7 @@ titulo_corto: Hantavirus: el brote del crucero Hondius
 descripcion: Qué es el hantavirus, cómo se contagia, qué síntomas da y qué pasó en el crucero MV Hondius: 13 casos, tres muertes y un brote que terminó en julio de 2026.
 etiquetas: Salud | Actualidad
 categoria: ciencia
-anio: Antártida
+anio: Crucero MV Hondius · 2026
 publicado: 2026-05-01
 actualizado: 2026-12-23
 publicado_iso: 2026-05-01T10:00:00+02:00
@@ -18,7 +18,7 @@ formato: html
 legado: si
 ---
 <p class="lead">En la primavera de 2026, varios pasajeros del crucero MV Hondius enfermaron de hantavirus. Hubo 13 casos y tres personas murieron. En España se confirmaron dos contagios, y los dos pacientes se recuperaron. La Organización Mundial de la Salud dio el brote por terminado el 2 de julio de 2026.</p>
-<aside class="nota nota--ok"><span class="nota__title">Fuentes consultadas</span><p><a href="https://es.wikipedia.org/wiki/Brote_de_hantavirus_en_el_MV_Hondius" target="_blank" rel="noopener noreferrer">Wikipedia</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13541640/" target="_blank" rel="noopener noreferrer">PubMed Central</a>, <a href="https://www.agenciasinc.es/Noticias/dos-estudios-rastrean-hasta-la-patagonia-el-brote-de-hantavirus-del-crucero-mv-hondius" target="_blank" rel="noopener noreferrer">Agencia SINC</a> y <a href="https://www.excelsior.com.mx/internacional/oms-anunciara-fin-brote-hantavirus-mv-hondius" target="_blank" rel="noopener noreferrer">Excélsior</a>. Última revisión: 23 de diciembre de 2026.</p></aside>
+<aside class="nota nota--ok"><span class="nota__title">Fuentes consultadas</span><p><a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611" target="_blank" rel="noopener noreferrer">Organización Mundial de la Salud</a>, <a href="https://www.ecdc.europa.eu/en/hantavirus-infection/surveillance-and-updates/outbreak-timeline-2026" target="_blank" rel="noopener noreferrer">Centro Europeo para la Prevención y el Control de Enfermedades</a>, <a href="https://es.wikipedia.org/wiki/Brote_de_hantavirus_en_el_MV_Hondius" target="_blank" rel="noopener noreferrer">Wikipedia</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13541640/" target="_blank" rel="noopener noreferrer">PubMed Central</a>, <a href="https://www.agenciasinc.es/Noticias/dos-estudios-rastrean-hasta-la-patagonia-el-brote-de-hantavirus-del-crucero-mv-hondius" target="_blank" rel="noopener noreferrer">Agencia SINC</a> y <a href="https://www.excelsior.com.mx/internacional/oms-anunciara-fin-brote-hantavirus-mv-hondius" target="_blank" rel="noopener noreferrer">Excélsior</a>. Última revisión: 23 de diciembre de 2026.</p></aside>
 <div class="datos"><div class="dato"><span class="dato__num">13</span><span class="dato__label">Casos: 12 confirmados y 1 probable</span></div>
 <div class="dato"><span class="dato__num">3</span><span class="dato__label">Personas fallecidas</span></div>
 <div class="dato"><span class="dato__num">2</span><span class="dato__label">Casos en España, los dos con el alta</span></div>

@@ -2,7 +2,7 @@
 titulo: El Arropiero
 titulo_seo: El Arropiero: El mayor asesino en serie de España
 titulo_corto: El Arropiero
-descripcion: Manuel Delgado Villegas, El Arropiero, confesó 48 asesinatos entre 1964 y 1971. La policía dio por probados siete. Nunca fue juzgado.
+descripcion: Manuel Delgado Villegas, El Arropiero, confesó 48 asesinatos entre 1964 y 1971. La policía dio por probados siete, pero nunca llegó a ser juzgado.
 entradilla: El Vagabundo de la Muerte
 antetitulo: EXP. BRIGADA CRIMINAL — REF. 1971-0118 — MINISTERIO DEL INTERIOR
 etiquetas: Asesinos en Serie

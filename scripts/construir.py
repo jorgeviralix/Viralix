@@ -667,6 +667,8 @@ def render_articulo(a, arts):
         byline = f'Escrito por <a href="{AUTOR["url"]}" rel="author"><strong>{AUTOR["corto"]}</strong></a>'
         apoyo = apoyo_html(a)
         author_box = AUTHOR_BOX_JF
+    act = "" if a.get("actualizado", a["publicado"]) == a["publicado"] else (
+        f'\n        <span>Actualizado el <time datetime="{a["actualizado"]}">{fecha_larga(a["actualizado"])}</time></span>')
     page = f"""{head(title, a['descripcion'], url, 'article', cover_jpg, cover_alt, extra, jsonld, og_w=og_w, og_h=og_h, og_title=og_title)}
 <body class="page-articulo {cat['clase']}">
 {header()}
@@ -682,7 +684,7 @@ def render_articulo(a, arts):
       </div>
       <div class="article-meta">
         <span>{byline}</span>
-        <span>Publicado el <time datetime="{a['publicado']}">{fecha_larga(a['publicado'])}</time></span>
+        <span>Publicado el <time datetime="{a['publicado']}">{fecha_larga(a['publicado'])}</time></span>{act}
         <span>{minutos} min de lectura</span>
         <span>{lugar_anio}</span>
         {estado}
