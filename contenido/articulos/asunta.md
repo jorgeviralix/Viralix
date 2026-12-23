@@ -4,62 +4,53 @@ titulo_seo: El caso Asunta: el crimen de Santiago que juzgó a sus padres adopti
 titulo_busqueda: Caso Asunta: el crimen que juzgó a sus padres adoptivos
 titulo_corto: El caso Asunta
 descripcion: Caso Asunta: qué le ocurrió a Asunta Basterra en Santiago de Compostela en 2013, cómo se investigó a sus padres adoptivos y por qué conmocionó a España.
-entradilla: Asunta Basterra Porto tenía 12 años. Era una niña brillante, adoptada en China, querida por sus profesores. Sus propios padres llevaban meses drogándola con lorazepam. Una noche de septiembre la estrangularon.
+entradilla: Asunta Basterra Porto tenía 12 años y vivía en Santiago de Compostela. Un jurado declaró culpables de su asesinato a sus padres adoptivos, que llevaban meses dándole tranquilizantes.
 antetitulo: Expediente abierto · caso cerrado
 etiquetas: Parricidio
 categoria: es
 anio: 2013
 lugar: Santiago
 publicado: 2026-05-01
-actualizado: 2026-06-14
+actualizado: 2026-12-23
 publicado_iso: 2026-05-01T10:00:00+02:00
-actualizado_iso: 2026-06-14T10:00:00+02:00
+actualizado_iso: 2026-12-23T00:30:00+01:00
 palabras_clave: caso Asunta, Asunta Basterra, Rosario Porto, Alfonso Basterra, crimen Santiago, parricidio adopción España
 alt_portada: El caso Asunta: el crimen de Santiago que juzgó a sus padres adoptivos
 relacionados: diana-quer, marta-castillo, alcasser
 formato: html
 legado: si
 ---
-<p class="lead">El 21 de septiembre de 2013, el cuerpo de Asunta Basterra Porto, de 12 años, fue encontrado en una cuneta de la carretera de Teo, a las afueras de Santiago de Compostela. Había sido estrangulada. Las sospechas recayeron inmediatamente en sus padres adoptivos, Rosario Porto y Alfonso Basterra. Lo que la investigación destapó fue mucho peor de lo que nadie imaginaba.</p>
+<p class="lead">La noche del 21 de septiembre de 2013, los padres de Asunta Basterra Porto denunciaron en Santiago de Compostela que su hija había desaparecido. Tenía 12 años. Unas horas después, de madrugada, su cuerpo apareció en una pista forestal de Teo, un municipio vecino. Dos años más tarde, un jurado declaró culpables de su muerte a esos mismos padres.</p>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
-<aside class="nota nota--ok"><span class="nota__title">✓ Fuentes verificadas</span><p>Sentencia del Tribunal Superior de Justicia de Galicia, archivos de La Voz de Galicia, El País, El Mundo y declaraciones judiciales públicas (2013-2016).</p>
-</aside>
+<aside class="nota nota--ok"><span class="nota__title">Fuentes consultadas</span><p><a href="https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-sentencia-del--caso-Asunta--" target="_blank" rel="noopener noreferrer">Poder Judicial (sentencia del Tribunal Supremo)</a>, <a href="https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-jurado-declara-culpables-a-los-padres-de-Asunta-Basterra-de-la-muerte-de-su-hija" target="_blank" rel="noopener noreferrer">Poder Judicial (veredicto del jurado)</a>, <a href="https://www.ultimahora.es/sucesos/ultimas/2015/10/30/165593/cronologia-del-caso-asunta.html" target="_blank" rel="noopener noreferrer">Última Hora (cronología)</a>, <a href="https://www.ultimahora.es/sucesos/ultimas/2015/10/07/163592/maestras-asunta-insisten-nina-dijo-habian-dado-polvos-blancos.html" target="_blank" rel="noopener noreferrer">Última Hora (declaración de las profesoras)</a> y <a href="https://www.diariodeleon.es/nacional/201118/1402210/hallan-ahorcada-madre-asunta-rosario-porto-carcel-brieva.html" target="_blank" rel="noopener noreferrer">Diario de León</a>. Última revisión: 23 de diciembre de 2026.</p></aside>
 <aside class="ficha"><p class="ficha__title">Ficha del caso</p>
-<dl><dt>Víctima</dt><dd>Asunta Basterra Porto</dd><dt>Edad</dt><dd>12 años</dd><dt>Origen</dt><dd>Adoptada en China</dd><dt>Fecha</dt><dd>21 septiembre 2013</dd><dt>Lugar</dt><dd>Santiago de Compostela</dd><dt>Asesinos</dt><dd>Rosario Porto y Alfonso Basterra (padres)</dd><dt>Condena</dt><dd>18 años de prisión cada uno</dd><dt>Estado Rosario</dt><dd>Suicidio en prisión (2020)</dd></dl></aside>
+<dl><dt>Víctima</dt><dd>Asunta Basterra Porto, 12 años</dd><dt>Desaparición</dt><dd>21 de septiembre de 2013</dd><dt>Hallazgo</dt><dd>Madrugada del 22 de septiembre de 2013, en Teo (A Coruña)</dd><dt>Condenados</dt><dd>Rosario Porto y Alfonso Basterra, sus padres adoptivos</dd><dt>Condena</dt><dd>18 años de prisión cada uno, por asesinato</dd><dt>Estado</dt><dd>Sentencia firme. Rosario Porto murió en prisión en 2020</dd></dl></aside>
 <h2>Quién era Asunta</h2>
-<p>Asunta Basterra Porto nació en China en 2001 y fue adoptada siendo bebé por Rosario Porto Ortega, abogada de prestigio en Santiago de Compostela, y Alfonso Basterra Camporro, periodista. Eran una pareja de clase alta compostelana, conocidos en los círculos sociales de la ciudad. Se habían separado años antes del crimen pero seguían compartiendo la custodia de Asunta.</p>
-<p>Asunta era una niña brillante. Sacaba excelentes notas, tocaba el violín, hablaba varios idiomas, participaba en actividades extraescolares. Sus profesores la describían como una alumna excepcional, tranquila, madura para su edad. Nadie en su entorno habría sospechado lo que estaba ocurriendo dentro de su casa.</p>
-<p>Porque lo que nadie sabía era que durante los meses previos a su asesinato, Asunta estaba siendo drogada. Sus padres le administraban lorazepam — un potente sedante — de forma regular. La niña aparecía en el colegio somnolienta, desorientada, con moratones inexplicables. Los profesores avisaron. Los servicios sociales intervinieron. Pero nadie conectó las señales a tiempo.</p>
-<p>Las señales que nadie conectó</p>
-<p>→ Asunta aparecía en el colegio con somnolencia extrema y desorientación en múltiples ocasiones</p>
-<p>→ Presentaba moratones frecuentes que sus padres atribuían a caídas</p>
-<p>→ Los profesores alertaron a los servicios sociales en varias ocasiones</p>
-<p>→ Se detectaron niveles de lorazepam en su organismo durante meses antes del asesinato</p>
-<p>→ Ninguna investigación previa conectó los síntomas con un envenenamiento deliberado</p>
-<h2>La noche del 21 de septiembre de 2013</h2>
-<p>El 21 de septiembre de 2013, Rosario Porto llamó a la policía para denunciar la desaparición de Asunta. Dijo que la niña había salido de casa y no había vuelto. Pocas horas después, el cuerpo de Asunta fue encontrado en una cuneta de la carretera de Santiago a Teo, a pocos kilómetros de la casa familiar.</p>
-<p>La autopsia determinó que Asunta había sido estrangulada. En su organismo se encontraron niveles altísimos de lorazepam — la misma sustancia que había estado recibiendo durante meses. La habían sedado antes de matarla para que no pudiera resistirse.</p>
-<p>Las sospechas se centraron de inmediato en los padres. Rosario Porto y Alfonso Basterra fueron detenidos en las horas siguientes. La investigación destapó una historia que nadie en Santiago podía creer: los padres adoptivos de una niña brillante llevaban meses drogándola y finalmente la habían asesinado.</p>
+<p>Asunta nació en China y fue adoptada cuando era un bebé por Rosario Porto, abogada, y Alfonso Basterra, periodista. La familia era conocida en Santiago. Asunta sacaba buenas notas y dedicaba buena parte de sus tardes a la música.</p>
+<p>Sus padres se separaron a comienzos de 2013, el mismo año del crimen. Vivían en pisos distintos, pero muy cerca, y seguían haciendo vida en común con la niña.</p>
+<h2>Las señales del verano</h2>
+<p>Ese mes de julio, en dos academias de música, sus profesoras la vieron llegar mareada y adormilada. Ocurrió al menos los días 9 y 22. Asunta les contó que en casa le habían dado unos <strong>polvos blancos</strong>. Las profesoras lo declararon después en el juicio.</p>
+<p>Nadie supo entonces lo que significaba. Los análisis posteriores encontraron la explicación: lorazepam, un tranquilizante que se vende con receta.</p>
+<aside class="nota"><span class="nota__title">Qué se probó sobre los sedantes</span><ul><li>Asunta había tomado lorazepam durante al menos los tres meses anteriores a su muerte.</li><li>El día del crimen le dieron una dosis muy alta: según los peritos, al menos 27 pastillas de un miligramo.</li><li>La dejaron sin capacidad para defenderse.</li></ul></aside>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
-<h2>El juicio: ¿por qué?</h2>
-<p>El juicio contra Rosario Porto y Alfonso Basterra se celebró en 2015 y fue uno de los más seguidos de la historia judicial española. La pregunta que todo el mundo se hacía era la misma: ¿por qué? ¿Por qué unos padres que habían viajado a China para adoptar a una niña, que la habían criado durante 12 años, decidían matarla?</p>
-<p>La respuesta nunca llegó de forma satisfactoria. Ninguno de los dos confesó. Ninguno de los dos dio una explicación. Los peritos psicológicos señalaron la relación tóxica entre Rosario y Alfonso como posible factor: la niña habría quedado atrapada en medio del conflicto destructivo entre ambos tras su separación. Asunta no era para ellos una hija, sino un instrumento de control mutuo.</p>
-<p>El jurado los declaró culpables. La sentencia fue de 18 años de prisión para cada uno por asesinato con alevosía. Muchos consideraron la pena insuficiente para la brutalidad del caso.</p>
-<ol class="cronologia"><li><span class="fecha">2001</span><span class="hecho">Rosario Porto y Alfonso Basterra adoptan a Asunta en China.</span></li><li><span class="fecha">2009</span><span class="hecho">Los padres se separan. Comienzan los conflictos por la custodia de Asunta.</span></li><li><span class="fecha">Primavera 2013</span><span class="hecho">Asunta empieza a aparecer en el colegio con somnolencia extrema y moratones. <strong>Los profesores alertan a servicios sociales.</strong></span></li><li><span class="fecha">21 Sep 2013</span><span class="hecho"><strong class="hecho__titulo">Asunta es asesinada.</strong> Su cuerpo es encontrado en una cuneta en la carretera de Teo.</span></li><li><span class="fecha">22 Sep 2013</span><span class="hecho">Rosario Porto y Alfonso Basterra son detenidos como principales sospechosos.</span></li><li><span class="fecha">2015</span><span class="hecho"><strong class="hecho__titulo">Juicio y condena:</strong> 18 años de prisión para cada uno por asesinato con alevosía.</span></li><li><span class="fecha">2020</span><span class="hecho"><strong>Rosario Porto se suicida</strong> en su celda de la prisión de A Lama, Pontevedra.</span></li></ol>
-<h2>El suicidio de Rosario Porto</h2>
-<p>En noviembre de 2020, Rosario Porto fue encontrada muerta en su celda de la prisión de A Lama, en Pontevedra. Se había suicidado. Tenía 51 años y llevaba cinco en prisión. No dejó ninguna nota que explicara su acto ni que arrojara luz sobre el motivo del asesinato de Asunta.</p>
-<p>Con su muerte, la posibilidad de conocer la verdad completa sobre lo que ocurrió en aquella casa se redujo aún más. Alfonso Basterra sigue en prisión cumpliendo su condena. Nunca ha ofrecido una explicación.</p>
+<h2>El 21 de septiembre de 2013</h2>
+<p>Era sábado. Asunta comió con sus padres en casa de Alfonso Basterra. Hacia las diez de la noche, los dos se presentaron ante la policía para denunciar que la niña no aparecía.</p>
+<p>El cuerpo fue encontrado esa madrugada junto a una pista forestal de Teo, cerca de una casa que la familia de Rosario tenía en el municipio. La autopsia concluyó que había muerto por asfixia.</p>
+<p>La investigación se fijó pronto en las contradicciones de la madre. Rosario Porto fue detenida el 24 de septiembre, el día de la incineración de su hija. Alfonso Basterra, el 25. El 27, el juez envió a los dos a prisión.</p>
+<ol class="cronologia"><li><span class="fecha">JUL 2013</span><span class="hecho"><strong class="hecho__titulo">Los «polvos blancos»</strong> Dos academias de música ven a Asunta mareada y con sueño. Ella dice que le han dado unos polvos blancos.</span></li><li><span class="fecha">21 SEP 2013</span><span class="hecho"><strong class="hecho__titulo">La denuncia</strong> Los padres denuncian la desaparición hacia las diez de la noche.</span></li><li><span class="fecha">22 SEP 2013</span><span class="hecho"><strong class="hecho__titulo">El hallazgo</strong> De madrugada, el cuerpo aparece en una pista forestal de Teo.</span></li><li><span class="fecha">24 y 25 SEP 2013</span><span class="hecho"><strong class="hecho__titulo">Las detenciones</strong> Detienen a Rosario Porto y, un día después, a Alfonso Basterra.</span></li><li><span class="fecha">30 OCT 2015</span><span class="hecho"><strong class="hecho__titulo">El veredicto</strong> Un jurado popular declara culpables a los dos. La condena es de 18 años para cada uno.</span></li><li><span class="fecha">OCT 2016</span><span class="hecho"><strong class="hecho__titulo">El Supremo</strong> El Tribunal Supremo confirma la sentencia.</span></li><li><span class="fecha">18 NOV 2020</span><span class="hecho"><strong class="hecho__titulo">Muere Rosario Porto</strong> Aparece muerta en su celda de la prisión de Brieva, en Ávila.</span></li></ol>
+<h2>El juicio</h2>
+<p>El juicio empezó el 29 de septiembre de 2015 en Santiago. Los dos acusados negaron haber matado a su hija. El jurado los declaró culpables y el tribunal impuso a cada uno 18 años de prisión por asesinato.</p>
+<p>El Tribunal Superior de Xustiza de Galicia revisó el caso y matizó un punto importante: quien asfixió a la niña fue la madre, pero siguiendo un plan acordado con el padre. Por eso mantuvo la misma pena para los dos. El Supremo confirmó la sentencia en octubre de 2016, aunque no por unanimidad.</p>
 <div class="ad-slot"><!-- [VIRALIX] Bloque AdSense desactivado: data-ad-slot="auto" no es un ID válido. Sustituir por el ID numérico de la unidad creada en AdSense y descomentar. <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5337247644569859" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> --></div>
-<h2>Lo que falló</h2>
-<p>El caso Asunta puso en evidencia los fallos del sistema de protección de menores en España. Una niña que llegaba al colegio sedada, con moratones, desorientada, fue detectada por los profesores. Los servicios sociales fueron alertados. Pero la respuesta del sistema fue insuficiente y llegó demasiado tarde.</p>
-<p>El perfil social de los padres — abogada y periodista, clase alta compostelana — dificultó que las sospechas se materializaran en una intervención efectiva. Los estereotipos sobre qué tipo de familia puede ser maltratadora jugaron en contra de Asunta. Nadie quería creer que aquella pareja culta y respetada pudiera estar haciendo daño a su hija.</p>
-<h2>La pregunta sin respuesta</h2>
-<p>El caso Asunta es, quizás, el caso más perturbador del true crime español porque la pregunta fundamental nunca fue respondida: ¿por qué? ¿Por qué unos padres que eligieron adoptar a una niña, que la criaron durante 12 años, que la vieron crecer, decidieron drogarla y matarla?</p>
-<p>Rosario Porto se llevó su respuesta a la tumba. Alfonso Basterra nunca ha hablado. Y Asunta, una niña de 12 años que tocaba el violín, sacaba sobresalientes y soñaba con ser alguien, nunca tuvo la oportunidad de crecer.</p>
-<p><strong>Asunta merece ser recordada no por cómo murió, sino por quién era: una niña brillante que fue traicionada por las únicas personas que deberían haberla protegido.</strong></p>
+<h2>La muerte de Rosario Porto</h2>
+<p>El 18 de noviembre de 2020, Rosario Porto fue encontrada muerta en su celda de la prisión de Brieva, en Ávila. Se había quitado la vida. Ya lo había intentado antes. Alfonso Basterra siguió cumpliendo condena.</p>
+<h2>La pregunta que queda</h2>
+<p>La sentencia explica qué hicieron y cómo. <strong>No explica por qué.</strong> Los dos se declararon siempre inocentes y ninguno dio un motivo. En estos años se han propuesto muchas teorías. Ninguna quedó probada.</p>
+<p>Lo que sí se sabe es que una niña de 12 años contó, en una clase de música, que le estaban dando algo raro. Fue la primera pista. Se entendió demasiado tarde.</p>
+<aside class="nota"><span class="nota__title">Nota de corrección (23 de diciembre de 2026)</span><p>Una versión anterior de este artículo decía que Asunta llegaba al colegio con moratones y que los servicios sociales habían sido avisados. No hemos encontrado ninguna fuente que lo respalde y se ha retirado. También eran erróneos la fecha de la separación de los padres (2013, no 2009), los días de las detenciones y la prisión donde murió Rosario Porto, que fue la de Brieva (Ávila) y no la de A Lama.</p></aside>
 <aside class="libro" aria-label="Libro recomendado"><p class="libro__kicker">📚 LIBRO RECOMENDADO</p>
 <p class="libro__titulo">El Crimen de Asunta — Cruz Morcillo</p>
 <p class="libro__sub">Todos los secretos del caso que conmocionó a España</p>
