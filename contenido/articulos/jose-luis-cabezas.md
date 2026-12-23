@@ -11,7 +11,7 @@ anio: 1997
 lugar: Pinamar, Argentina
 estado: Resuelto con condena
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: José Luis Cabezas, Alfredo Yabrán, Pinamar 1997, revista Noticias, Gustavo Prellezo, Los Horneros, Gregorio Ríos, juicio de Dolores, libertad de prensa, No se olviden de Cabezas
 alt_portada: Ilustración editorial con el mapa de la costa atlántica de la provincia de Buenos Aires y un marcador sobre Pinamar junto al año 1997
 pie_portada: Pinamar, balneario de la costa atlántica bonaerense donde veraneaba la élite argentina de los noventa.
@@ -50,8 +50,8 @@ Fecha: 25 de enero de 1997
 Señalado como instigador: Alfredo Yabrán, que se suicidó en 1998 antes de ser detenido
 Juicio: Dolores; sentencia del 2 de febrero de 2000
 Condenados: Ocho personas, entre policías, sicarios y un jefe de seguridad
-Penas: Prisión perpetua, reducidas después en instancias superiores
-Estado: Resuelto con condena; ningún condenado sigue en prisión
+Penas: Reclusión y prisión perpetua; hubo rebajas posteriores y la Suprema Corte bonaerense las restableció en 2007
+Estado: Resuelto con condena; ningún condenado sigue en prisión y dos han muerto
 :::
 
 ## Los hechos: la madrugada del 25 de enero
@@ -82,9 +82,9 @@ El gobernador de la provincia, Eduardo Duhalde, veraneaba a pocos kilómetros. S
 
 ### «Los Pepitos»
 
-La primera línea de investigación condujo a una banda de delincuentes de Mar del Plata, conocidos como *Los Pepitos*. Hubo detenidos, un arma supuestamente hallada y un relato que cerraba rápido.
+La primera línea de investigación condujo a una banda de delincuentes de Mar del Plata, conocidos como *Los Pepitos*. Hubo detenidos, un arma supuestamente hallada y un relato que cerraba rápido. En marzo de 1997 el juez llegó a imputar como instigadora a una mujer apodada «Pepita la Pistolera».
 
-Era falso. La pista había sido **fabricada** dentro de la propia policía bonaerense para desviar la causa. Los detenidos quedaron libres.
+Era falso. La pista había sido **fabricada** dentro de la propia policía bonaerense para desviar la causa. Los detenidos quedaron libres e incluso fueron indemnizados.
 
 El episodio es esencial para entender el caso. Quienes debían investigar el crimen formaban parte de la institución que lo había cometido.
 
@@ -108,9 +108,9 @@ Su muerte, el 20 de mayo, cerró la posibilidad de juzgarlo. También alimentó 
 
 ## El juicio de Dolores
 
-El proceso oral se celebró en la ciudad de **Dolores** y se prolongó varias semanas. Declararon centenares de testigos.
+El proceso oral se celebró en la ciudad de **Dolores** y las audiencias ocuparon diciembre de 1999 y enero de 2000.
 
-El **2 de febrero de 2000** el tribunal dictó sentencia. Condenó a **prisión perpetua** a los cuatro *horneros*, a los tres policías y a Gregorio Ríos, este último como instigador.
+El **2 de febrero de 2000** el tribunal dictó sentencia. Condenó a **reclusión perpetua** a los tres policías y a **prisión perpetua** a los cuatro *horneros* y a Gregorio Ríos, este último como instigador.
 
 Los jueces consideraron probado que el crimen fue una represalia por el trabajo periodístico de Cabezas y que se planificó desde el entorno de seguridad de Yabrán.
 
@@ -118,9 +118,9 @@ En **2002**, en un segundo juicio, fue condenado también a perpetua el comisari
 
 ### Lo que pasó con las penas
 
-La palabra *perpetua* resultó engañosa. Años después, el Tribunal de Casación bonaerense **modificó la calificación** de los hechos y redujo varias condenas. A eso se sumaron los beneficios de una ley entonces vigente que computaba doble el tiempo pasado en prisión preventiva.
+La palabra *perpetua* resultó engañosa. Años después, el Tribunal de Casación bonaerense **modificó la calificación** de los hechos y redujo varias condenas. En septiembre de **2007** la Suprema Corte provincial restableció las perpetuas, pero para entonces varios ya estaban en la calle. A eso se sumaron los beneficios de una ley entonces vigente que computaba doble el tiempo pasado en prisión preventiva.
 
-El resultado fue que los condenados fueron recuperando la libertad de forma escalonada. Prellezo obtuvo la condicional en 2017. Desde hace años, **ninguno de los responsables está en prisión**.
+El resultado fue que los condenados fueron recuperando la libertad de forma escalonada. José Luis Auge salió en 2004, Sergio González en 2005, Horacio Braga en 2007 y Gregorio Ríos en 2008. Prellezo pasó a prisión domiciliaria en 2010 y obtuvo la condicional en diciembre de 2016. Héctor Retana murió en 2001 y Sergio Camaratta, en 2015. **Ninguno de los responsables está hoy en prisión**.
 
 Para la familia Cabezas y para el periodismo argentino, ese desenlace es una segunda herida.
 
@@ -131,12 +131,13 @@ Para la familia Cabezas y para el periodismo argentino, ese desenlace es una seg
 - Feb 1997 | Detención de *Los Pepitos*; la pista resulta ser falsa.
 - 1997 | Caen *Los Horneros* y los policías implicados.
 - 20 may 1998 | Yabrán se suicida cuando iba a ser detenido.
-- 2 feb 2000 | Sentencia de Dolores: ocho condenas a prisión perpetua.
+- 2 feb 2000 | Sentencia de Dolores: ocho condenas a perpetua.
 - 2002 | Condena al comisario de Pinamar por liberar la zona.
-- Años siguientes | Las instancias superiores reducen penas; los condenados van quedando en libertad.
+- Sep 2007 | La Suprema Corte bonaerense restablece las perpetuas que Casación había rebajado.
+- Dic 2016 | Gustavo Prellezo obtiene la libertad condicional.
 :::
 
-![Infografía con la cronología del caso Cabezas desde 1995 hasta 2002](cronologia "Del crimen a la primera sentencia pasaron tres años.")
+![Infografía con la cronología del caso Cabezas desde 1995 hasta 2016](cronologia "Del crimen a la primera sentencia pasaron tres años.")
 
 ## Las dudas abiertas y el legado
 
@@ -180,7 +181,15 @@ No. Las reducciones de pena acordadas por tribunales superiores y los beneficios
 
 ![Ficha del caso José Luis Cabezas con víctima, lugar, fecha, juicio, condenados y estado](ficha "La ficha del caso.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior no recogía que la Suprema Corte bonaerense restableció las penas perpetuas en 2007, ni la muerte de dos de los condenados. También se ha corregido la fecha de la libertad condicional de Gustavo Prellezo: se concedió en diciembre de 2016.
+:::
+
 :::fuentes
+- *La Nación*: «A 25 años del crimen de José Luis Cabezas, ninguno de los condenados está en la cárcel» (2022). [lanacion.com.ar](https://www.lanacion.com.ar/seguridad/a-25-anos-del-crimen-de-jose-luis-cabezas-ninguno-de-los-condenados-esta-en-la-carcel-nid22012022/)
+- *Perfil*: «Crónica de una muerte anunciada: cronología del asesinato de José Luis Cabezas». [perfil.com](https://www.perfil.com/noticias/politica/cronica-de-una-muerte-anunciada-cronologia-del-asesinato-de-jose-luis-cabezas.phtml)
+- Centro de Estudios Legales y Sociales (CELS): informe sobre el juicio oral (2000). [cels.org.ar](https://www.cels.org.ar/web/wp-content/uploads/2016/10/informe-causa-Cabezas.pdf)
+- *Noticias*: «Gustavo Prellezo, el asesino de Cabezas, en libertad condicional» (2017). [noticias.perfil.com](https://noticias.perfil.com/noticias/cabezas-20-anos/2017-01-07-gustavo-prellezo-el-asesino-de-cabezas-en-libertad-condicional.phtml)
 - Sociedad Interamericana de Prensa: ficha del caso José Luis Cabezas. [sipiapa.org](https://www.sipiapa.org/notas/4247-jose-luis-cabezas)
 - *Noticias* (Editorial Perfil): «Gustavo Prellezo, asesino libre». [noticias.perfil.com](https://noticias.perfil.com/noticias/informacion-general/gustavo-prellezo-asesino-libre.phtml)
 - *El Litoral* (agencia Télam): «A 22 años del crimen de José Luis Cabezas». [ellitoral.com](https://www.ellitoral.com/nacionales/22-anos-crimen-jose-luis-cabezas_0_cTzWaDgjZZ.html)
