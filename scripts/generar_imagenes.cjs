@@ -19,7 +19,8 @@ const topojson = require('topojson-client');
 const ROOT = path.resolve(__dirname, '..');
 const OUT = path.join(__dirname, '.tmp-png');
 fs.mkdirSync(OUT, { recursive: true });
-const DATA = JSON.parse(fs.readFileSync(path.join(__dirname, 'imagenes-datos.json'), 'utf8'));
+// Las imágenes no interpretan Markdown: se quitan los asteriscos de cursivas y negritas.
+const DATA = JSON.parse(fs.readFileSync(path.join(__dirname, 'imagenes-datos.json'), 'utf8'), (k, v) => (typeof v === 'string' ? v.replace(/\*+([^*]+)\*+/g, '$1') : v));
 
 /* ---------- Fuentes embebidas ---------- */
 const nm = (p) => path.join(__dirname, 'node_modules', p);
@@ -252,9 +253,10 @@ function mapHTML(d) {
 
 function cronoHTML(d) {
   const accent = COLORS[d.categoria];
-  const items = d.cronologia.slice(0, 8);
+  const items = d.cronologia; // todos los hechos: cortar la lista dejaba fuera el final del caso
+  const alto = items.length > 9 ? 70 : 84;
   const rows = items.map((it, i) => `
-    <div style="display:grid;grid-template-columns:230px 40px 1fr;align-items:start;min-height:84px">
+    <div style="display:grid;grid-template-columns:230px 40px 1fr;align-items:start;min-height:${alto}px">
       <div style="font-family:'Bebas Neue';font-size:34px;letter-spacing:1.5px;color:${accent};text-align:right;line-height:1.05;padding-top:2px">${esc(it[0])}</div>
       <div style="position:relative;height:100%"><div style="position:absolute;left:19px;top:${i === 0 ? 14 : 0}px;bottom:${i === items.length - 1 ? 'auto' : '0'};height:${i === items.length - 1 ? '14px' : 'auto'};width:2px;background:rgba(255,255,255,.18)"></div><div style="position:absolute;left:11px;top:8px;width:18px;height:18px;border-radius:50%;background:#07080c;border:4px solid ${accent}"></div></div>
       <div style="font-size:22px;line-height:1.38;color:rgba(241,239,233,.88);padding:2px 0 22px">${esc(it[1])}</div>
