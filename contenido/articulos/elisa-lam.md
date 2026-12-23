@@ -11,7 +11,7 @@ anio: 2013
 lugar: Los Ángeles, Estados Unidos
 estado: Muerte accidental
 publicado: 2026-11-12
-actualizado: 2026-11-12
+actualizado: 2026-12-23
 palabras_clave: Elisa Lam, Hotel Cecil, vídeo del ascensor, Los Ángeles 2013, depósito de agua, trastorno bipolar, autopsia, investigadores de internet, Skid Row, teorías de la conspiración
 alt_portada: Ilustración editorial con el mapa de la costa oeste de Norteamérica y un marcador sobre Los Ángeles junto al año 2013
 pie_portada: Los Ángeles era la segunda etapa de un viaje en solitario por la costa oeste.
@@ -78,7 +78,7 @@ Pasaron los días. La policía recurrió entonces al vídeo.
 
 A mediados de febrero, varios huéspedes se quejaron de que el agua salía con **poca presión** y tenía un color y un sabor raros.
 
-El 19 de febrero, un empleado de mantenimiento subió a revisar los cuatro depósitos de la azotea, cilindros de unos tres metros de altura. En uno de ellos, con la **tapa abierta**, estaba el cuerpo de Elisa. Su ropa flotaba junto a ella.
+El 19 de febrero, un empleado de mantenimiento subió a revisar los cuatro grandes depósitos de la azotea. En uno de ellos, con la **tapa abierta**, estaba el cuerpo de Elisa. Su ropa flotaba junto a ella.
 
 ![Mapa de la costa oeste de Norteamérica con Vancouver, San Francisco, Los Ángeles y San Diego señalados](mapa "Elisa viajaba sola de sur a norte. Tenía previsto seguir hacia Santa Cruz y San Francisco.")
 
@@ -104,7 +104,7 @@ Los depósitos tenían una escalera lateral. Y el empleado que encontró el cuer
 
 La oficina del forense del condado de Los Ángeles publicó sus conclusiones en junio de 2013: **ahogamiento accidental**, con el trastorno bipolar como factor significativo.
 
-No había lesiones, ni signos de agresión física o sexual. El análisis toxicológico no detectó alcohol ni drogas. Sí halló sus medicamentos, en cantidades que indicaban que llevaba días **tomando menos de lo pautado**, o que había dejado alguno.
+No había lesiones, ni signos de agresión física o sexual. El análisis toxicológico no detectó drogas ilegales. Varias fuentes mencionan una cantidad mínima de alcohol, sin importancia para lo ocurrido. Sí halló restos de sus medicamentos. Los niveles, y las pastillas que quedaban en los botes, apuntan a que llevaba días **tomando menos de lo pautado**.
 
 El escenario que dibujan los datos es coherente. Una joven en plena crisis, convencida de que alguien la persigue, busca un lugar donde esconderse. Sube al tejado. Entra en un depósito. Dentro, el nivel del agua queda lejos del borde y las paredes son lisas. No puede salir.
 
@@ -116,7 +116,7 @@ No hubo proceso penal porque no había delito que perseguir.
 
 Los padres de Elisa presentaron una **demanda civil** contra el hotel por negligencia. Alegaban que el establecimiento debía haber impedido el acceso a una zona peligrosa.
 
-Un tribunal la **desestimó** en 2015. Entendió que el hotel no podía prever que alguien subiera por la escalera de incendios y entrara en un depósito.
+El juez Howard Halm la **desestimó** en 2015. Entendió que lo ocurrido era imprevisible, porque pasó en una zona a la que los huéspedes no podían acceder.
 
 La resolución es jurídicamente defendible. Deja, aun así, un regusto incómodo: el personal conocía el comportamiento errático de la huésped, la cambió de habitación y nadie consideró necesario hacer nada más.
 
@@ -124,11 +124,11 @@ La resolución es jurídicamente defendible. Deja, aun así, un regusto incómod
 - 26 ene 2013 | Elisa Lam llega a Los Ángeles desde San Diego.
 - 28 ene 2013 | Se registra en el Hotel Cecil, en una habitación compartida.
 - 30 ene 2013 | El hotel la traslada a una habitación individual tras las quejas de sus compañeras.
-- 31 ene 2013 | Visita una librería. No llama a sus padres. Última vez que se la ve.
-- 1 feb 2013 | Hora aproximada de la grabación del ascensor.
+- 31 ene 2013 | Visita una librería. No llama a sus padres. Última vez que se la ve. La grabación del ascensor es de esa noche.
 - 13 feb 2013 | La policía difunde el vídeo.
 - 19 feb 2013 | Un empleado encuentra su cuerpo en un depósito de la azotea.
-- Jun 2013 | El forense concluye que fue un ahogamiento accidental.
+- 21 jun 2013 | El forense concluye que fue un ahogamiento accidental.
+- Sep 2013 | La familia demanda al hotel.
 - 2015 | Se desestima la demanda civil de la familia contra el hotel.
 - 2021 | Un documental revisa el caso y desmonta las principales teorías.
 :::
@@ -143,7 +143,7 @@ Encontraron **coincidencias**. Un test de tuberculosis usado esos días en un br
 
 Las coincidencias existen, y cuando millones de personas las buscan, aparecen. No prueban nada.
 
-Lo que sí tuvo consecuencias fue la búsqueda de un culpable. Un grupo de usuarios señaló a un **músico mexicano de metal extremo** que se había alojado en el Cecil un año antes y que había publicado un vídeo desde allí. No estaba en Estados Unidos cuando murió Elisa. Recibió amenazas durante meses, perdió sus cuentas y su trabajo, y ha contado que el acoso lo llevó a un intento de suicidio.
+Lo que sí tuvo consecuencias fue la búsqueda de un culpable. Un grupo de usuarios señaló a un **músico mexicano de metal extremo** que se había alojado en el Cecil un año antes y que había publicado un vídeo desde allí. No estaba en Estados Unidos cuando murió Elisa. Recibió amenazas durante meses, dejó la música y ha contado que el acoso lo llevó a un intento de suicidio.
 
 :::nota Por qué el cerebro prefiere el misterio
 La psicología lo llama **apofenia**: la tendencia a percibir patrones y conexiones en datos que no los tienen. A eso se suma el **sesgo de proporcionalidad**, la intuición de que un hecho impactante debe tener una causa igual de extraordinaria. Que una joven muera por un accidente durante una crisis de salud mental resulta insatisfactorio como relato. Una conspiración, en cambio, da sentido. El problema es que la explicación más satisfactoria casi nunca es la verdadera.
@@ -191,10 +191,15 @@ La policía no encontró indicios de delito. Un músico fue acusado en internet 
 
 ![Ficha del caso Elisa Lam con lugar, fechas, informe forense, investigación y estado](ficha "La ficha del caso.")
 
+:::nota Nota de corrección (23 de diciembre de 2026)
+La versión anterior afirmaba que el análisis no encontró alcohol. Las fuentes no coinciden: varias citan una cantidad mínima. También se ha corregido el motivo por el que el juez rechazó la demanda de la familia.
+:::
+
 :::fuentes
-- Departamento de Medicina Forense del condado de Los Ángeles: informe de autopsia de Elisa Lam (2013). [mec.lacounty.gov](https://mec.lacounty.gov/)
-- Departamento de Policía de Los Ángeles: comunicados sobre la desaparición (2013). [lapdonline.org](https://www.lapdonline.org/)
-- *Los Angeles Times*: cobertura del caso y de la demanda civil (2013-2015). [latimes.com](https://www.latimes.com/)
-- CBC News (Canadá): información sobre la familia y la investigación. [cbc.ca](https://www.cbc.ca/news)
+- *LAist*: la declaración del empleado que encontró el cuerpo. [laist.com](https://laist.com/news/elisa-lam-wrongful-death-suit)
+- *Biography*: el caso, la demanda y la decisión del juez. [biography.com](https://www.biography.com/crime-figure/elisa-lam)
+- CBS News: el informe del forense. [cbsnews.com](https://www.cbsnews.com/news/elisa-lam-case-autopsy-fails-to-find-a-cause-of-death-for-woman-found-in-los-angeles-water-tank/)
+- *ComingSoon*: qué reveló la autopsia. [comingsoon.net](https://www.comingsoon.net/true-crime/news/1459540-what-did-elisa-lam-autopsy-reveal-what-was-cause-of-death)
+- Yahoo Entertainment: cronología del caso. [yahoo.com](https://www.yahoo.com/entertainment/timeline-strange-case-center-netflixs-192146478.html)
 - *Crime Scene: The Vanishing at the Cecil Hotel* (Netflix, 2021), documental dirigido por Joe Berlinger. [netflix.com](https://www.netflix.com/)
 :::
